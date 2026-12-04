@@ -9,8 +9,8 @@
 //   2. Ineligible and fraud-confirmed ballots are excluded BEFORE any context is computed.
 //   3. FOSS_PURE flat +1 is a published POLICY, not a sybil defence: its protection is the eligibility gate, adjudicated
 //      fraud (weight 0), and the audit signals that trigger human review. See docs/ALGORITHM.md.
-import { CONFIG, BP } from './algorithm.config.js';
-import { AGE_BP, HIST_BP } from './tables.js';
+import { CONFIG, BP } from './algorithm.config.js?v=d1551411';
+import { AGE_BP, HIST_BP } from './tables.js?v=d1551411';
 
 const mul = (a, b) => { const x = a * b; return (x - (x % BP)) / BP; };           // floor(a*b/BP), exact for ints < 2^53
 const min = (a, b) => (a < b ? a : b);

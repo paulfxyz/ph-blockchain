@@ -4,6 +4,9 @@
 
 export const LANGS = { en: 'English', fr: 'Français' };
 
+// The page script is loaded as app.js?v=<content hash>; data and language files reuse that suffix so hosts that cache by URL serve fresh copies.
+export const VQ = (() => { try { return new URL(document.querySelector('script[type=module][src]').src).search; } catch { return ''; } })();
+
 // cyrb53: small, fast, 53-bit string hash; identical in the browser and in Node.
 export function h(str) {
   let h1 = 0xdeadbeef, h2 = 0x41c6ce57;
@@ -53,7 +56,7 @@ export function applyDom(root = document) {
 export async function setLang(l, { persist = true } = {}) {
   if (!LANGS[l]) l = 'en';
   if (l !== 'en' && !cache[l]) {
-    try { const r = await fetch(`i18n/${l}.json`); if (!r.ok) throw new Error(r.status); cache[l] = await r.json(); }
+    try { const r = await fetch(`i18n/${l}.json${VQ}`); if (!r.ok) throw new Error(r.status); cache[l] = await r.json(); }
     catch (e) { console.warn('Language pack unavailable, staying in English', e); l = 'en'; }
   }
   dict = l === 'en' ? null : cache[l];

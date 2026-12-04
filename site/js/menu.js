@@ -1,5 +1,5 @@
 // Full-window menu: sections, preview, search, language, voice and calls to action in one place.
-import { t, onLang, getLang } from './i18n.js';
+import { t, onLang, getLang } from './i18n.js?v=d1551411';
 
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];

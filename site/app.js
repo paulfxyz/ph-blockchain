@@ -1,10 +1,10 @@
-import { scoreLaunch, trustFactorsBp, explainBallot } from './lib/algorithm.js';
-import { CONFIG, BP } from './lib/algorithm.config.js';
-import { population } from './lib/synth.js';
-import { canonical } from './lib/canonical.js';
-import { t, setLang, getLang, onLang, detectLang } from './js/i18n.js';
-import { initFx, tween, flip, restart, revealScan } from './js/fx.js';
-import { initMenu } from './js/menu.js';
+import { scoreLaunch, trustFactorsBp, explainBallot } from './lib/algorithm.js?v=d1551411';
+import { CONFIG, BP } from './lib/algorithm.config.js?v=d1551411';
+import { population } from './lib/synth.js?v=d1551411';
+import { canonical } from './lib/canonical.js?v=d1551411';
+import { t, setLang, getLang, onLang, detectLang, VQ } from './js/i18n.js?v=d1551411';
+import { initFx, tween, flip, restart, revealScan } from './js/fx.js?v=d1551411';
+import { initMenu } from './js/menu.js?v=d1551411';
 
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -12,7 +12,7 @@ const el = (tag, attrs = {}, ...kids) => { const e = document.createElement(tag)
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const md = s => esc(s).replace(/`([^`]+)`/g, '<code>$1</code>').replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>').replace(/\[([^\]]+)\]\((https?:[^)]+)\)/g, '<a href="$2">$1</a>');
 const fmt = (bp, d = 1) => (bp / BP).toFixed(d);
-const j = async u => { const r = await fetch(u); if (!r.ok) throw new Error(u + ' ' + r.status); return r.json(); };
+const j = async u => { const r = await fetch(u + VQ); if (!r.ok) throw new Error(u + ' ' + r.status); return r.json(); };
 const GH = 'https://github.com/paulfxyz/ph-blockchain/blob/main/';
 const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const N = s => s; // marks a string for the translation extractor; it is translated where it is displayed

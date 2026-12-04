@@ -1,5 +1,5 @@
 // Motion and effects. Everything is optional: content is visible and usable without any of it.
-import { t, onLang } from './i18n.js';
+import { t, onLang } from './i18n.js?v=d1551411';
 
 const mqReduce = matchMedia('(prefers-reduced-motion: reduce)');
 const mqFine = matchMedia('(pointer: fine)');

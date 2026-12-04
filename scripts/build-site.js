@@ -1,6 +1,7 @@
 // Prepares the static site: copies the dependency-free reference modules into site/lib so the landing page runs the REAL
 // scoring code in the browser, and extracts the learning pack and objections from the docs so the site and the repo share one source.
-import { copyFileSync, mkdirSync, readFileSync, writeFileSync, readdirSync } from 'node:fs';
+import { copyFileSync, mkdirSync, readFileSync, writeFileSync, readdirSync, statSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 mkdirSync('site/lib', { recursive: true });
 for (const f of ['algorithm.js', 'algorithm.config.js', 'tables.js', 'synth.js', 'canonical.js']) copyFileSync('src/' + f, 'site/lib/' + f);
 
@@ -22,3 +23,15 @@ console.log('site/lib updated;', glossary.length, 'terms,', myths.length, 'myths
 // language packs: i18n/<lang>.json (translations keyed by hash of the English source) are shipped as-is next to the page
 mkdirSync('site/i18n', { recursive: true });
 for (const f of readdirSync('i18n').filter(f => /^[a-z]{2}\.json$/.test(f) && f !== 'en.json')) { writeFileSync('site/i18n/' + f, JSON.stringify(JSON.parse(readFileSync('i18n/' + f, 'utf8')))); console.log('site/i18n/' + f); }
+
+// Cache busting. Some hosts (SiteGround among them) keep serving the old copy of an unchanged URL after a file is replaced, so every
+// stylesheet, script, module import and data fetch carries ?v=<content hash>. The hash ignores the stamps themselves, so it is stable.
+const STAMP = /\?v=[0-9a-f]{8}\b/g;
+const names = readdirSync('site', { recursive: true }).filter(f => /\.(js|css|json|svg|html)$/.test(f) && statSync('site/' + f).isFile()).sort();
+const hash = createHash('sha256');
+for (const f of names) hash.update(f + '\0' + readFileSync('site/' + f, 'utf8').replace(STAMP, '') + '\0');
+const V = hash.digest('hex').slice(0, 8);
+const stamp = (f, re) => { const src = readFileSync(f, 'utf8'); const out = src.replace(re, (_, a, path, _old, z) => `${a}${path}?v=${V}${z}`); if (out !== src) writeFileSync(f, out); };
+stamp('site/index.html', /(\b(?:href|src)=")((?:style|ui|cursor)\.css|app\.js)(\?v=[0-9a-f]{8})?(")/g);
+for (const f of ['site/app.js', ...readdirSync('site/js').map(x => 'site/js/' + x), ...readdirSync('site/lib').map(x => 'site/lib/' + x)]) stamp(f, /(from\s+')([^']+\.js)(\?v=[0-9a-f]{8})?(')/g);
+console.log('asset version', V);
