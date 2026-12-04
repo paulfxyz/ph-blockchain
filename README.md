@@ -266,6 +266,7 @@ src/            canonical.js merkle.js ledger.js note.js witness.js privacy.js
                 algorithm.js algorithm.config.js tables.js synth.js reports.js
 test/           ledger, witness, algorithm, privacy tests; vectors.json (byte-reproducible)
 scripts/        verify.js simulate.js lab.js make-sample.js gen-tables.js gen-vectors.js gen-splitview.js build-site.js
+                i18n.js (string extraction and checks) translate-site.py (OpenRouter) make-cursors.js
 db/001_ledger.sql   PostgreSQL migration sketch (two planes, nullifiers, outbox)
 api/openapi.yaml    public read API over the tiles
 docs/           PROPOSAL PROTOCOL ALGORITHM ARCHITECTURE BLOCKCHAIN-OPTIONS THREAT-MODEL PRIVACY CLASSIFICATION
@@ -274,6 +275,7 @@ docs/           PROPOSAL PROTOCOL ALGORITHM ARCHITECTURE BLOCKCHAIN-OPTIONS THRE
 research/       raw model reviews (AI-generated, partly unverified)
 examples/       sample ledger with witness cosignatures, proofs, attack lab, day simulation, split view
 site/           the landing page (static; uses the real scorer from site/lib)
+i18n/           en.json (source strings) and fr.json (French pack, keyed by a hash of the English text)
 ```
 
 ## Run it
@@ -284,10 +286,19 @@ npm test            # 37 tests: log, witnesses, scorer, privacy, vectors
 npm run verify      # independently verify the sample ledger and the witness policy
 npm run simulate    # attack lab and 20-launch day (seeded, reproducible)
 npm run lab         # the executable learning exercises
-npm run build:site  # copy the scorer into site/lib and regenerate learning data
+npm run build:site  # copy the scorer into site/lib, regenerate learning data and copy language packs
 ```
 
 Node 20 or newer, no dependencies. To serve the landing page: `cd site && python3 -m http.server`.
+
+## The landing page
+
+- **Menu.** The top bar is the logo and one button. The button opens a full-window menu: all 15 sections with a hover preview, a search (`/`), a language switch, the Fun and Serious voices, the main calls to action and a copy-link button. Esc closes it.
+- **Languages.** English and French. `?lang=fr` forces one, otherwise the browser language decides. Adding a language means adding one file in `i18n/`.
+- **Serious mode.** `?serious` (or the menu) removes the Bubbles voice, the paw cursor and the motion effects. The content stays.
+- **Cursor and motion.** A kitty-paw cursor and a short paw-print trail on fine pointers only. Reduced-motion users get fades and no movement.
+
+Translating the page: `npm run i18n` extracts the English strings to `i18n/en.json`. Then `python3 scripts/translate-site.py fr` sends only missing strings to OpenRouter (the inference is billed to your OpenRouter account), and `--review` asks a second model to proofread. `npm run i18n:check` verifies that tags, placeholders, URLs, numbers and code spans survive translation. An edited English string falls back to English until it is translated again. The repository documents under `docs/` stay in English.
 
 ## References
 

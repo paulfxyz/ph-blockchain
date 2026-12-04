@@ -1,0 +1,87 @@
+[
+ {
+  "key": "162umr557bd",
+  "problem": "Missing non-breaking space before '?'",
+  "fix": "Que se passe-t-il si le recours aboutit ?"
+ },
+ {
+  "key": "16lg7rctcqy",
+  "problem": "Missing non-breaking space before '?'",
+  "fix": "Pourquoi ne pas publier ces données d'entrée ?"
+ },
+ {
+  "key": "17qht9wtiij",
+  "problem": "Missing non-breaking space before '?'",
+  "fix": "Mon pseudo est-il public par défaut ?"
+ },
+ {
+  "key": "1tqjqwaz7tm",
+  "problem": "Regular space before semicolon instead of non-breaking space (U+00A0)",
+  "fix": "Le logo est là pour le clin d'œil ; la spécification parle bien de journal de transparence."
+ },
+ {
+  "key": "1ulz17h52sk",
+  "problem": "Missing non-breaking space (U+00A0) before '?'",
+  "fix": "Les rapports par cohorte sont-ils anonymes ?"
+ },
+ {
+  "key": "1whq29h7p34",
+  "problem": "Missing non-breaking space (U+00A0) before '?'",
+  "fix": "Que reste-t-il après la dissociation ?"
+ },
+ {
+  "key": "22e0p10a2tv",
+  "problem": "Missing non-breaking space before '?'",
+  "fix": "Pourquoi faire un ancrage ailleurs ?"
+ },
+ {
+  "key": "23h38qzolj3",
+  "problem": "Missing non-breaking space before '?'",
+  "fix": "N'importe qui peut-il faire la vérification hors ligne ?"
+ },
+ {
+  "key": "24822pfxnkg",
+  "problem": "Missing non-breaking space before ';'",
+  "fix": "Oui ; l'affichage cesse et le lien vers les données annexes est supprimé."
+ },
+ {
+  "key": "2clfuuxwtc6",
+  "problem": "Missing non-breaking space (U+00A0) before semicolon.",
+  "fix": "Non ; il peut simplement s'agir d'un nouveau compte."
+ },
+ {
+  "key": "2dex7nggb52",
+  "problem": "Missing non-breaking space (U+00A0) before question mark.",
+  "fix": "Le système peut-il exclure un vote sans que ça se voie ?"
+ },
+ {
+  "key": "3nmk1elect",
+  "problem": "Missing non-breaking space (U+00A0) before question mark.",
+  "fix": "Pourquoi parler de « blockchain », alors ?"
+ },
+ {
+  "key": "59mw2nha5f",
+  "problem": "Regular space instead of non-breaking space (U+00A0) before '?'",
+  "fix": "Les témoins voient-ils l'identité des votants ?"
+ },
+ {
+  "key": "7n00fzgmv4",
+  "problem": "Regular space instead of non-breaking space (U+00A0) before '?'",
+  "fix": "Les votes sont-ils inscrits sur Bitcoin ?"
+ },
+ {
+  "key": "j4elsgu895",
+  "problem": "Missing non-breaking space (U+00A0) before '?'",
+  "fix": "Pourquoi ne pas supprimer la feuille ?"
+ },
+ {
+  "key": "l0gflung89",
+  "problem": "Missing non-breaking space (U+00A0) before '?'",
+  "fix": "Les makers peuvent-ils contourner les règles de classement FOSS ?"
+ },
+ {
+  "key": "l483q3qboa",
+  "problem": "Missing non-breaking space (U+00A0) before '?'",
+  "fix": "Product Hunt peut-il modifier un vote en secret ?"
+ }
+]

@@ -1,0 +1,115 @@
+{
+ "ps": [
+  {
+   "p": "Nobody outside can recompute the daily rank",
+   "problem": "Product Hunt's rank decides who gets the day, but there is no tape. Nobody outside can check which votes counted, when they landed, or how they were weighted.",
+   "fix": "A public, append-only Merkle log of vote events plus an open, integer-only scorer. Every displayed score says \"as of tree size N\" and anyone can replay it.",
+   "tradeoff": "Inputs that stay private (device and network evidence) cannot be replayed by the public. Independent auditors and published methodology fill that gap.",
+   "doc": "docs/PROTOCOL.md"
+  },
+  {
+   "p": "An operator could show different histories to different people",
+   "problem": "Whoever runs a log can sign one history for you and a different one for a journalist. A signature alone cannot tell the two apart.",
+   "fix": "Independent witnesses verify that each new checkpoint extends the last and only then cosign (C2SP). Clients require k of n. See the recorded split-view run above.",
+   "tradeoff": "Needs genuinely independent witnesses and clients that enforce the quorum. 2k-n colluding witnesses can still fork.",
+   "doc": "docs/PROTOCOL.md"
+  },
+  {
+   "p": "\"Anchored on Bitcoin\" does not stop rewrites (v0.1 claimed it did)",
+   "problem": "v0.1 said a Bitcoin timestamp every 10 minutes would stop rewrites. A timestamp only proves a root existed before a time; an operator can stamp two conflicting roots, and OpenTimestamps is accurate to hours.",
+   "fix": "Witnesses are the split-view defence. RFC 3161 timestamps from two authorities, hourly OpenTimestamps, and an optional daily root on an L2 add independent time evidence. Never per vote.",
+   "tradeoff": "OpenTimestamps is accurate to hours, not minutes. Fewer \"on-chain\" headlines.",
+   "doc": "docs/BLOCKCHAIN-OPTIONS.md"
+  },
+  {
+   "p": "A stable voter pseudonym turns the log into a dossier",
+   "problem": "v0.1 published one stable pseudonym per voter. One timing join against any visible activity feed re-identifies the entire history, and deleting a salt does not unlink it.",
+   "fix": "Random vote refs, per-product nullifiers (one vote per account per product, unlinkable across products), banded inputs, minute-bucketed time. Identity is an opt-in, mutable sidecar outside the log.",
+   "tradeoff": "The public can no longer recompute an account's trust from its cross-product history; some inputs become operator-attested bands.",
+   "doc": "docs/PRIVACY.md"
+  },
+  {
+   "p": "Cohort filters let anyone single out one voter",
+   "problem": "Two harmless-looking counts, \"accounts over a year\" and \"the same, excluding strong ID\", subtract to reveal one person.",
+   "fix": "Fixed, non-overlapping reports. None under 100 votes. Cells under 20 suppressed, plus a complementary cell. Optional seeded differential privacy.",
+   "tradeoff": "Editors lose arbitrary slicing.",
+   "doc": "docs/PRIVACY.md"
+  },
+  {
+   "p": "Flat +1 for free and open source is a sybil surface",
+   "problem": "With a flat +1 and no damping, 600 undetected fake accounts add exactly 600 points. A licence says nothing about whether an account is a person, and \"public scrutiny bounds it\" was false.",
+   "fix": "A named policy with a default admission gate, audit signals on every tier, adjudicated zeroing and a published simulation of the cost. Raw, Clean and Kitty shown side by side.",
+   "tradeoff": "Honest newcomers invited by a maker are discounted by the gate. The lab shows by how much.",
+   "doc": "docs/ALGORITHM.md"
+  },
+  {
+   "p": "Honest votes lost weight when others cheated, and rivals could flood a launch",
+   "problem": "v0.1 counted fraud-confirmed accounts toward a cluster, so nine confirmed fakes halved an honest 0.6 vote to 0.3. Launch-wide \"fresh share\" damping also let a rival flood a launch to depress honest votes.",
+   "fix": "A ballot's weight depends only on its own account and its own linked cluster. Fraud-confirmed and ineligible ballots are excluded before any context is computed. Burst becomes an audit signal, never a penalty on others. Each rule is a test.",
+   "tradeoff": "Some real farms go unpunished until reviewed by a human.",
+   "doc": "docs/ALGORITHM.md"
+  },
+  {
+   "p": "\"Free and open source\" is easy to fake",
+   "problem": "A LICENSE file at the root can hide a closed core, a paid /ee folder, or a pricing page that appears on day 8. One false label upgrades hundreds of honest votes without buying a single voter.",
+   "fix": "Four predicates (OSI-complete, zero-extraction free, no funnel, free entry), verification from source, 30-day multi-vantage monitoring, a covenant of about 180 days and an optional bond. The tier used is the latest resolved one, not the one at cast time.",
+   "tradeoff": "More friction for makers; a review panel that costs money.",
+   "doc": "docs/CLASSIFICATION.md"
+  },
+  {
+   "p": "Floating-point scores differ between machines",
+   "problem": "Math.exp and Math.sqrt are not required to be bit-identical across engines, so two machines can disagree about a score by one unit in the last place.",
+   "fix": "Integer basis points and two committed lookup tables whose hash is pinned in the published algorithm event. A test fails the build if the scorer ever calls Math.*.",
+   "tradeoff": "Parameters are tables, not formulas.",
+   "doc": "docs/ALGORITHM.md"
+  },
+  {
+   "p": "Votes could be dropped or backdated",
+   "problem": "An outbox poller reading \"id greater than last seen\" silently skips a vote that commits late, and an operator can blame \"outbox lag\" for backdated votes.",
+   "fix": "Receipts with a 60 second inclusion deadline, canary votes, monitors, explicit day open and close entries, and a \"late\" flag. A receipt without inclusion is evidence.",
+   "tradeoff": "A vote dropped before any receipt was issued leaves no trace. Votes during an outage miss the daily cut unless an outage entry covers them.",
+   "doc": "docs/PROTOCOL.md"
+  },
+  {
+   "p": "A public fraud label is an accusation",
+   "problem": "Publishing \"fraud-confirmed\" beside a named account is the operator asserting a fact, in a log that cannot be edited.",
+   "fix": "Three states: private review flag, weight held (shown as \"pending\"), then a reason-coded weight change. Appeals restore weight without a badge. No public offender list.",
+   "tradeoff": "Less community shaming power. More reviewer workload.",
+   "doc": "docs/GOVERNANCE.md"
+  }
+ ],
+ "tl": [
+  {
+   "t": "0 · Reference",
+   "d": "Spec, log, witnesses, scorer, simulations, vectors, this page. Done."
+  },
+  {
+   "t": "1 · Shadow mode",
+   "d": "Public-data collector, classifier with an \"unknown\" tier, proxy ranker, static board. No permission needed."
+  },
+  {
+   "t": "2 · Counsel and DPIA",
+   "d": "60-minute counsel review. If it says no, the project narrows."
+  },
+  {
+   "t": "3 · Read-only pilot",
+   "d": "One historical day through the full pipeline on a sandbox export."
+  },
+  {
+   "t": "4 · Dual-write",
+   "d": "Outbox in the vote transaction, tiles, witnesses, anchors. No change to ranking."
+  },
+  {
+   "t": "5 · Cards and reports",
+   "d": "Transparency card for every tier; fixed cohort reports."
+  },
+  {
+   "t": "6 · Clean and Kitty tabs",
+   "d": "Both views live, labelled, with working appeals."
+  },
+  {
+   "t": "7 · Bounty and audit",
+   "d": "Public bounty and independent audit. Publish the embarrassing findings too."
+  }
+ ]
+}

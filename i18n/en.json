@@ -1,0 +1,2850 @@
+{
+ "102nmb26bdo": {
+  "en": "k-anonymity / suppression",
+  "where": "learn:glossary"
+ },
+ "108lkbk9ghu": {
+  "en": "one ten-thousandth; used so signed data has no floating point.",
+  "where": "learn:glossary"
+ },
+ "1090y3ter7g": {
+  "en": "Flat +1 is an arbitrage cliff; domain verification beat phone verification; <code>tierAtCast</code> preserves stolen weight; the licence check is gameable.",
+  "where": "review"
+ },
+ "10jzzk9hxr2": {
+  "en": "<span data-fun data-t>Count the <em>kitties.</em><br>Check the count.</span><span data-serious hidden data-t>A public log<br>for launch-day <em>votes.</em></span>",
+  "where": "top"
+ },
+ "10k6exznxwv": {
+  "en": "Transparency card",
+  "where": "learn:glossary"
+ },
+ "10l117wgvtx": {
+  "en": "An external anchor adds evidence against later backdating; it does not stop split views.",
+  "where": "learn:faq"
+ },
+ "10m9zxdp5z": {
+  "en": "TAMPERING DETECTED: {n} entries no longer match the signed, witnessed roots.",
+  "where": "app.js"
+ },
+ "10o96u71q7x": {
+  "en": "Why a few hundred votes decide the day, and why nobody outside can recompute the rank.",
+  "where": "menu"
+ },
+ "10onkey82q": {
+  "en": "a rule limiting how much linked accounts can add in total.",
+  "where": "learn:glossary"
+ },
+ "10q5nd2mg30": {
+  "en": "Valid: {n} events, every checkpoint root recomputed from the JSON in your browser.",
+  "where": "app.js"
+ },
+ "10t0oveqwbk": {
+  "en": "Trust {trust} × tier multiplier {mult} = {weight}.",
+  "where": "app.js"
+ },
+ "10x5kc4xwpo": {
+  "en": "overview summary three ideas intro",
+  "where": "menu [data-k]"
+ },
+ "10xarefbtpa": {
+  "en": "Gossip",
+  "where": "learn:glossary"
+ },
+ "1107hjawjy0": {
+  "en": "Public plane",
+  "where": "privacy"
+ },
+ "110gu7u4sf5": {
+  "en": "Public per-account trust and tests",
+  "where": "review"
+ },
+ "1134jx0j941": {
+  "en": "Three ideas in 30 seconds: a witnessed log, three numbers per launch, and honest limits.",
+  "where": "menu"
+ },
+ "1172ud7r4s": {
+  "en": "Verify the log",
+  "where": "log"
+ },
+ "119ei0s4cdb": {
+  "en": "Inputs that stay private (device and network evidence) cannot be replayed by the public. Independent auditors and published methodology fill that gap.",
+  "where": "solutions"
+ },
+ "119tzv1mrs": {
+  "en": "<span class=\"mb-txt\"><span class=\"mb-open\" data-t>Menu</span><span class=\"mb-close\" data-t>Close</span></span> <span class=\"mb-icon\" aria-hidden=\"true\"><i></i><i></i><i></i></span>",
+  "where": "head"
+ },
+ "11bheezor9p": {
+  "en": "Why arbitrary cohort filters are gone",
+  "where": "privacy"
+ },
+ "11egcr5xa1v": {
+  "en": "Free, closed source, no upsell",
+  "where": "lab"
+ },
+ "11gfjkqnr1w": {
+  "en": "Open source plus a paid funnel",
+  "where": "classify"
+ },
+ "11gpfywaeqx": {
+  "en": "plan roadmap shadow mode pilot kill criteria",
+  "where": "menu [data-k]"
+ },
+ "11lwonola9x": {
+  "en": "How are algorithm changes governed?",
+  "where": "learn:faq"
+ },
+ "11m8x1hliba": {
+  "en": "Model review",
+  "where": "menu"
+ },
+ "11pjvg8nfze": {
+  "en": "Paid, trial or credits only",
+  "where": "classify"
+ },
+ "11uawhcits9": {
+  "en": "A LICENSE file at the root can hide a closed core, a paid /ee folder, or a pricing page that appears on day 8. One false label upgrades hundreds of honest votes without buying a single voter.",
+  "where": "solutions"
+ },
+ "11v66zrvd6d": {
+  "en": "Behaviour",
+  "where": "app.js"
+ },
+ "11xj1ol8q0t": {
+  "en": "a tree of hashes that authenticates many records with one root.",
+  "where": "learn:glossary"
+ },
+ "11xr3l9qjr9": {
+  "en": "neutral",
+  "where": "attacks"
+ },
+ "121ofoh1kg3": {
+  "en": "4 numbers · third-party data",
+  "where": "menu"
+ },
+ "122fab50ayg": {
+  "en": "No audit flags.",
+  "where": "app.js"
+ },
+ "12ah9mokwyl": {
+  "en": "Math.exp and Math.sqrt are not required to be bit-identical across engines, so two machines can disagree about a score by one unit in the last place.",
+  "where": "solutions"
+ },
+ "12fy0y9m2u9": {
+  "en": "FOSS + 150 aged bought accounts",
+  "where": "attacks"
+ },
+ "12knrcqspc6": {
+  "en": "a measure that becomes a target stops being a good measure.",
+  "where": "learn:glossary"
+ },
+ "12lody96ivg": {
+  "en": "sibling hashes showing a particular entry belongs to a claimed root.",
+  "where": "learn:glossary"
+ },
+ "12m5n7h61io": {
+  "en": "Verify a four-leaf proof by hand",
+  "where": "learn:exercises"
+ },
+ "12nl6nd2gdu": {
+  "en": "No; at most a batched root is timestamped.",
+  "where": "learn:faq"
+ },
+ "12pmc1q6th8": {
+  "en": "Inspect one account",
+  "where": "lab"
+ },
+ "12u9t17k2ax": {
+  "en": "PRIVACY.md",
+  "where": "objections"
+ },
+ "12xebl3qica": {
+  "en": "Complete-source verification, multi-vantage 30-day monitoring, covenant",
+  "where": "objections"
+ },
+ "12xovpcetev": {
+  "en": "Honest launch",
+  "where": "lab"
+ },
+ "13092cirwv1": {
+  "en": "Can I withdraw public mode?",
+  "where": "learn:faq"
+ },
+ "13oam4kf6bx": {
+  "en": "Blocks and entries",
+  "where": "log"
+ },
+ "13oosomnw6v": {
+  "en": "What is the minimum viable success?",
+  "where": "learn:faq"
+ },
+ "13twmuzvcv8": {
+  "en": "5 tiers · 28 edge cases",
+  "where": "menu"
+ },
+ "148wxwgq8fw": {
+  "en": "A signed promise of inclusion that you can demand once the deadline passes.",
+  "where": "learn:faq"
+ },
+ "14n9dkmyfub": {
+  "en": "Witnesses make it decentralised",
+  "where": "learn:myths"
+ },
+ "14oo2p0nx8a": {
+  "en": "Stable handles, exact times and reasons for everyone. It enables maker pressure (\"who did not vote for me\"), harassment and an erasure problem. Documented, not advised.",
+  "where": "privacy"
+ },
+ "14p3yf65h6": {
+  "en": "a structured assessment of high-risk processing.",
+  "where": "learn:glossary"
+ },
+ "14t4bvk55iw": {
+  "en": "11 problems · 11 fixes",
+  "where": "menu"
+ },
+ "14ywu4sxfq4": {
+  "en": "Break a cohort report, then repair it",
+  "where": "learn:exercises"
+ },
+ "15d4wkgeslk": {
+  "en": "Twenty launches",
+  "where": "day [aria-label]"
+ },
+ "15h0vq3tqmx": {
+  "en": "A witnessed upvote log (RFC 9162) plus an open scoring function. Try the real scorer in your browser. MIT.",
+  "where": "head [content]"
+ },
+ "15ksv8rwz29": {
+  "en": "The whole thing in 30 seconds",
+  "where": "summary"
+ },
+ "15nz0fa6dzq": {
+  "en": "Lawful basis",
+  "where": "learn:glossary"
+ },
+ "15pxib9yus7": {
+  "en": "Three states: private review flag, weight held (shown as \"pending\"), then a reason-coded weight change. Appeals restore weight without a badge. No public offender list.",
+  "where": "solutions"
+ },
+ "15q77o7fmz0": {
+  "en": "Not affiliated with, endorsed by, or sponsored by Product Hunt. Product Hunt is a trademark of its owner. The Bubbles reference is parody and homage; the cat is original artwork and no show assets are used. The simulations are synthetic and reflect assumed behaviours, not Product Hunt data or any real maker. Nothing here is legal advice.",
+  "where": "run"
+ },
+ "160q4qqb7j4": {
+  "en": "Can FOSS be brigaded?",
+  "where": "learn:faq"
+ },
+ "161vhgo3790": {
+  "en": "No; they see checkpoints (size and root).",
+  "where": "learn:faq"
+ },
+ "162fa9miqq5": {
+  "en": "Not without invalidating later commitments or showing an inconsistent history to someone who checks witnessed checkpoints.",
+  "where": "learn:faq"
+ },
+ "162umr557bd": {
+  "en": "What happens after a successful appeal?",
+  "where": "learn:faq"
+ },
+ "164mxnl2j1n": {
+  "en": "Sequencer",
+  "where": "learn:glossary"
+ },
+ "169htb1cibu": {
+  "en": "Who contributed what",
+  "where": "lab"
+ },
+ "16d82ns2djc": {
+  "en": "Build a launch from four kinds of voters. This page runs the same dependency-free module that the repository tests, with integer-only arithmetic (<code>algorithm.js</code>). Pick a tier and a Kitty policy, then watch what each number does.",
+  "where": "lab"
+ },
+ "16lg7rctcqy": {
+  "en": "Why not publish those inputs?",
+  "where": "learn:faq"
+ },
+ "16ln6vn9ka3": {
+  "en": "One historical day through the full pipeline on a sandbox export.",
+  "where": "plan"
+ },
+ "16tuxrnvfo0": {
+  "en": "Copy page link",
+  "where": "menu"
+ },
+ "16vn4w5d3lm": {
+  "en": "CLASSIFICATION.md",
+  "where": "objections"
+ },
+ "16zil3mazq5": {
+  "en": "The operator signs everything; where is voter authenticity",
+  "where": "objections"
+ },
+ "16zme9uqb3b": {
+  "en": "The hardest questions, answered honestly.",
+  "where": "menu"
+ },
+ "176wsnzladi": {
+  "en": "20 free credits, then a subscription",
+  "where": "classify"
+ },
+ "177watzq6vk": {
+  "en": "Sybil attack",
+  "where": "learn:glossary"
+ },
+ "17amgg6wl5f": {
+  "en": "Kitty lab",
+  "where": "menu"
+ },
+ "17cgg4r4ope": {
+  "en": "max(0.40, trust) with a 5.0 cluster cap. Bounded upside for a farm, still a subsidy.",
+  "where": "attacks"
+ },
+ "17d3ccfmw57": {
+  "en": "Engagement",
+  "where": "app.js"
+ },
+ "17g5zazfp9z": {
+  "en": "Clone it, test it, verify it.",
+  "where": "menu"
+ },
+ "17kfj3p68t8": {
+  "en": "Reviewed votes in 90 days: <span id=\"ac-histV\"></span>",
+  "where": "lab"
+ },
+ "17qht9wtiij": {
+  "en": "Is my handle public by default?",
+  "where": "learn:faq"
+ },
+ "17u6fh54e0g": {
+  "en": "Accounts, IPs, devices, trust inputs, review evidence, keys and the opt-in identity sidecar. Never leaves the database.",
+  "where": "privacy"
+ },
+ "1867b8epcyi": {
+  "en": "Eleven problems, eleven fixes",
+  "where": "solutions"
+ },
+ "187trgnvdck": {
+  "en": "Zero-extraction free",
+  "where": "classify"
+ },
+ "18je133rbeq": {
+  "en": "Unofficial proposal to Product Hunt · MIT · v1.1. Not affiliated with Product Hunt. This is the same content without the character voice.",
+  "where": "top"
+ },
+ "18k0s0488nm": {
+  "en": "Mode C · not recommended",
+  "where": "privacy"
+ },
+ "18r5oeyvk9w": {
+  "en": "records that each commit to the previous record's hash. (v1.1 drops it from leaves; consistency proofs replace it.)",
+  "where": "learn:glossary"
+ },
+ "18tpci2jt91": {
+  "en": "Overview",
+  "where": "menu"
+ },
+ "18w7yj4k4tu": {
+  "en": "Break the log",
+  "where": "menu"
+ },
+ "18xade0qgzr": {
+  "en": "What does a receipt add?",
+  "where": "learn:faq"
+ },
+ "18z2756vo67": {
+  "en": "OpenTimestamps and similar anchors prove that a root existed before a time. They do not stop an operator from stamping two roots. Only witnesses do. With <i>n</i> witnesses and threshold <i>k</i>, it takes 2k-n colluding witnesses to fork; we recommend 5-of-7.",
+  "where": "log"
+ },
+ "194vxhiys3b": {
+  "en": "Yes: hashes, proofs, signatures and the arithmetic of published integer weights.",
+  "where": "learn:faq"
+ },
+ "19b0h9gm9oc": {
+  "en": "Why drop the hash chain from entries?",
+  "where": "learn:faq"
+ },
+ "19hum74jl5o": {
+  "en": "Raw",
+  "where": "attacks, day, app.js"
+ },
+ "19oe9ouc9hk": {
+  "en": "Kitty (gated)",
+  "where": "app.js"
+ },
+ "19uvfvxbgv5": {
+  "en": "Why hide individual trust scores?",
+  "where": "learn:faq"
+ },
+ "1a2r58tlawp": {
+  "en": "Issue a token or write votes to a public chain",
+  "where": "plan"
+ },
+ "1a5g6rtexd2": {
+  "en": "Can a rival sabotage a commercial launch?",
+  "where": "learn:faq"
+ },
+ "1a76zlzljzq": {
+  "en": "Reviewed history",
+  "where": "app.js"
+ },
+ "1aexm2oralx": {
+  "en": "Clean",
+  "where": "lab, attacks, day, app.js"
+ },
+ "1aoivkxwzdl": {
+  "en": "Every file needed to build and run it is public under an OSI-approved licence. No BSL, SSPL, Elastic, FSL, PolyForm or Commons Clause.",
+  "where": "classify"
+ },
+ "1awoxva4x0i": {
+  "en": "Merkle tree",
+  "where": "learn:glossary"
+ },
+ "1b20hdh3pc9": {
+  "en": "Four predicates, decision tree, 28 edge cases, fast-track dispute with micro-bond",
+  "where": "objections"
+ },
+ "1b5aqmv19v": {
+  "en": "Enter &rarr;",
+  "where": "menu"
+ },
+ "1b6w90kx9a6": {
+  "en": "MIT repo, maker sells managed hosting",
+  "where": "classify"
+ },
+ "1baqvo4bde9": {
+  "en": "Cohort",
+  "where": "learn:glossary"
+ },
+ "1bjet2ulmli": {
+  "en": "$0 for every feature for every user, forever. No ads, no data sale, no affiliate injection. Optional zero-gate donations are fine.",
+  "where": "classify"
+ },
+ "1bk4frt0ifx": {
+  "en": "It proves the committed records were not silently changed, not that the voters were honest",
+  "where": "learn:myths"
+ },
+ "1blh0dqm926": {
+  "en": "Inclusion proofs cannot show completeness. Receipts with a deadline, canary votes and monitors are the answer.",
+  "where": "learn:faq"
+ },
+ "1bmup8qeh27": {
+  "en": "On a launch tiered",
+  "where": "lab"
+ },
+ "1bp3ysnndf4": {
+  "en": "Yes, which is why the default policy is gated and why audit signals apply to every tier.",
+  "where": "learn:faq"
+ },
+ "1btkekjsvpk": {
+  "en": "A public, append-only Merkle log of vote events plus an open, integer-only scorer. Every displayed score says \"as of tree size N\" and anyone can replay it.",
+  "where": "solutions"
+ },
+ "1bv7hvch5hh": {
+  "en": "Learn it, then try to break it",
+  "where": "learn"
+ },
+ "1bxcfqfmhxz": {
+  "en": "Inclusion proof",
+  "where": "learn:glossary"
+ },
+ "1c4ahmukpx": {
+  "en": "Only if you opt in or as part of a protected aggregate.",
+  "where": "learn:faq"
+ },
+ "1c5yn62ptwq": {
+  "en": "Witnesses receive checkpoints only (a root and a size), never voter payloads. Do not list imaginary witness logos",
+  "where": "objections"
+ },
+ "1ciowfiay4v": {
+  "en": "Publish score arithmetic and the parts that affected a product; delay live detector thresholds by 30 to 90 days",
+  "where": "objections"
+ },
+ "1cusoi7h0sj": {
+  "en": "Basis point",
+  "where": "learn:glossary"
+ },
+ "1cxxwjk9tr6": {
+  "en": "Editors lose arbitrary slicing.",
+  "where": "solutions"
+ },
+ "1d3830wqgab": {
+  "en": "search",
+  "where": "menu"
+ },
+ "1d592j1nv1t": {
+  "en": "Honest votes lost weight when others cheated, and rivals could flood a launch",
+  "where": "solutions"
+ },
+ "1d8emxg5mtn": {
+  "en": "FOSS flat +1 is the farm's new objective",
+  "where": "objections"
+ },
+ "1dbkekowuoh": {
+  "en": "Mode B · opt-in",
+  "where": "privacy"
+ },
+ "1dgd4tnoocc": {
+  "en": "Fake",
+  "where": "day"
+ },
+ "1dqos5smn3x": {
+  "en": "Act",
+  "where": "menu"
+ },
+ "1dwn83ze86d": {
+  "en": "Per-entry hash chain",
+  "where": "review"
+ },
+ "1e3x657ag8w": {
+  "en": "One false label can upgrade hundreds of honest votes without buying a single voter. So classification is verified from source, monitored for about 180 days, bonded and reversible. The 28 edge cases and the decision tree are in <a href=\"https://github.com/paulfxyz/ph-blockchain/blob/main/docs/CLASSIFICATION.md\">CLASSIFICATION.md</a>.",
+  "where": "classify"
+ },
+ "1ec5wtba97r": {
+  "en": "Does a low trust score mean cheating?",
+  "where": "learn:faq"
+ },
+ "1ecdlb1cdnb": {
+  "en": "Security",
+  "where": "objections"
+ },
+ "1eigkpyvv93": {
+  "en": "Product Hunt",
+  "where": "objections"
+ },
+ "1ek4bsunbxd": {
+  "en": "A few hundred votes decide the day",
+  "where": "problem"
+ },
+ "1eu1ijqw43b": {
+  "en": "Two products are glued together: a tamper-evident log, and an editorial policy. The log does not need the policy. Ship the Clean tab (tier-neutral) as default; Kitty is a co-equal, labelled opt-in index",
+  "where": "objections"
+ },
+ "1euwpu45lhe": {
+  "en": "Differencing and background knowledge defeat it",
+  "where": "learn:myths"
+ },
+ "1evk0zw67on": {
+  "en": "a value that fixes later verification to particular content.",
+  "where": "learn:glossary"
+ },
+ "1f4w9dgu4ed": {
+  "en": "Product tier",
+  "where": "lab"
+ },
+ "1f56z3l60fi": {
+  "en": "Forty glossary terms, twelve myths, thirty questions and eight exercises, taken from <a href=\"https://github.com/paulfxyz/ph-blockchain/blob/main/docs/LEARNING.md\">LEARNING.md</a>. Run <code>npm run lab</code> to do the exercises in a terminal.",
+  "where": "learn"
+ },
+ "1f6a3xiax3r": {
+  "en": "More friction for makers; a review panel that costs money.",
+  "where": "solutions"
+ },
+ "1fidb0j0tnn": {
+  "en": "Three numbers",
+  "where": "summary"
+ },
+ "1fkdkhq1et6": {
+  "en": "Phone",
+  "where": "lab"
+ },
+ "1fp954mhxh2": {
+  "en": "A public log",
+  "where": "summary"
+ },
+ "1frxzz5ug70": {
+  "en": "\"Upvoter lists are already visible\"",
+  "where": "review"
+ },
+ "1g5m44y1rji": {
+  "en": "Goodhart's law",
+  "where": "learn:glossary"
+ },
+ "1g6erd7mf00": {
+  "en": "That a product classification is correct (\"is it really free?\").",
+  "where": "limits"
+ },
+ "1gdss5tgcte": {
+  "en": "Honest claim is \"tamper-evident record of PH's assertions\"; per-device signed vote intents are the upgrade",
+  "where": "objections"
+ },
+ "1gn83m90u4d": {
+  "en": "v0.1 said a Bitcoin timestamp every 10 minutes would stop rewrites. A timestamp only proves a root existed before a time; an operator can stamp two conflicting roots, and OpenTimestamps is accurate to hours.",
+  "where": "solutions"
+ },
+ "1gsl9ndg00y": {
+  "en": "Original art only, no show assets, parody note, serious mode, TRADEMARKS disclaimers",
+  "where": "objections"
+ },
+ "1gve5fkmtyz": {
+  "en": "Read the proposal",
+  "where": "menu, top"
+ },
+ "1gvew4dkowj": {
+  "en": "20 launches · 6 views",
+  "where": "menu"
+ },
+ "1gy1adtj3xg": {
+  "en": "Entry #{n} was edited (product changed to \"p_evil\"). Press \"Verify the log\".",
+  "where": "app.js"
+ },
+ "1h3lovz5gkl": {
+  "en": "learn glossary myths questions exercises education",
+  "where": "menu [data-k]"
+ },
+ "1h4p84f1r4h": {
+  "en": "Kept, with a guard",
+  "where": "review"
+ },
+ "1h4rj6od41j": {
+  "en": "a witness's signature endorsing a checkpoint it verified.",
+  "where": "learn:glossary"
+ },
+ "1halwlo0ryk": {
+  "en": "Pseudonymisation",
+  "where": "learn:glossary"
+ },
+ "1hkf4wajk91": {
+  "en": "A restore event; no badge remains.",
+  "where": "learn:faq"
+ },
+ "1i7l42cg7kt": {
+  "en": "Farm attack",
+  "where": "lab"
+ },
+ "1ia88la09e3": {
+  "en": "Kitty flat",
+  "where": "attacks, app.js"
+ },
+ "1j1z599bf34": {
+  "en": "Not the private inputs; that boundary is stated, and auditors fill the gap.",
+  "where": "learn:faq"
+ },
+ "1jc8j3bcigc": {
+  "en": "rules that make equivalent data serialise to exactly the same bytes.",
+  "where": "learn:glossary"
+ },
+ "1jfcqrtut0n": {
+  "en": "False data can be immutably false",
+  "where": "learn:myths"
+ },
+ "1jj90rwakwx": {
+  "en": "They may not, and the license allows anyone to run a rival reproducible ranking on public data. The realistic ask is a 90-day shadow experiment with a named owner and a counsel review",
+  "where": "objections"
+ },
+ "1jl7t5gb5wl": {
+  "en": "Understand",
+  "where": "menu"
+ },
+ "1jml88cxxjk": {
+  "en": "Public trust bands are a harassment feature",
+  "where": "objections"
+ },
+ "1juwee4fy83": {
+  "en": "Cohort filters let anyone single out one voter",
+  "where": "solutions"
+ },
+ "1jxrbwdaptc": {
+  "en": "Attack scenarios",
+  "where": "attacks [aria-label]"
+ },
+ "1k9is3ste9l": {
+  "en": "Can anyone reproduce trust scores?",
+  "where": "learn:faq"
+ },
+ "1k9rfrj5jn1": {
+  "en": "Publishing \"fraud-confirmed\" beside a named account is the operator asserting a fact, in a log that cannot be edited.",
+  "where": "solutions"
+ },
+ "1kejhjj05vf": {
+  "en": "KITTY",
+  "where": "lab"
+ },
+ "1kf5bzh4gbp": {
+  "en": "We changed it: privacy plane, no witness logos",
+  "where": "objections"
+ },
+ "1khgh0fwpbh": {
+  "en": "Four yes-or-no questions decide the tier.",
+  "where": "menu, classify"
+ },
+ "1knr6fard34": {
+  "en": "the hash committing to one log entry.",
+  "where": "learn:glossary"
+ },
+ "1kuk32wehiw": {
+  "en": "a per-context keyed value that prevents double use without revealing who used it.",
+  "where": "learn:glossary"
+ },
+ "1kygeuw85yh": {
+  "en": "review models research flaws found changed",
+  "where": "menu [data-k]"
+ },
+ "1l438o9gz6z": {
+  "en": "The honest newcomers look like a farm to any detector, and are discounted for it. That is the cost to honest newcomers.",
+  "where": "app.js"
+ },
+ "1lcetk3ay4j": {
+  "en": "Honest answer.",
+  "where": "app.js"
+ },
+ "1lhkeorrd8f": {
+  "en": "These figures are third-party estimates, not Product Hunt data. Product Hunt states rules against manipulation in its <a href=\"https://help.producthunt.com/en/articles/3615694-community-guidelines\">Community Guidelines</a> and its <a href=\"https://help.producthunt.com/en/articles/11869098-how-does-product-hunt-ensure-fair-voting-and-prevent-spam-or-vote-manipulation\">fair-voting article</a>. A public log makes that stance checkable.",
+  "where": "problem"
+ },
+ "1lk8kusk84f": {
+  "en": "Edit one `product` field in `examples/ledger.sample.json` without touching anything else. Verification fails with a root mismatch at the checkpoint covering that entry. Rebuild the whole tree yourself and ask why a witness would still refuse the rewritten history.",
+  "where": "learn:exercises"
+ },
+ "1lmmz78thh6": {
+  "en": "Correct. Receipts with a deadline, canary votes, monitors and \"as of tree size N\" are the analogue; without a relying party the log is a hobby log",
+  "where": "objections"
+ },
+ "1lnkqfdypgd": {
+  "en": "lab scorer algorithm kitty clean raw sliders account",
+  "where": "menu [data-k]"
+ },
+ "1lutmodcmml": {
+  "en": "4 · Dual-write",
+  "where": "plan"
+ },
+ "1m6zlloa6em": {
+  "en": "Whoever runs a log can sign one history for you and a different one for a journalist. A signature alone cannot tell the two apart.",
+  "where": "solutions"
+ },
+ "1mb9gwbq5l": {
+  "en": "Collect logged-in voter lists to prove a point",
+  "where": "plan"
+ },
+ "1mi3ye1tn9d": {
+  "en": "replacing identifiers while keeping the possibility of re-linking with extra information.",
+  "where": "learn:glossary"
+ },
+ "1mouzlnswww": {
+  "en": "This is a real sample log: 70 events, 4 blocks, 2 signed checkpoints and 3 witness cosignatures. Your browser recomputes every leaf hash and Merkle root from the JSON, and checks the Ed25519 signatures where it can. Change one entry, then verify again.",
+  "where": "log"
+ },
+ "1mr93kf8khq": {
+  "en": "That a reason chip was truthful, or a vote was uncompensated.",
+  "where": "limits"
+ },
+ "1mwtrk1fncm": {
+  "en": "Deleting breaks append-only verification; the safer move is not to put identity in the leaf.",
+  "where": "learn:faq"
+ },
+ "1mzne6zzt1a": {
+  "en": "Classification is bureaucratic",
+  "where": "objections"
+ },
+ "1n379r14aii": {
+  "en": "Hunted launch timeline",
+  "where": "problem"
+ },
+ "1n4vgi352ya": {
+  "en": "close",
+  "where": "menu"
+ },
+ "1n7vuh0d0hz": {
+  "en": "BSL or SSPL with free self-hosting",
+  "where": "classify"
+ },
+ "1ng8voutln0": {
+  "en": "An outbox poller reading \"id greater than last seen\" silently skips a vote that commits late, and an operator can blame \"outbox lag\" for backdated votes.",
+  "where": "solutions"
+ },
+ "1no03iovnn6": {
+  "en": "Split-view attack",
+  "where": "learn:glossary"
+ },
+ "1o8nd7ia3vs": {
+  "en": "A public fraud label is a defamation product",
+  "where": "objections"
+ },
+ "1oeixk51p2t": {
+  "en": "Per-product nullifiers, random vote refs",
+  "where": "review"
+ },
+ "1oq4d356z0h": {
+  "en": "Open algorithms are automatically fair",
+  "where": "learn:myths"
+ },
+ "1ow38ufqpf": {
+  "en": "Serious removes the jokes, the character voice, the paw cursor and the effects.",
+  "where": "menu"
+ },
+ "1oxovag0g8a": {
+  "en": "Proves",
+  "where": "limits"
+ },
+ "1oz42wx5bxk": {
+  "en": "Paid / commercial",
+  "where": "lab"
+ },
+ "1ozxy45u4qv": {
+  "en": "destroying keys so keyed references become unlinkable.",
+  "where": "learn:glossary"
+ },
+ "1p08x236udx": {
+  "en": "The original",
+  "where": "attacks"
+ },
+ "1p0tsodq6vx": {
+  "en": "Example from <code>src/reports.js</code> on a synthetic launch.",
+  "where": "privacy"
+ },
+ "1p9rcoza4ea": {
+  "en": "Signature invalid",
+  "where": "app.js"
+ },
+ "1pep3fvksir": {
+  "en": "Immutable means accurate",
+  "where": "learn:myths"
+ },
+ "1q38pcw8wb4": {
+  "en": "Retroactive recompute makes yesterday's ranking a lie",
+  "where": "objections"
+ },
+ "1q6q2pebitp": {
+  "en": "Forge a sybil attack and meet the FOSS exception",
+  "where": "learn:exercises"
+ },
+ "1q6qlyup4ph": {
+  "en": "Commercial + 250 honest maker-invited newcomers",
+  "where": "attacks"
+ },
+ "1qay1hc3lp8": {
+  "en": "A stable voter pseudonym turns the log into a dossier",
+  "where": "solutions"
+ },
+ "1qkfbn3xvz6": {
+  "en": "All four predicates",
+  "where": "classify"
+ },
+ "1qn5k6z8xr": {
+  "en": "Email",
+  "where": "lab"
+ },
+ "1qtdbueadep": {
+  "en": "Compromise",
+  "where": "attacks"
+ },
+ "1r2fnu46t0o": {
+  "en": "Run it yourself",
+  "where": "run"
+ },
+ "1r6ybao4xol": {
+  "en": "Could not load the sample ledger: {msg}",
+  "where": "app.js"
+ },
+ "1r7cgbo8wfd": {
+  "en": "Control group",
+  "where": "attacks"
+ },
+ "1rcd84tvkl3": {
+  "en": "A glossary, myths, questions and exercises, for beginners and experts.",
+  "where": "menu"
+ },
+ "1rdky9kw0ws": {
+  "en": "Kitty policy for free + open-source products",
+  "where": "lab"
+ },
+ "1rfj6s0td7l": {
+  "en": "Problem",
+  "where": "app.js"
+ },
+ "1rg0y04sokk": {
+  "en": "The replacement is a fixed, non-overlapping report. None under 100 votes, cells under 20 suppressed (plus a complementary cell), optional seeded Laplace noise at epsilon 1 per launch. Here is a real one:",
+  "where": "privacy"
+ },
+ "1rmd8hp8zxv": {
+  "en": "Eleven fixes",
+  "where": "menu"
+ },
+ "1rn2bv1whx1": {
+  "en": "The licence check is gameable",
+  "where": "objections"
+ },
+ "1rr88pqubsk": {
+  "en": "limits proves cannot honest",
+  "where": "menu [data-k]"
+ },
+ "1ru4vakrjgm": {
+  "en": "Replay",
+  "where": "learn:glossary"
+ },
+ "1s53l7u0y32": {
+  "en": "Integer basis points and two committed lookup tables whose hash is pinned in the published algorithm event. A test fails the build if the scorer ever calls Math.*.",
+  "where": "solutions"
+ },
+ "1s67c06ft2t": {
+  "en": "A stable pseudonym is a dossier; erasure is not \"delete a salt\"; arbitrary cohort filters leak; the learning pack.",
+  "where": "review"
+ },
+ "1s73yh91zk": {
+  "en": "What five frontier models found in v0.1, and what changed.",
+  "where": "menu"
+ },
+ "1samty1akeo": {
+  "en": "Tier rules",
+  "where": "classify [aria-label]"
+ },
+ "1satxad40m9": {
+  "en": "Nobody was shown a different history than anyone else (if witnesses are independent and clients check).",
+  "where": "limits"
+ },
+ "1se703h6ku1": {
+  "en": "Zero dependencies. Node 20.",
+  "where": "run"
+ },
+ "1sf64tbur96": {
+  "en": "Account age",
+  "where": "app.js"
+ },
+ "1sfoygy2efj": {
+  "en": "A vote dropped before any receipt was issued leaves no trace. Votes during an outage miss the daily cut unless an outage entry covers them.",
+  "where": "solutions"
+ },
+ "1si4l8mwrpb": {
+  "en": "A hash contains no personal data",
+  "where": "learn:myths"
+ },
+ "1sjg37djpvz": {
+  "en": "Leaf hash = SHA-256(0x00 || canonical JSON). Node hash = SHA-256(0x01 || left || right) (RFC 6962 / 9162). \"Blocks\" are <code>block.seal</code> entries for explorers; security comes from the Merkle tree, not from a chain of blocks.",
+  "where": "log"
+ },
+ "1sjqdq97wc3": {
+  "en": "What each Kitty policy does to each attack.",
+  "where": "menu"
+ },
+ "1slc9zzrmfr": {
+  "en": "The Product Hunt Blockchain: count the kitties, check the count",
+  "where": "head, head [content]"
+ },
+ "1stl8ql02xz": {
+  "en": "Serious",
+  "where": "menu"
+ },
+ "1styzbu2yqu": {
+  "en": "one operator creating many apparently independent accounts.",
+  "where": "learn:glossary"
+ },
+ "1suntujyv84": {
+  "en": "Three views",
+  "where": "objections"
+ },
+ "1svfdz72r31": {
+  "en": "Public-data collector, classifier with an \"unknown\" tier, proxy ranker, static board. No permission needed.",
+  "where": "plan"
+ },
+ "1svzsgzvne": {
+  "en": "Twenty objections; the pitch should lead with the log, not the politics; shadow mode needs no permission; tone and trademark risk.",
+  "where": "review"
+ },
+ "1szi6y3ecc9": {
+  "en": "Query counts `all = 100`, `not-phone = 99`, and identify the phone-verified voter. Replace arbitrary filters with the fixed report, add seeded Laplace noise, and measure error over 1,000 seeds.",
+  "where": "learn:exercises"
+ },
+ "1t19ei2ss0o": {
+  "en": "0 · Reference",
+  "where": "plan"
+ },
+ "1t1ik4hetck": {
+  "en": "+1 for every eligible ballot, no cap. Generous to newcomers and to sybils alike. Use only with a gate and adjudication.",
+  "where": "attacks"
+ },
+ "1t5esibn3xx": {
+  "en": "LaunchRepo summary",
+  "where": "problem"
+ },
+ "1taaemsym10": {
+  "en": "Who counts?",
+  "where": "menu"
+ },
+ "1tbqgf8gd9w": {
+  "en": "Tier",
+  "where": "day, classify"
+ },
+ "1tkj96nolx5": {
+  "en": "Fixed, non-overlapping reports. None under 100 votes. Cells under 20 suppressed, plus a complementary cell. Optional seeded differential privacy.",
+  "where": "solutions"
+ },
+ "1tlyt237c8q": {
+  "en": "Floods cannot reduce honest weights any more (tested); v1 does not beat a professional upvote market",
+  "where": "objections"
+ },
+ "1to5lsdie2k": {
+  "en": "a keyed hash used to make keyed pseudonymous references.",
+  "where": "learn:glossary"
+ },
+ "1tpz8lp3gud": {
+  "en": "Three states: private review flag, weight-held (shown as pending), and an adjudicated weight change with a reason code; never an offender registry",
+  "where": "objections"
+ },
+ "1tqjqwaz7tm": {
+  "en": "The logo is playful; the spec correctly says transparency log.",
+  "where": "learn:faq"
+ },
+ "1tvd8yd3dz7": {
+  "en": "1.00 (policy applies)",
+  "where": "classify"
+ },
+ "1u0pfo49trd": {
+  "en": "Aged bought accounts look like regulars. Nothing in the scorer can see them.",
+  "where": "app.js"
+ },
+ "1u2j0a6t91o": {
+  "en": "Rule",
+  "where": "classify"
+ },
+ "1u32n85sakg": {
+  "en": "Witnesses are the split-view defence. RFC 3161 timestamps from two authorities, hourly OpenTimestamps, and an optional daily root on an L2 add independent time evidence. Never per vote.",
+  "where": "solutions"
+ },
+ "1u8bcf7ob2m": {
+  "en": "attacks farm sybil aged policy simulation",
+  "where": "menu [data-k]"
+ },
+ "1uc1oro67ap": {
+  "en": "Link copied",
+  "where": "js/menu.js"
+ },
+ "1ulz17h52sk": {
+  "en": "Are cohort reports anonymous?",
+  "where": "learn:faq"
+ },
+ "1up8hgau0d4": {
+  "en": "Operator forks: rewrites vote #3, appends 3 more, signs with the SAME key",
+  "where": "log:splitview"
+ },
+ "1uunc8vrh5v": {
+  "en": "Voters",
+  "where": "lab"
+ },
+ "1uyniophhrz": {
+  "en": "An unofficial, MIT-licensed proposal for a public, witnessed transparency log of Product Hunt upvotes and an open, integer-only scoring function with three numbers per launch: Raw, Clean and Kitty. Reviewed by five frontier models.",
+  "where": "head [content]"
+ },
+ "1v5ejm24vy2": {
+  "en": "3 ideas · 30 seconds",
+  "where": "menu"
+ },
+ "1vdg6uz5q7z": {
+  "en": "INCONSISTENT: the log is trying to show a history that is not an extension of the one I signed",
+  "where": "log:splitview"
+ },
+ "1vqpv8zenev": {
+  "en": "Truth",
+  "where": "lab, app.js"
+ },
+ "1w0dvclds0v": {
+  "en": "Exercises (8)",
+  "where": "learn"
+ },
+ "1wd1dfav3it": {
+  "en": "{ok} of {n} witness cosignatures verify (policy needs {k})",
+  "where": "app.js"
+ },
+ "1wf2mrjhdkr": {
+  "en": "Removed from the public log; fixed cohort reports with suppression",
+  "where": "objections"
+ },
+ "1whq29h7p34": {
+  "en": "What remains after de-linking?",
+  "where": "learn:faq"
+ },
+ "1wkkykj0lje": {
+  "en": "Ed25519",
+  "where": "learn:glossary"
+ },
+ "1wsjtk29eq6": {
+  "en": "Sabotage is not solved (reports, aged accounts, rival FOSS farms)",
+  "where": "objections"
+ },
+ "1wt1bbcg78c": {
+  "en": "Parameters are tables, not formulas.",
+  "where": "solutions"
+ },
+ "1wuwsggztuw": {
+  "en": "flat: +1 for every eligible ballot (original)",
+  "where": "lab"
+ },
+ "1wyqozbzd10": {
+  "en": "Recommended pilot",
+  "where": "attacks"
+ },
+ "1x2si7f1g4u": {
+  "en": "Honest log keeps growing, 11 votes",
+  "where": "log:splitview"
+ },
+ "1x32sypru4r": {
+  "en": "Protocol and operations",
+  "where": "review"
+ },
+ "1x5zjb3svma": {
+  "en": "Open core",
+  "where": "lab"
+ },
+ "1x65485se2k": {
+  "en": "Commitment",
+  "where": "learn:glossary"
+ },
+ "1xc4iwmf1uq": {
+  "en": "PITCH.md, SHADOW-MODE.md",
+  "where": "objections"
+ },
+ "1xdptoxk0r5": {
+  "en": "Each model got a different assignment and the same 28 KB brief, through OpenRouter. We fact-checked what could be checked and rewrote the code wherever a test could prove a defect. They are AI reviewers: they agree with each other partly for training reasons, they never ran the code, and some outputs were truncated. The raw outputs are in <a href=\"https://github.com/paulfxyz/ph-blockchain/tree/main/research\">research/</a>.",
+  "where": "review"
+ },
+ "1xgif84oijc": {
+  "en": "honest",
+  "where": "app.js"
+ },
+ "1xknriqm51p": {
+  "en": "Both views live, labelled, with working appeals.",
+  "where": "plan"
+ },
+ "1xldykmrcrj": {
+  "en": "Honest paid products are punished",
+  "where": "objections"
+ },
+ "1xlp7dow6o5": {
+  "en": "Witnesses (all three): {msg}",
+  "where": "app.js"
+ },
+ "1xna6yee94p": {
+  "en": "Deleting a salt always satisfies erasure",
+  "where": "learn:myths"
+ },
+ "1xqtsqb9ttr": {
+  "en": "Audit flags: {flags} → human review triggered (scores are not changed by flags)",
+  "where": "app.js"
+ },
+ "1xssg1638v7": {
+  "en": "Added",
+  "where": "review"
+ },
+ "1xuij2401xl": {
+  "en": "HMAC",
+  "where": "learn:glossary"
+ },
+ "1xzp69z1eqw": {
+  "en": "Honest regulars",
+  "where": "app.js"
+ },
+ "1y9ph1j6ch0": {
+  "en": "day leaderboard launches ranking twenty",
+  "where": "menu [data-k]"
+ },
+ "1yb9xme12v2": {
+  "en": "You published the evasion manual",
+  "where": "objections"
+ },
+ "1ygl0qepk4a": {
+  "en": "Honest",
+  "where": "day"
+ },
+ "1yjur4lf0pr": {
+  "en": "Trade-off",
+  "where": "app.js"
+ },
+ "1yn1w47p9l5": {
+  "en": "Leaderboard view",
+  "where": "day [aria-label]"
+ },
+ "1ywu3yhht7i": {
+  "en": "Aged accounts bought on a marketplace: <span id=\"lab-aV\"></span>",
+  "where": "lab"
+ },
+ "1z05st9l2fe": {
+  "en": "\"Blockchain\" in the name will be the headline and it will be wrong",
+  "where": "objections"
+ },
+ "1z52dqhuq4u": {
+  "en": "Dig deeper",
+  "where": "menu"
+ },
+ "1z5qcscc4pb": {
+  "en": "Everyone",
+  "where": "objections"
+ },
+ "1zev0bfyztv": {
+  "en": "Honest newcomers invited by a maker are discounted by the gate. The lab shows by how much.",
+  "where": "solutions"
+ },
+ "1zmf6kxk1dt": {
+  "en": "A false positive we measured (Kitty.dev in the day simulation); appeals and invited-versus-organic comparisons",
+  "where": "objections"
+ },
+ "1zp0r4e57o8": {
+  "en": "Client accepts",
+  "where": "app.js"
+ },
+ "1ztdst5imd9": {
+  "en": "Data minimisation",
+  "where": "learn:glossary"
+ },
+ "202che8l59u": {
+  "en": "an append-only service designed so unauthorised history changes are detectable.",
+  "where": "learn:glossary"
+ },
+ "203nyztfqtl": {
+  "en": "Less community shaming power. More reviewer workload.",
+  "where": "solutions"
+ },
+ "2042qwubo46": {
+  "en": "3 · Read-only pilot",
+  "where": "plan"
+ },
+ "207xcqlwuq7": {
+  "en": "committing a log root to an external timestamp system.",
+  "where": "learn:glossary"
+ },
+ "20a150nif9i": {
+  "en": "releasing only groups of at least k records.",
+  "where": "learn:glossary"
+ },
+ "20ewg0aq51": {
+  "en": "v0.1 counted fraud-confirmed accounts toward a cluster, so nine confirmed fakes halved an honest 0.6 vote to 0.3. Launch-wide \"fresh share\" damping also let a rival flood a launch to depress honest votes.",
+  "where": "solutions"
+ },
+ "20ossj7x5mi": {
+  "en": "Novelty",
+  "where": "app.js"
+ },
+ "20pb2c39rgk": {
+  "en": "Integer-only scorer with pinned tables",
+  "where": "review"
+ },
+ "20qampmu8e7": {
+  "en": "Differential privacy protects raw public rows",
+  "where": "learn:myths"
+ },
+ "20ys8ebua0y": {
+  "en": "OpenTimestamps is accurate to hours, not minutes. Fewer \"on-chain\" headlines.",
+  "where": "solutions"
+ },
+ "2126j292buc": {
+  "en": "No token, no transfers, no investment asset.",
+  "where": "learn:faq"
+ },
+ "214pohszl63": {
+  "en": "Free entry, upsell",
+  "where": "classify"
+ },
+ "21d1jwdet6f": {
+  "en": "Full open book",
+  "where": "privacy"
+ },
+ "21e2rhwv0wv": {
+  "en": "<b>The Product Hunt Blockchain</b> · <span data-t>unofficial · MIT</span> · <a href=\"https://github.com/paulfxyz/ph-blockchain\">github.com/paulfxyz/ph-blockchain</a> · <a href=\"https://github.com/paulfxyz/ph-blockchain/blob/main/TRADEMARKS.md\" data-t>Trademarks</a>",
+  "where": "run"
+ },
+ "21gmgg6uvoh": {
+  "en": "OpenTimestamps proves the exact server time",
+  "where": "learn:myths"
+ },
+ "21iigvito9y": {
+  "en": "Law",
+  "where": "objections"
+ },
+ "21isr0dl3y4": {
+  "en": "Honest regulars: <span id=\"lab-hV\"></span>",
+  "where": "lab"
+ },
+ "21pjy7m09dh": {
+  "en": "Free, closed",
+  "where": "lab"
+ },
+ "21y0glfuoj8": {
+  "en": "of the #1's final votes are already in by 4 AM Pacific",
+  "where": "problem"
+ },
+ "220tnkveu5u": {
+  "en": "Free entry",
+  "where": "classify"
+ },
+ "222t4xuwfis": {
+  "en": "Free, no funnel, not open",
+  "where": "classify"
+ },
+ "22e0p10a2tv": {
+  "en": "Why anchor anywhere else?",
+  "where": "learn:faq"
+ },
+ "22g5zgeg9f1": {
+  "en": "Properly budgeted DP limits what a release reveals about any one person.",
+  "where": "learn:faq"
+ },
+ "22mffn3bm7s": {
+  "en": "Pseudonymous-open by default, identity opt-in and mutable, DPIA outline, retention table",
+  "where": "objections"
+ },
+ "22vlpk2ajoc": {
+  "en": "Every factor above is something a patient attacker can manufacture. The scorer filters cheap abuse; it does not prove anyone is human. Details and a worked example: <a href=\"https://github.com/paulfxyz/ph-blockchain/blob/main/docs/ALGORITHM.md\">ALGORITHM.md</a>.",
+  "where": "lab"
+ },
+ "22x0tg9loph": {
+  "en": "privacy gdpr pseudonym cohort nullifier law",
+  "where": "menu [data-k]"
+ },
+ "22yrqg8hn05": {
+  "en": "No section matches. Try another word.",
+  "where": "menu"
+ },
+ "238ssl7gkql": {
+  "en": "Ask for votes from accounts older than a year: <b id=\"dq1\"></b>. Ask again, excluding strong-ID accounts: <b id=\"dq2\"></b>. The difference is <b id=\"dq3\"></b>: one voter's verification status, revealed.",
+  "where": "privacy"
+ },
+ "23a385h4o3v": {
+  "en": "De-link honestly",
+  "where": "learn:exercises"
+ },
+ "23dii8rcjqk": {
+  "en": "The Bubbles theme, with original art and a serious mode",
+  "where": "review"
+ },
+ "23grxmdbu0b": {
+  "en": "Hunted",
+  "where": "problem"
+ },
+ "23h38qzolj3": {
+  "en": "Can anyone verify offline?",
+  "where": "learn:faq"
+ },
+ "23ley1ot7w4": {
+  "en": "Threat model and evaluation",
+  "where": "review"
+ },
+ "23v2m4a6kh5": {
+  "en": "OpenTimestamps",
+  "where": "learn:glossary"
+ },
+ "2430do65y59": {
+  "en": "Residual context and public copies can still identify someone. That is why leaves hold no identity",
+  "where": "learn:myths"
+ },
+ "24822pfxnkg": {
+  "en": "Yes; display stops and the sidecar link is removed.",
+  "where": "learn:faq"
+ },
+ "24bnm39zb11": {
+  "en": "Everything here is MIT. If Product Hunt declines, anyone can run the log and the scorer over public data and publish a reproducible rival ranking. That is the point.",
+  "where": "run"
+ },
+ "24mvi3e8lg4": {
+  "en": "Outbox in the vote transaction, tiles, witnesses, anchors. No change to ranking.",
+  "where": "plan"
+ },
+ "24qifmo3ibr": {
+  "en": "Receipts with a 60 second inclusion deadline, canary votes, monitors, explicit day open and close entries, and a \"late\" flag. A receipt without inclusion is evidence.",
+  "where": "solutions"
+ },
+ "2554s8khkhe": {
+  "en": "Reset",
+  "where": "log"
+ },
+ "256s95nznq0": {
+  "en": "KITTIES: COUNTED",
+  "where": "top"
+ },
+ "25b48ehswdy": {
+  "en": "Right. Admission gate, adjudication, audit trigger, `gated` default, simulation shows the cost",
+  "where": "objections"
+ },
+ "25fo567kt2k": {
+  "en": "\"Free and open source\" is easy to fake",
+  "where": "solutions"
+ },
+ "25qacy7rb3q": {
+  "en": "Truth rank",
+  "where": "day"
+ },
+ "25rgi1gx1cb": {
+  "en": "Launch-wide burst damping",
+  "where": "review"
+ },
+ "25tnvwd0hbs": {
+  "en": "Stated in simulation",
+  "where": "objections"
+ },
+ "25tys5xiqgq": {
+  "en": "Learning pack",
+  "where": "menu, learn [aria-label]"
+ },
+ "25yl9kwkb7v": {
+  "en": "run install clone npm test code",
+  "where": "menu [data-k]"
+ },
+ "26ctei11qv9": {
+  "en": "Honest FOSS launch",
+  "where": "attacks"
+ },
+ "26j6sb40ybs": {
+  "en": "That a vote dropped before a receipt was issued was ever cast.",
+  "where": "limits"
+ },
+ "26k1x09kzbw": {
+  "en": "Make two checkpoints of the same size and different roots, sign both with the same key, and show that witnesses cosign at most one. Then imagine all witnesses collude, and see why independence matters (`scripts/gen-splitview.js`).",
+  "where": "learn:exercises"
+ },
+ "2713svstnrc": {
+  "en": "The ledger proves votes are genuine",
+  "where": "learn:myths"
+ },
+ "27d5ljo6tde": {
+  "en": "A ballot's weight depends only on its own account and its own linked cluster. Fraud-confirmed and ineligible ballots are excluded before any context is computed. Burst becomes an audit signal, never a penalty on others. Each rule is a test.",
+  "where": "solutions"
+ },
+ "27g3b4il3ib": {
+  "en": "Jump to a section",
+  "where": "menu, menu [placeholder]"
+ },
+ "27mj4y4s5nw": {
+  "en": "Independent witnesses verify that each new checkpoint extends the last and only then cosign (C2SP). Clients require k of n. See the recorded split-view run above.",
+  "where": "solutions"
+ },
+ "27xrm04f1s": {
+  "en": "flat",
+  "where": "attacks"
+ },
+ "282d04kjo3l": {
+  "en": "Point at a section for a preview. Press / to search.",
+  "where": "menu"
+ },
+ "282fjz0bgyd": {
+  "en": "Twenty synthetic launches, re-ranked six ways.",
+  "where": "menu"
+ },
+ "282z23gr6td": {
+  "en": "Assignment",
+  "where": "review"
+ },
+ "28858ao9irc": {
+  "en": "What the log proves, and what it cannot",
+  "where": "limits"
+ },
+ "28br06zza2r": {
+  "en": "Stored weight at cast time",
+  "where": "review"
+ },
+ "28ejuc8sfx9": {
+  "en": "Usable indefinitely without payment credentials. Trials and one-time credits do not count.",
+  "where": "classify"
+ },
+ "28euw0lfavy": {
+  "en": "vote counts are hidden at the start of the day, which resets at midnight Pacific",
+  "where": "problem"
+ },
+ "28m76cx90hi": {
+  "en": "Tamper and localise the damage",
+  "where": "learn:exercises"
+ },
+ "28tcva9vqdt": {
+  "en": "Audit",
+  "where": "attacks"
+ },
+ "28xck12rv3b": {
+  "en": "Count a kitty",
+  "where": "top [aria-label]"
+ },
+ "2904qo3eyoi": {
+  "en": "Kitty floor",
+  "where": "attacks, app.js"
+ },
+ "2924ssgbrln": {
+  "en": "The plan",
+  "where": "menu"
+ },
+ "295t1a9ekhd": {
+  "en": "Transparency log",
+  "where": "learn:glossary"
+ },
+ "29i6u15kh7h": {
+  "en": "+1 if the account is 7+ days old and trust is at least 0.20. Otherwise the trust weight. Linked clusters are capped at 5.0.",
+  "where": "attacks"
+ },
+ "29ryknfy9b1": {
+  "en": "Arbitrary cohort filters",
+  "where": "review"
+ },
+ "29s9l6933tr": {
+  "en": "Anchoring",
+  "where": "learn:glossary"
+ },
+ "29tfo6nu15": {
+  "en": "Cluster cap",
+  "where": "learn:glossary"
+ },
+ "29vlour0ds3": {
+  "en": "Ed25519 signature verifies",
+  "where": "app.js"
+ },
+ "29zx0ecfmyv": {
+  "en": "Receipts and exactly-once ids",
+  "where": "review"
+ },
+ "2a1eu61ki27": {
+  "en": "We changed it: no public offender list",
+  "where": "objections"
+ },
+ "2a7g1g3xrzg": {
+  "en": "Fixed cohort reports, DP option",
+  "where": "review"
+ },
+ "2ajopi0a65c": {
+  "en": "Nullifier",
+  "where": "learn:glossary"
+ },
+ "2arq9v5s3m1": {
+  "en": "Reproduce the sample root",
+  "where": "learn:exercises"
+ },
+ "2aw5pjnzop9": {
+  "en": "Adversary",
+  "where": "review"
+ },
+ "2aztfk35c0t": {
+  "en": "English",
+  "where": "menu"
+ },
+ "2b4qmzjee5v": {
+  "en": "(changed)",
+  "where": "app.js"
+ },
+ "2b656c3f0v7": {
+  "en": "100 honest ballots, then 600 fresh farm ballots. On COMMERCIAL they add about 6 points; on FOSS under `flat` they add 600; under `gated` about 10; under `floor` about 216. Decide which policy you would defend in public and why.",
+  "where": "learn:exercises"
+ },
+ "2bddmlxc5a2": {
+  "en": "60-minute counsel review. If it says no, the project narrows.",
+  "where": "plan"
+ },
+ "2bg0ojwvxda": {
+  "en": "comparing checkpoints among clients and witnesses to detect inconsistency.",
+  "where": "learn:glossary"
+ },
+ "2bkf9lcr46t": {
+  "en": "Partly: delayed openness section in ECONOMICS",
+  "where": "objections"
+ },
+ "2bw0ls7r9cq": {
+  "en": "GDPR: public per-voter history and erasure",
+  "where": "objections"
+ },
+ "2bx6rfs1q5h": {
+  "en": "The proxy ranking never differs on contested days",
+  "where": "plan"
+ },
+ "2c00uxzg7u3": {
+  "en": "Product Hunt's rank decides who gets the day, but there is no tape. Nobody outside can check which votes counted, when they landed, or how they were weighted.",
+  "where": "solutions"
+ },
+ "2c1b2t8o03": {
+  "en": "What each policy does to each attack",
+  "where": "attacks"
+ },
+ "2c4y1w80vor": {
+  "en": "Raw rewards whoever buys the most: 33% of the ballots behind its top 5 are fake. Clean cuts that to 23% and gated Kitty to 19%. Flat and floor Kitty stay at 31%, because MiniMD's 450-account farm climbs to #1 and #2.",
+  "where": "day"
+ },
+ "2c8nv42j0oy": {
+  "en": "Honest newcomers (maker-invited)",
+  "where": "app.js"
+ },
+ "2ckh53h18i6": {
+  "en": "2 · Counsel and DPIA",
+  "where": "plan"
+ },
+ "2clfuuxwtc6": {
+  "en": "No; it may just be a new account.",
+  "where": "learn:faq"
+ },
+ "2cmglvp49jp": {
+  "en": "Same votes, six rankings",
+  "where": "day"
+ },
+ "2csll5xx9vr": {
+  "en": "Shadow first. Permission second.",
+  "where": "plan"
+ },
+ "2ctxnnjeg1k": {
+  "en": "Signature check unavailable in this browser (hashes still verified)",
+  "where": "app.js"
+ },
+ "2dex7nggb52": {
+  "en": "Can it silently exclude a vote?",
+  "where": "learn:faq"
+ },
+ "2dfzpgrarlp": {
+  "en": "a group defined by a shared attribute such as account age.",
+  "where": "learn:glossary"
+ },
+ "2dq7mtcyt9v": {
+  "en": "Freemium, free tier with upsell",
+  "where": "lab"
+ },
+ "2dr75z7ardi": {
+  "en": "The multipliers are a subsidy for non-customers and a hostile fork of the ranking",
+  "where": "objections"
+ },
+ "2duz6533sjl": {
+  "en": "Work domain (worth the same as email until a curated allowlist exists)",
+  "where": "lab"
+ },
+ "2dx061puime": {
+  "en": "Run it",
+  "where": "menu"
+ },
+ "2e42ajbrr6a": {
+  "en": "Kitty gated",
+  "where": "attacks, app.js"
+ },
+ "2eb53nhgzpc": {
+  "en": "1 · Shadow mode",
+  "where": "plan"
+ },
+ "2edtth2bfnq": {
+  "en": "Skip to content",
+  "where": "head"
+ },
+ "2efdkmx2jyn": {
+  "en": "Raw counts every ballot. Clean counts credible, independent support. Kitty is Clean plus a public bonus for free, open-source products with no upsell. The same code runs in your browser, below.",
+  "where": "summary"
+ },
+ "2egrvr8r3b2": {
+  "en": "Witnesses: cosigned by all three",
+  "where": "app.js"
+ },
+ "2eiiz3d2owq": {
+  "en": "Ballots",
+  "where": "lab"
+ },
+ "2evm8a8r3nz": {
+  "en": "FOSS + 600 cheap farm accounts (worst case)",
+  "where": "attacks"
+ },
+ "2fjd5uvapto": {
+  "en": "Maker-invited newcomers look like fraud",
+  "where": "objections"
+ },
+ "2fkbnot66vm": {
+  "en": "The spec calls it a transparency log and says so on the first screen; the logo keeps the joke",
+  "where": "objections"
+ },
+ "2g4787kiea9": {
+  "en": "20 objections",
+  "where": "menu"
+ },
+ "2g4v503fs30": {
+  "en": "We will kill or narrow it if",
+  "where": "plan"
+ },
+ "2g8zymkf37q": {
+  "en": "A hash can stay linkable and personal in context",
+  "where": "learn:myths"
+ },
+ "2gao82ewkyr": {
+  "en": "a signed statement of a log's size and root.",
+  "where": "learn:glossary"
+ },
+ "2gbggujxcvs": {
+  "en": "none",
+  "where": "app.js"
+ },
+ "2glali9h3b8": {
+  "en": "Who counts as free and open source?",
+  "where": "classify"
+ },
+ "2gqxcgxz4t": {
+  "en": "Kitty",
+  "where": "lab"
+ },
+ "2jk6d0qzl6": {
+  "en": "Run the real scorer",
+  "where": "menu, top"
+ },
+ "2l8b4nmd1r": {
+  "en": "A voter's receipt was honoured, or was not, by a deadline.",
+  "where": "limits"
+ },
+ "2o33ydlno6": {
+  "en": "Dropped",
+  "where": "review"
+ },
+ "3fo2afwk4l": {
+  "en": "Nobody funds review and appeals",
+  "where": "plan"
+ },
+ "3gmr1skpxz": {
+  "en": "To avoid singling out.",
+  "where": "learn:faq"
+ },
+ "3gyzhejbld": {
+  "en": "BRAND-SAFETY.md",
+  "where": "objections"
+ },
+ "3nmk1elect": {
+  "en": "Why \"blockchain\" then?",
+  "where": "learn:faq"
+ },
+ "3onccl9hq4": {
+  "en": "5 · Cards and reports",
+  "where": "plan"
+ },
+ "3rzkpzq129": {
+  "en": "objections hard questions critics answers",
+  "where": "menu [data-k]"
+ },
+ "3ttyoriwod": {
+  "en": "A dishonest operator signs two different histories with the same key. Three witnesses, a real run of <code>src/witness.js</code>:",
+  "where": "log"
+ },
+ "3tvstsurx4": {
+  "en": "Everything about the vote is public except who cast it. One vote per account per product is publicly checkable through nullifiers, and unlinkable across products.",
+  "where": "privacy"
+ },
+ "3w27avbsvd": {
+  "en": "problem numbers votes rank stats",
+  "where": "menu [data-k]"
+ },
+ "42678l3p7r": {
+  "en": "`npm run verify`. Then change only the algorithm version in `examples/ledger.sample.json` and explain why the root must change even though no vote changed.",
+  "where": "learn:exercises"
+ },
+ "4c0fw850a2": {
+  "en": "the legal ground that permits a specific processing purpose.",
+  "where": "learn:glossary"
+ },
+ "4c22d7i5wf": {
+  "en": "Build a launch and watch Raw, Clean and Kitty move.",
+  "where": "menu"
+ },
+ "4dvzysegoi": {
+  "en": "Cap public outputs at aggregates; named fraud labels only after 60 days of shadow review with a measured appeal rate",
+  "where": "objections"
+ },
+ "4emd8xbq0t": {
+  "en": "Glossary (40)",
+  "where": "learn"
+ },
+ "4k6tmh8kvc": {
+  "en": "fixes solutions problems review trade-off",
+  "where": "menu [data-k]"
+ },
+ "4l1hknzjll": {
+  "en": "Read this first",
+  "where": "menu"
+ },
+ "4n4mzyzjua": {
+  "en": "Some real farms go unpunished until reviewed by a human.",
+  "where": "solutions"
+ },
+ "4p5jkoczbk": {
+  "en": "Trust and safety",
+  "where": "objections"
+ },
+ "4vqy34bprb": {
+  "en": "Why would Product Hunt ever adopt this",
+  "where": "objections"
+ },
+ "4wiapmfh32": {
+  "en": "Example cohort report",
+  "where": "app.js"
+ },
+ "4z71y4s6j4": {
+  "en": "Every upvote goes into a public, witnessed log, and an open scoring function turns it into three numbers per launch: <b>Raw</b>, <b>Clean</b> and <b>Kitty</b>. A blockchain in the logo, a transparency log (RFC 9162) in the spec. No token, no chain per vote.",
+  "where": "top"
+ },
+ "59mw2nha5f": {
+  "en": "Do witnesses see voter identities?",
+  "where": "learn:faq"
+ },
+ "5esvubeqwc": {
+  "en": "Classification and mechanisms",
+  "where": "review"
+ },
+ "5geew9kecd": {
+  "en": "the top hash committing to the whole tree.",
+  "where": "learn:glossary"
+ },
+ "5gl00y1xv4": {
+  "en": "6 · Clean and Kitty tabs",
+  "where": "plan"
+ },
+ "5lfzzcwj0p": {
+  "en": "Honest newcomers invited by the maker: <span id=\"lab-nV\"></span>",
+  "where": "lab"
+ },
+ "5mwoyi6c54": {
+  "en": "Contributions by voter group",
+  "where": "lab [aria-label]"
+ },
+ "5wq6b6i2fk": {
+  "en": "Votes could be dropped or backdated",
+  "where": "solutions"
+ },
+ "5y35k9w12g": {
+  "en": "A pseudonymous event with a random ref, subject to a residual-identifiability assessment.",
+  "where": "learn:faq"
+ },
+ "66jgx7bm9o": {
+  "en": "It is a policy preference, labelled as such, with a neutral setting.",
+  "where": "learn:faq"
+ },
+ "67ng7apvvq": {
+  "en": "Privacy, law, education",
+  "where": "review"
+ },
+ "67o95t2vz3": {
+  "en": "A voter chooses to attach a handle to chosen votes. It is mutable, revocable and kept outside the log. Consent is granular and withdrawable.",
+  "where": "privacy"
+ },
+ "6bzy7y2edg": {
+  "en": "Inclusion proof for entry #{n}",
+  "where": "app.js"
+ },
+ "6dgpqn5f7w": {
+  "en": "Commercial + 600 cheap farm accounts",
+  "where": "attacks"
+ },
+ "6fne57uwvg": {
+  "en": "Twenty synthetic launches: honest ones, cheap farms, aged bought votes, maker-invited newcomers and one FOSS worst case (MiniMD: 120 honest voters, 450 farm accounts). Pick a view to re-rank them. Truth ranks by honest votes only, which only a simulation can know.",
+  "where": "day"
+ },
+ "6hf3qgrgyb": {
+  "en": "Publish a per-person trust score",
+  "where": "plan"
+ },
+ "6q15bbe0v7": {
+  "en": "Open source with a paid tier or hosting",
+  "where": "lab"
+ },
+ "6r9cs9d9gt": {
+  "en": "Objections",
+  "where": "menu"
+ },
+ "6rfi74mzu4": {
+  "en": "The credible ask is not \"adopt our ranking\". It is a 90-day shadow experiment with a named owner, a read-only export, and a counsel review before any identity link is published.",
+  "where": "plan"
+ },
+ "6x17fqdpmo": {
+  "en": "Cosignature",
+  "where": "learn:glossary"
+ },
+ "725kz9k1u3": {
+  "en": "Flat +1 is sybil-resistant because the product is open source",
+  "where": "learn:myths"
+ },
+ "74ibw31y7m": {
+  "en": "Flat +1 for FOSS, as a named policy with a gate",
+  "where": "review"
+ },
+ "75m2nbjmu7": {
+  "en": "OSS",
+  "where": "objections"
+ },
+ "7gjp511e7t": {
+  "en": "v0.1 published one stable pseudonym per voter. One timing join against any visible activity feed re-identifies the entire history, and deleting a salt does not unlink it.",
+  "where": "solutions"
+ },
+ "7i3wenncgo": {
+  "en": "More public data means more accountability",
+  "where": "learn:myths"
+ },
+ "7jj75pqgcj": {
+  "en": "Pseudonymous open",
+  "where": "privacy"
+ },
+ "7n00fzgmv4": {
+  "en": "Are votes written to Bitcoin?",
+  "where": "learn:faq"
+ },
+ "7omkkocz5r": {
+  "en": "Public does not have to mean personal",
+  "where": "privacy"
+ },
+ "7q7kjdqdvx": {
+  "en": "No managed hosting, paid SSO, dual licence, packaged support or parent SaaS that the launch feeds. A 90-day covenant guards against bait and switch.",
+  "where": "classify"
+ },
+ "7y2kh9h9oc": {
+  "en": "an independent party that verifies and cosigns checkpoints.",
+  "where": "learn:glossary"
+ },
+ "80ozvcbc0z": {
+  "en": "banded values only",
+  "where": "privacy"
+ },
+ "853nhtiuf2": {
+  "en": "evidence that one signed tree is an append-only extension of another.",
+  "where": "learn:glossary"
+ },
+ "8az41mcdvn": {
+  "en": "Mode A · default",
+  "where": "privacy"
+ },
+ "8f7te6wk1l": {
+  "en": "Break the log, watch it notice",
+  "where": "log"
+ },
+ "8kerd23auj": {
+  "en": "Scenario",
+  "where": "attacks"
+ },
+ "8knjnni7el": {
+  "en": "Four predicates (OSI-complete, zero-extraction free, no funnel, free entry), verification from source, 30-day multi-vantage monitoring, a covenant of about 180 days and an optional bond. The tier used is the latest resolved one, not the one at cast time.",
+  "where": "solutions"
+ },
+ "8whtg184g1": {
+  "en": "Witnesses will not cosign personal data",
+  "where": "objections"
+ },
+ "90pbe9t94p": {
+  "en": "Consistency proofs already prove append-only; a chain blocks parallel sequencing. The explorer's \"blocks\" are `block.seal` entries.",
+  "where": "learn:faq"
+ },
+ "93j8575ve6": {
+  "en": "Canonicalisation",
+  "where": "learn:glossary"
+ },
+ "9a3mpp4r58": {
+  "en": "Questions (30)",
+  "where": "learn"
+ },
+ "9b8udyodl7": {
+  "en": "Reality:",
+  "where": "app.js"
+ },
+ "9gghapfv01": {
+  "en": "ledger log merkle hash tamper witness verify demo",
+  "where": "menu [data-k]"
+ },
+ "9jk6dlr9v9": {
+  "en": "70 events · 4 blocks · 3 witnesses",
+  "where": "menu"
+ },
+ "9on2mn6yd6": {
+  "en": "Product Hunt's daily rank directs press, customers and fundraising attention, and nobody outside can recompute it. The numbers are small enough to audit.",
+  "where": "problem"
+ },
+ "9qrvic9c31": {
+  "en": "5 tiers · 4 policies · live scorer",
+  "where": "menu"
+ },
+ "9shu8ok0kt": {
+  "en": "Freemium",
+  "where": "lab"
+ },
+ "9sihm96xsq": {
+  "en": "A public fraud label is an accusation",
+  "where": "solutions"
+ },
+ "9t3s320pv6": {
+  "en": "Launch",
+  "where": "day"
+ },
+ "9vacftucdl": {
+  "en": "suppressed",
+  "where": "app.js"
+ },
+ "9ywkusvspk": {
+  "en": "Root hash",
+  "where": "learn:glossary"
+ },
+ "a76b170f4b": {
+  "en": "Bitcoin-backed existence proofs, batched, with hours of precision.",
+  "where": "learn:glossary"
+ },
+ "abalkz2j7q": {
+  "en": "Indie / OSS",
+  "where": "objections"
+ },
+ "aenl68bcnb": {
+  "en": "the US FTC rule on fake reviews and fake social indicators has applied since 21 October 2024",
+  "where": "problem"
+ },
+ "apno18sma7": {
+  "en": "Zero dependencies · Node 20",
+  "where": "menu"
+ },
+ "au6h9buv54": {
+  "en": "No one can promise that; the system will tell you exactly what remains.",
+  "where": "learn:faq"
+ },
+ "auat3sww3g": {
+  "en": "k-of-n witnesses automatically defeat split views",
+  "where": "learn:myths"
+ },
+ "b1lq36ke5x": {
+  "en": "processing so a person is no longer identifiable by any means reasonably likely to be used.",
+  "where": "learn:glossary"
+ },
+ "b5thmqj5w5": {
+  "en": "Kitty (flat)",
+  "where": "app.js"
+ },
+ "bf7ap7dqeu": {
+  "en": "TAMPERING DETECTED: 1 entry no longer matches the signed, witnessed roots.",
+  "where": "app.js"
+ },
+ "bg6t431yo3": {
+  "en": "An orange kitten wearing enormous thick glasses",
+  "where": "top [aria-label]"
+ },
+ "bhia2lafah": {
+  "en": "Why add noise?",
+  "where": "learn:faq"
+ },
+ "bk0s7g8jch": {
+  "en": "Model review summary",
+  "where": "review [aria-label]"
+ },
+ "bk6ctzf3rr": {
+  "en": "An operator could show different histories to different people",
+  "where": "solutions"
+ },
+ "bnt6fl9jrk": {
+  "en": "recomputing outputs deterministically from recorded inputs and parameters.",
+  "where": "learn:glossary"
+ },
+ "bo1ki53vnj": {
+  "en": "k-anonymity makes arbitrary filters safe",
+  "where": "learn:myths"
+ },
+ "brnrzlbimr": {
+  "en": "Does withdrawal erase every mirror?",
+  "where": "learn:faq"
+ },
+ "bstp3k0egt": {
+  "en": "\"Free and open source\" is a moral claim you are imposing",
+  "where": "objections"
+ },
+ "bv9hg94xk4": {
+  "en": "Honest commercial launch",
+  "where": "attacks"
+ },
+ "bxz6eugdc": {
+  "en": "Ledger entries",
+  "where": "log [aria-label]"
+ },
+ "c42rfhsj1z": {
+  "en": "Does not prove",
+  "where": "limits"
+ },
+ "c4nkst2twq": {
+  "en": "Myths (12)",
+  "where": "learn"
+ },
+ "c7fi4gbrhb": {
+  "en": "Trust {trust}. Free + open source and the account passes the gate (7+ days, trust 0.20+): counts exactly +1.",
+  "where": "app.js"
+ },
+ "cacuap2za1": {
+  "en": "Free + open source, no upsell",
+  "where": "lab"
+ },
+ "cladcz4oh3": {
+  "en": "Re-identification",
+  "where": "learn:glossary"
+ },
+ "cqzbjitkyb": {
+  "en": "Floating-point scores differ between machines",
+  "where": "solutions"
+ },
+ "crsfmbdumv": {
+  "en": "Filter glossary",
+  "where": "learn"
+ },
+ "cyeicg0nm2": {
+  "en": "Trust and safety / legal",
+  "where": "objections"
+ },
+ "cz0lgtskga": {
+  "en": "Flat +1 for free and open source is a sybil surface",
+  "where": "solutions"
+ },
+ "d5920flkwz": {
+  "en": "None",
+  "where": "lab"
+ },
+ "ddmch27nai": {
+  "en": "Unofficial proposal. Not affiliated with Product Hunt. MIT licence.",
+  "where": "menu"
+ },
+ "dggd19vwx9": {
+  "en": "GitHub",
+  "where": "menu"
+ },
+ "die6usr1fd": {
+  "en": "Zero a ballot with `weight.adjust`, publish the product-level correction, then append a restore event. Replay: old roots stay valid, current scores change, and no accusation remains.",
+  "where": "learn:exercises"
+ },
+ "dkcs05xfo3": {
+  "en": "classification tiers free open source foss freemium edge cases who counts",
+  "where": "menu [data-k]"
+ },
+ "dr7bw6v7nd": {
+  "en": "\"Anchored on Bitcoin\" does not stop rewrites (v0.1 claimed it did)",
+  "where": "solutions"
+ },
+ "dugrhbr5im": {
+  "en": "<a href=\"https://github.com/paulfxyz/ph-blockchain/blob/main/docs/FAILURE-MODES.md\" data-t>All kill criteria</a>",
+  "where": "plan"
+ },
+ "duzrhws5rs": {
+  "en": "Transparency card for every tier; fixed cohort reports.",
+  "where": "plan"
+ },
+ "dxsb1lk3f8": {
+  "en": "Fun",
+  "where": "menu"
+ },
+ "e2wpxz6leb": {
+  "en": "Two harmless-looking counts, \"accounts over a year\" and \"the same, excluding strong ID\", subtract to reveal one person.",
+  "where": "solutions"
+ },
+ "e694u9vz0c": {
+  "en": "Diversity",
+  "where": "app.js"
+ },
+ "ed9060oihb": {
+  "en": "Needs genuinely independent witnesses and clients that enforce the quorum. 2k-n colluding witnesses can still fork.",
+  "where": "solutions"
+ },
+ "ehu8ik3y6m": {
+  "en": "That aged, bought accounts are fake. No cheap signal can tell.",
+  "where": "limits"
+ },
+ "f579mu4axu": {
+  "en": "No funnel",
+  "where": "classify"
+ },
+ "f79zwng8dk": {
+  "en": "Twenty objections, honest answers",
+  "where": "objections"
+ },
+ "fcrltsgo3n": {
+  "en": "Free + open source",
+  "where": "lab"
+ },
+ "fddsiybss0": {
+  "en": "Founders",
+  "where": "objections"
+ },
+ "finnpprvc2": {
+  "en": "KITTIES COUNTED: {n}",
+  "where": "js/fx.js"
+ },
+ "fsqsh68gv5": {
+  "en": "What the log proves, and what it cannot.",
+  "where": "menu"
+ },
+ "fw70reyuhl": {
+  "en": "The log proves what was committed, not that voters were human. We say what it cannot prove, simulate the attacks it cannot catch, and publish the cost to honest newcomers.",
+  "where": "summary"
+ },
+ "g277tzla19": {
+  "en": "Count your kitties. Check the count.",
+  "where": "run"
+ },
+ "ge5cn8rwsz": {
+  "en": "Random vote ref, per-product nullifier, per-product cluster tag, age and trust bands, minute-bucketed time, proofs.",
+  "where": "privacy"
+ },
+ "gen3ezrrur": {
+  "en": "Mode A by default",
+  "where": "menu"
+ },
+ "ghdd05ym32": {
+  "en": "Try it",
+  "where": "menu"
+ },
+ "gjejs6ywvh": {
+  "en": "Kitty (floor)",
+  "where": "app.js"
+ },
+ "gk9ip737v8": {
+  "en": "Attack lab",
+  "where": "menu"
+ },
+ "gkmi7b9wc4": {
+  "en": "For e2 the proof is `h3`, then `h01`. Check against `test/vectors.json`.",
+  "where": "learn:exercises"
+ },
+ "gn32xlk3zq": {
+  "en": "the component that orders entries and builds the tree.",
+  "where": "learn:glossary"
+ },
+ "goghkh61l1": {
+  "en": "Fairness depends on inputs, errors, objectives, governance and who is harmed",
+  "where": "learn:myths"
+ },
+ "gq4eqmjgbk": {
+  "en": "Merkle root: MISMATCH. Recomputed {calc}… but the log signed {signed}…",
+  "where": "app.js"
+ },
+ "gqytbpu33c": {
+  "en": "The split-view attack, recorded",
+  "where": "log"
+ },
+ "gsfwsju2mo": {
+  "en": "Unofficial proposal to Product Hunt · MIT · v1.1. Parody and homage: original artwork, no show assets, not affiliated with Product Hunt or the show. <a href=\"https://github.com/paulfxyz/ph-blockchain/blob/main/docs/BRAND-SAFETY.md\">Brand note</a>.",
+  "where": "top"
+ },
+ "gxacgv3r9i": {
+  "en": "OSI-complete",
+  "where": "classify"
+ },
+ "hangqlbfg4": {
+  "en": "a vote's numerical contribution to a score.",
+  "where": "learn:glossary"
+ },
+ "hevzrin8qq": {
+  "en": "The log is append-only; the number people acted on is explained, not silently rewritten: provisional, award-time and corrected ranks are separate",
+  "where": "objections"
+ },
+ "hhvpa9jht": {
+  "en": "Five models reviewed v0.1 and found real flaws",
+  "where": "review"
+ },
+ "hq12sk0vvc": {
+  "en": "Weight",
+  "where": "learn:glossary"
+ },
+ "hr8ijmddcj": {
+  "en": "Hash",
+  "where": "learn:glossary"
+ },
+ "hx5mympq7f": {
+  "en": "DPIA",
+  "where": "learn:glossary"
+ },
+ "i07nsjrlfv": {
+  "en": "Site menu",
+  "where": "menu"
+ },
+ "ia76toa6js": {
+  "en": "Hash chain",
+  "where": "learn:glossary"
+ },
+ "ioig9qnqjw": {
+  "en": "Verification",
+  "where": "lab, app.js"
+ },
+ "ipy1o5vscx": {
+  "en": "RFC 9162 LOG · WITNESSED · REPRODUCIBLE · INTEGER MATH · NO TOKEN · THREE NUMBERS PER LAUNCH · PSEUDONYMOUS BY DEFAULT · ASK ME ABOUT THE HONEST LIMITS ·",
+  "where": "top"
+ },
+ "iqk5cw304t": {
+  "en": "Trademark: Product Hunt and a TV character",
+  "where": "objections"
+ },
+ "ity19ojos7": {
+  "en": "Checkpoint at size {size}",
+  "where": "app.js"
+ },
+ "iza9vb25vy": {
+  "en": "Open Hunters",
+  "where": "privacy"
+ },
+ "j1u5pq4lm7": {
+  "en": "Permanent public reputation labels invite harassment.",
+  "where": "learn:faq"
+ },
+ "j4elsgu895": {
+  "en": "Why not delete the leaf?",
+  "where": "learn:faq"
+ },
+ "jeziifdar1": {
+  "en": "Privacy",
+  "where": "menu"
+ },
+ "jlxs9yspq6": {
+  "en": "Entries are written by the operator, not signed by voters. Today the honest claim is \"a tamper-evident record of Product Hunt's assertions\". Per-device signed vote intents are the upgrade. See the <a href=\"https://github.com/paulfxyz/ph-blockchain/blob/main/docs/PROTOCOL.md\">protocol</a>.",
+  "where": "limits"
+ },
+ "jntq67hv4r": {
+  "en": "We changed it: receipts and honest-limits box",
+  "where": "objections"
+ },
+ "jyc0obd4n2": {
+  "en": "What we will not do",
+  "where": "plan"
+ },
+ "jyfmd1cf1v": {
+  "en": "The cost shows too. Kitty.dev, whose 250 honest newcomers look like a farm, falls to #10 in Clean; gated Kitty keeps it at #3 and drops the MiniMD sybil to #11. See the <a href=\"https://github.com/paulfxyz/ph-blockchain/blob/main/docs/ECONOMICS.md\">economics</a> and <a href=\"https://github.com/paulfxyz/ph-blockchain/blob/main/docs/EVALUATION.md\">how to evaluate this for real</a>.",
+  "where": "day"
+ },
+ "k3tzxptack": {
+  "en": "It proves existence before a Bitcoin block, plus or minus hours, and does not prevent two conflicting stamps",
+  "where": "learn:myths"
+ },
+ "k501of1cq8": {
+  "en": "RAW",
+  "where": "lab"
+ },
+ "kd2n4c0wfz": {
+  "en": "Voting ring",
+  "where": "learn:glossary"
+ },
+ "keyz4l6g0r": {
+  "en": "Nobody outside can recompute the daily rank",
+  "where": "solutions"
+ },
+ "kf459634zb": {
+  "en": "Private plane",
+  "where": "privacy"
+ },
+ "ki5bhylf5o": {
+  "en": "Model",
+  "where": "review"
+ },
+ "klhhkat624": {
+  "en": "publishing only what a defined purpose needs.",
+  "where": "learn:glossary"
+ },
+ "ksffasageb": {
+  "en": "Cheap fresh farm",
+  "where": "app.js"
+ },
+ "l0gflung89": {
+  "en": "Can makers game FOSS classification?",
+  "where": "learn:faq"
+ },
+ "l483q3qboa": {
+  "en": "Can Product Hunt secretly edit a vote?",
+  "where": "learn:faq"
+ },
+ "l5032daf63": {
+  "en": "Copy failed",
+  "where": "js/menu.js"
+ },
+ "lbr1c3x1mk": {
+  "en": "Merkle root: the recomputed root matches the signed root",
+  "where": "app.js"
+ },
+ "ldtaujdud3": {
+  "en": "Witness",
+  "where": "learn:glossary"
+ },
+ "lea5pnf91j": {
+  "en": "A published score is the correct integer arithmetic over published inputs, as of tree size N.",
+  "where": "limits"
+ },
+ "let6bbw3db": {
+  "en": "Its leaf hash no longer leads to the signed root. A verifier holding only the checkpoint knows <i>something</i> changed; an inclusion proof pinpoints <i>which</i> entry.",
+  "where": "app.js"
+ },
+ "lfnf5zahj1": {
+  "en": "the modern signature scheme used to sign checkpoints.",
+  "where": "learn:glossary"
+ },
+ "ljm7vk2cqf": {
+  "en": "It protects defined aggregate releases, not publication of rows",
+  "where": "learn:myths"
+ },
+ "lva2eh33r8": {
+  "en": "Detect a split view",
+  "where": "learn:exercises"
+ },
+ "lxw0xr3vpg": {
+  "en": "The public can no longer recompute an account's trust from its cross-product history; some inputs become operator-attested bands.",
+  "where": "solutions"
+ },
+ "m2hm267ds6": {
+  "en": "v1.1 follows a structured review by five frontier models and a fact-check of every claim we could check. <a href=\"#review\">See what they found and what changed</a>.",
+  "where": "summary"
+ },
+ "m8ywetqh14": {
+  "en": "8 phases · 90-day shadow",
+  "where": "menu"
+ },
+ "mqn5qfz646": {
+  "en": "Two planes, three openness modes, and why arbitrary cohort filters are gone.",
+  "where": "menu"
+ },
+ "mrptlpyahx": {
+  "en": "Under flat +1, undetected sybils count in full. That is the honest weakness of the original rule.",
+  "where": "app.js"
+ },
+ "msz6nysylm": {
+  "en": "Eleven flaws found by the review and our tests, each with a fix and a trade-off.",
+  "where": "menu"
+ },
+ "njfjmw4iq2": {
+  "en": "Same as Clean. If the community decides openness should not affect rank, this is one published parameter.",
+  "where": "attacks"
+ },
+ "nk1go27xd9": {
+  "en": "a formal bound on how much one person's data can change a released output.",
+  "where": "learn:glossary"
+ },
+ "nkgvvbgi3s": {
+  "en": "Myth {n}: “{myth}”",
+  "where": "app.js"
+ },
+ "noy4jyywa0": {
+  "en": "Random vote refs, per-product nullifiers (one vote per account per product, unlinkable across products), banded inputs, minute-bucketed time. Identity is an opt-in, mutable sidecar outside the log.",
+  "where": "solutions"
+ },
+ "nqqq7s2k23": {
+  "en": "move",
+  "where": "menu"
+ },
+ "nubozyhmzn": {
+  "en": "showing different people incompatible histories.",
+  "where": "learn:glossary"
+ },
+ "o49evj8ox9": {
+  "en": "A named policy with a default admission gate, audit signals on every tier, adjudicated zeroing and a published simulation of the cost. Raw, Clean and Kitty shown side by side.",
+  "where": "solutions"
+ },
+ "o5ixbz0twx": {
+  "en": "They would expose behaviour and investigations, and help attackers.",
+  "where": "learn:faq"
+ },
+ "o5wukzpfop": {
+  "en": "Honest checkpoint, 8 votes",
+  "where": "log:splitview"
+ },
+ "o7b0204h2i": {
+  "en": "40 terms · 12 myths · 30 questions · 8 exercises",
+  "where": "menu"
+ },
+ "ocsypwp1fb": {
+  "en": "A licence says nothing about whether an account is an independent person",
+  "where": "learn:myths"
+ },
+ "odb8f2rqak": {
+  "en": "5 models · 37 tests",
+  "where": "menu"
+ },
+ "og7sdkx3uz": {
+  "en": "Tamper with the log",
+  "where": "menu, top"
+ },
+ "oj39q5u5ji": {
+  "en": "20 launches",
+  "where": "menu"
+ },
+ "om8yvgoohg": {
+  "en": "Found",
+  "where": "review"
+ },
+ "ooslj9cbdv": {
+  "en": "a fixed-length fingerprint that changes unpredictably when its input changes.",
+  "where": "learn:glossary"
+ },
+ "or0r4simpm": {
+  "en": "floor",
+  "where": "attacks"
+ },
+ "osum7i60uw": {
+  "en": "Clean view counts them fully; Kitty discount is labelled and optional",
+  "where": "objections"
+ },
+ "oyor88mxv5": {
+  "en": "Top 5 by {view}: {names}. Fake ballots are {pct}% of the ballots behind that top 5. The honest top 5 is {honest}.",
+  "where": "app.js"
+ },
+ "p2hevxx16i": {
+  "en": "OAuth",
+  "where": "lab"
+ },
+ "p32flqm6cp": {
+  "en": "Voting-ring risk: <span id=\"ac-ringV\"></span>%",
+  "where": "lab"
+ },
+ "p6l96dbr2i": {
+  "en": "Why does FOSS get a bonus?",
+  "where": "learn:faq"
+ },
+ "pap2bctfa7": {
+  "en": "{n} votes. Cells under {min} are hidden, and one more is hidden so subtraction cannot recover the first.",
+  "where": "app.js"
+ },
+ "pe8ytgvaed": {
+  "en": "Aged bought accounts",
+  "where": "app.js"
+ },
+ "pgaiqb4o4q": {
+  "en": "The hash chain is redundant; checkpoints were not C2SP-compatible, so no witness could cosign; anchoring claims were wrong; the outbox poller can silently lose votes; sizing and key management.",
+  "where": "review"
+ },
+ "ply7omv0v0": {
+  "en": "Honest limits",
+  "where": "menu, summary"
+ },
+ "pt1cewnwjt": {
+  "en": "Commercial + 150 aged bought accounts",
+  "where": "attacks"
+ },
+ "puuh17hjzr": {
+  "en": "Three numbers for one launch",
+  "where": "lab"
+ },
+ "q21ib1wmje": {
+  "en": "CLEAN",
+  "where": "lab"
+ },
+ "q3s3zoy5g6": {
+  "en": "Français",
+  "where": "menu"
+ },
+ "q6faui90s0": {
+  "en": "Anonymisation",
+  "where": "learn:glossary"
+ },
+ "q6lo7uq4l4": {
+  "en": "Product Hunt committed to these events and cannot silently edit or delete them.",
+  "where": "limits"
+ },
+ "q9tausgmuy": {
+  "en": "That an account is one distinct, human, honest person.",
+  "where": "limits"
+ },
+ "qckqoci48a": {
+  "en": "What your browser computed",
+  "where": "log"
+ },
+ "qfyo7dhqjc": {
+  "en": "Loading and verifying the sample log...",
+  "where": "app.js"
+ },
+ "qhuyj1e86h": {
+  "en": "Example ruling",
+  "where": "classify"
+ },
+ "qjk8rwdmnq": {
+  "en": "The hardest questions from Product Hunt, makers, lawyers and journalists, with the best answer we have. Where the answer is weak, we say so.",
+  "where": "objections"
+ },
+ "qju3oqewid": {
+  "en": "The word \"blockchain\" in the logo",
+  "where": "review"
+ },
+ "qosh52a7ty": {
+  "en": "Kitty multiplier",
+  "where": "classify"
+ },
+ "qrrf9pn8v8": {
+  "en": "Policy knob",
+  "where": "objections"
+ },
+ "qsc0j3mqfo": {
+  "en": "Why suppress small cells?",
+  "where": "learn:faq"
+ },
+ "qsqcqdxcdr": {
+  "en": "Freeware with an optional tip jar",
+  "where": "classify"
+ },
+ "qx67hrj069": {
+  "en": "gated: +1 for credible accounts (recommended)",
+  "where": "lab"
+ },
+ "qz8g2o7j98": {
+  "en": "No.",
+  "where": "learn:faq"
+ },
+ "r5hh4ahz0p": {
+  "en": "Voice",
+  "where": "menu"
+ },
+ "rc5kmngc60": {
+  "en": "Votes",
+  "where": "app.js"
+ },
+ "rczszypzaz": {
+  "en": "Tamper with a vote",
+  "where": "log"
+ },
+ "refofdvijp": {
+  "en": "Filter 40 terms",
+  "where": "learn [placeholder]"
+ },
+ "rj1ngyto0o": {
+  "en": "Language",
+  "where": "menu"
+ },
+ "rlyujjfbvv": {
+  "en": "37 tests pass (<code>npm test</code>), up from 17. The full record, including where the models disagreed, is in <a href=\"https://github.com/paulfxyz/ph-blockchain/blob/main/docs/RESEARCH.md\">RESEARCH.md</a>.",
+  "where": "review"
+ },
+ "rmgdka6z7g": {
+  "en": "Accuse an account in public without a reviewed state",
+  "where": "plan"
+ },
+ "rrctlqykle": {
+  "en": "Cheap fresh farm (60% linked): <span id=\"lab-fV\"></span>",
+  "where": "lab"
+ },
+ "rz32iabwis": {
+  "en": "7 · Bounty and audit",
+  "where": "plan"
+ },
+ "s5ytx1l02p": {
+  "en": "You still cannot prove completeness; CT worked because browsers demanded SCTs",
+  "where": "objections"
+ },
+ "sdcek6w5r7": {
+  "en": "Freemium + 600 cheap farm accounts",
+  "where": "attacks"
+ },
+ "skgq6dobq4": {
+  "en": "a model's estimate of how much weight an account's vote deserves.",
+  "where": "learn:glossary"
+ },
+ "smyqeq98fi": {
+  "en": "Press",
+  "where": "objections"
+ },
+ "st05mmuk8": {
+  "en": "MIT CLI with BYOK to unaffiliated APIs",
+  "where": "classify"
+ },
+ "sv494x7lwh": {
+  "en": "Only for the right k (2k-n colluders can fork), and with independent witnesses and a client that enforces",
+  "where": "learn:myths"
+ },
+ "t0ymjy5edg": {
+  "en": "floor: max(0.40, trust)",
+  "where": "lab"
+ },
+ "t2ucocob03": {
+  "en": "We changed it; limit stated",
+  "where": "objections"
+ },
+ "t6g5r7fb0n": {
+  "en": "C2SP checkpoints and a witness simulator",
+  "where": "review"
+ },
+ "t8ef6eg5vr": {
+  "en": "They stop unilateral rewriting; they do not create open consensus",
+  "where": "learn:myths"
+ },
+ "t9tzuhr7yz": {
+  "en": "accounts coordinating reciprocal upvotes.",
+  "where": "learn:glossary"
+ },
+ "tazret3qma": {
+  "en": "Consistency proof",
+  "where": "learn:glossary"
+ },
+ "tbldvn9ryd": {
+  "en": "Appeals will eat a team you do not have",
+  "where": "objections"
+ },
+ "tei0ktzbyt": {
+  "en": "`algo.publish` at least 14 days before activation, versioned replay.",
+  "where": "learn:faq"
+ },
+ "trkaifkvdy": {
+  "en": "Account age: <span id=\"ac-ageV\"></span> days",
+  "where": "lab"
+ },
+ "u4r128ppi": {
+  "en": "It is an explicit policy knob with a neutral setting; the repository ships the neutral view",
+  "where": "objections"
+ },
+ "u675iqvoc": {
+  "en": "We changed it",
+  "where": "objections"
+ },
+ "u8q0xt62tb": {
+  "en": "With a flat +1 and no damping, 600 undetected fake accounts add exactly 600 points. A licence says nothing about whether an account is a person, and \"public scrutiny bounds it\" was false.",
+  "where": "solutions"
+ },
+ "u98kquau5": {
+  "en": "Public bounty and independent audit. Publish the embarrassing findings too.",
+  "where": "plan"
+ },
+ "ujhyzq85a4": {
+  "en": "Yes, so classification is bonded, monitored and reversible.",
+  "where": "learn:faq"
+ },
+ "um29p8t8vw": {
+  "en": "Maker invites newcomers",
+  "where": "lab"
+ },
+ "up41v311mx": {
+  "en": "neutral: same as Clean",
+  "where": "lab"
+ },
+ "uq5kj9f0fg": {
+  "en": "a product-level explanation of classification, scoring and aggregate vote patterns.",
+  "where": "learn:glossary"
+ },
+ "utekomgytm": {
+  "en": "Run an appeal without rewriting history",
+  "where": "learn:exercises"
+ },
+ "uvom3rk10w": {
+  "en": "median final upvotes of a #1 launch; #5 lands near 152",
+  "where": "problem"
+ },
+ "ux0x4nsjz8": {
+  "en": "The problem",
+  "where": "menu"
+ },
+ "uyxarlttor": {
+  "en": "\"I'm Bubbles. I'm pure. I want to count my kitties. And f*** the cheaters.\"",
+  "where": "top"
+ },
+ "v3udrzq506": {
+  "en": "Trust score",
+  "where": "learn:glossary"
+ },
+ "v5lep8muc5": {
+  "en": "Leaf",
+  "where": "learn:glossary"
+ },
+ "v738qzqcy1": {
+  "en": "Independent verification, useful aggregate transparency, working appeals, and no avoidable public voter profiling.",
+  "where": "learn:faq"
+ },
+ "vazvyl9cwu": {
+  "en": "Differential privacy",
+  "where": "learn:glossary"
+ },
+ "vbbs7siucp": {
+  "en": "We changed it: three views, Clean first",
+  "where": "objections"
+ },
+ "vilzxay021": {
+  "en": "linking apparently anonymous data back to a person.",
+  "where": "learn:glossary"
+ },
+ "vpjyue04ns": {
+  "en": "Crypto-shredding / de-linking",
+  "where": "learn:glossary"
+ },
+ "vs5t5llo9i": {
+  "en": "Strong ID",
+  "where": "lab"
+ },
+ "vtt0wwanh7": {
+  "en": "We could not verify that Product Hunt shows upvoter identities publicly, so the design no longer assumes it. The log is public. The identity layer is private by default and opt-in.",
+  "where": "privacy"
+ },
+ "vx004937aa": {
+  "en": "Generate 100 nullifiers with `src/privacy.js`, destroy one account's key, and confirm nobody can link its votes. Then attach an exact time, a handle and a rare reason to one event and explain why you have not anonymised anything.",
+  "where": "learn:exercises"
+ },
+ "vxem117w6l": {
+  "en": "Checkpoint",
+  "where": "learn:glossary"
+ },
+ "w28p7ouk9": {
+  "en": "It can mean surveillance, harassment and gaming",
+  "where": "learn:myths"
+ },
+ "w7xn4cs2p8": {
+  "en": "Fake ballots are {a}% of Raw, {b}% of Clean and {c}% of Kitty.",
+  "where": "app.js"
+ },
+ "wacz2owq4e": {
+  "en": "fake",
+  "where": "app.js"
+ },
+ "whhq50n4rl": {
+  "en": "Every vote event goes into an append-only Merkle log. Independent witnesses cosign each checkpoint, so nobody, Product Hunt included, can show two different histories.",
+  "where": "summary"
+ },
+ "wky588o58y": {
+  "en": "A real sample log. Edit one entry and your browser notices.",
+  "where": "menu"
+ },
+ "wt45gv48qz": {
+  "en": "Is my reason public?",
+  "where": "learn:faq"
+ },
+ "wxs29rvayx": {
+  "en": "Hunted, third-party analysis",
+  "where": "problem"
+ },
+ "x1z6nztjld": {
+  "en": "The five-model review and our own tests found each of these. Every fix is in the repository. Open one to see the problem, the fix and the trade-off.",
+  "where": "solutions"
+ },
+ "x3f0caig3y": {
+  "en": "Raw, Clean and Kitty views; four policies",
+  "where": "review"
+ },
+ "x3pw6vyp8g": {
+  "en": "Is this a cryptocurrency?",
+  "where": "learn:faq"
+ },
+ "xc0yh5u9a1": {
+  "en": "Cheap sybils still dominate on a FOSS launch",
+  "where": "plan"
+ },
+ "xeb7qe8osn": {
+  "en": "Stated in PROTOCOL",
+  "where": "objections"
+ },
+ "xty6l5f256": {
+  "en": "Counsel says the identity link cannot be done lawfully",
+  "where": "plan"
+ },
+ "xz46r07ccr": {
+  "en": "WEIGHT OF THIS BALLOT",
+  "where": "lab"
+ },
+ "y2txsz38ef": {
+  "en": "Fix",
+  "where": "app.js"
+ },
+ "y68e4hsmrj": {
+  "en": "Spec, log, witnesses, scorer, simulations, vectors, this page. Done.",
+  "where": "plan"
+ },
+ "y6vfw374iv": {
+  "en": "9 scenarios · seeded",
+  "where": "menu"
+ },
+ "ykzmgddt32": {
+  "en": "Floods cannot reduce honest weights; they can still create bad optics, which is a reviewer's job to read correctly.",
+  "where": "learn:faq"
+ },
+ "yqeqgcati5": {
+  "en": "18 attacks; \"honest votes never lose weight\" is false; stored weights are wrong by construction; an evaluation plan.",
+  "where": "review"
+ },
+ "yza6bxcaq4": {
+  "en": "FOSS + 250 honest maker-invited newcomers",
+  "where": "attacks"
+ },
+ "z80lhbel7x": {
+  "en": "Trust {trust}. Fails the admission gate, so it counts at its trust weight.",
+  "where": "app.js"
+ },
+ "zcyyy8mps2": {
+  "en": "Client rejects",
+  "where": "app.js"
+ },
+ "zfq5lqyh32": {
+  "en": "Not automatically; they use fixed buckets, suppression and optional DP.",
+  "where": "learn:faq"
+ },
+ "zhxrrrjjd0": {
+  "en": "One launch, one attack, numbers in vote-equivalents. The profiles are assumed behaviours, not Product Hunt data. The rows that embarrass us are the useful ones: aged bought accounts are invisible, and under the original flat +1 a 600-account farm scores 750.",
+  "where": "attacks"
+ },
+ "zoad31gonm": {
+  "en": "Law and standards we checked: the <a href=\"https://www.edpb.europa.eu/documents/guideline/guidelines-022025-on-processing-of-personal-data-through-blockchain_en\">EDPB's Guidelines 02/2025</a> (keep personal data off-chain; prefer permissioned) and the CJEU's <a href=\"https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:62023CJ0413\">C-413/23 P EDPS v SRB</a> (identifiability depends on the recipient). Not legal advice. <a href=\"https://github.com/paulfxyz/ph-blockchain/blob/main/docs/PRIVACY.md\">Full privacy design, retention table and DPIA outline</a>.",
+  "where": "privacy"
+ },
+ "zrzjyfoeu1": {
+  "en": "Shadow first, permission second.",
+  "where": "menu"
+ },
+ "zw6jri5h99": {
+  "en": "gated",
+  "where": "attacks"
+ },
+ "zyz0e8i1wn": {
+  "en": "Aged-bought attack",
+  "where": "lab"
+ }
+}

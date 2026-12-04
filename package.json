@@ -13,7 +13,10 @@
     "sample": "node scripts/make-sample.js",
     "splitview": "node scripts/gen-splitview.js",
     "build:site": "node scripts/build-site.js",
-    "lab": "node scripts/lab.js"
+    "lab": "node scripts/lab.js",
+    "i18n": "node scripts/i18n.js",
+    "i18n:check": "node scripts/i18n.js --check",
+    "cursors": "node scripts/make-cursors.js"
   },
   "engines": {
     "node": ">=20"
