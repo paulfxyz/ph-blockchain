@@ -1,43 +1,49 @@
 openapi: 3.1.0
 info:
-  title: ph-blockchain public API (proposal)
-  version: 0.1.0
+  title: ph-blockchain public API (proposal, v1.1)
+  version: 1.1.0
   license: { name: MIT }
-  description: Read-only, unauthenticated, cacheable. Everything the ledger knows is public.
+  description: |
+    Read-only, unauthenticated, cacheable convenience layer over the static tile log (C2SP tlog-tiles). The tiles are the source of truth:
+    anyone can rebuild every response below from them. There is deliberately NO account lookup and NO arbitrary cohort filter:
+    composing filters enables differencing attacks (docs/PRIVACY.md).
 servers: [{ url: https://ledger.example.org/v1 }]
 paths:
-  /checkpoint/latest:
-    get: { summary: Latest signed tree head (size, root, signature, witness cosignatures, anchors) }
-  /entries:
+  /checkpoint:
+    get: { summary: "Latest C2SP signed-note checkpoint (origin, size, base64 root) with witness cosignatures. Short TTL." }
+  /tile/{level}/{index}:
+    get: { summary: "Immutable hash tile (256 hashes). Cache forever when full." }
+  /tile/entries/{index}:
+    get: { summary: "Immutable entry bundle (256 entries). Cache forever when full." }
+  /entries/{index}:
     get:
-      summary: Page through ledger entries
+      summary: One entry with its leaf index (a convenience; verify against the tiles)
       parameters:
-        - { name: from, in: query, schema: { type: integer } }
-        - { name: type, in: query, schema: { type: string, enum: [vote.cast, vote.retract, account.attest, product.classify, algo.publish] } }
-  /entries/{seq}/proof:
-    get: { summary: Merkle inclusion proof of entry `seq` against a checkpoint size }
+        - { name: index, in: path, required: true, schema: { type: integer } }
   /consistency:
     get:
-      summary: Consistency proof between two checkpoint sizes (proves append-only)
+      summary: Convenience consistency proof between two sizes (clients can also compute from tiles)
       parameters:
         - { name: old, in: query, required: true, schema: { type: integer } }
         - { name: new, in: query, required: true, schema: { type: integer } }
-  /products/{id}/votes:
+  /receipts/{ref}:
+    get: { summary: "Receipt status for a vote ref: promised, included (leaf index + proof bundle) or overdue. Voters only learn about their own ref." }
+  /products/{id}/report:
+    get: { summary: "Fixed, non-overlapping cohort report for a launch (age band, verification, trust band). Not published below 100 votes; cells under 20 suppressed; optional seeded DP noise. No query parameters." }
+  /products/{id}/score:
     get:
-      summary: Votes for a product with cohort filters
+      summary: Three published numbers for a launch as of a tree size
       parameters:
-        - { name: cohort, in: query, description: "Comma-separated filters, AND-ed. e.g. age:>1y,verified:phone,trust:>=0.6,why:uses-daily,source:feed", schema: { type: string } }
-        - { name: weighted, in: query, description: Return Kitty Count (weighted) instead of raw count, schema: { type: boolean } }
+        - { name: size, in: query, description: "Tree size the score is computed at (default: latest cosigned)", schema: { type: integer } }
+        - { name: policy, in: query, description: "Kitty policy: flat | gated | floor | neutral (default: the active algo.publish)", schema: { type: string, enum: [flat, gated, floor, neutral] } }
   /products/{id}/transparency:
-    get: { summary: Transparency card - cohort breakdown, burst and cluster stats, tier evidence }
-  /accounts/{ref}:
-    get: { summary: Account attestation history and trust factors (public handle or pseudonymous ref) }
+    get: { summary: "Transparency card for ANY tier: classification evidence, audit signals (fresh share, top cluster share, low-trust share), reason codes. Never per-account trust." }
   /algorithms:
-    get: { summary: All published algorithm versions with their parameters and activation checkpoints }
+    get: { summary: "All algo.publish events: version, config hash, tables hash, activation size" }
   /feeds/ranking:
     get:
       summary: A ranking you can reproduce yourself
       parameters:
-        - { name: algo, in: query, schema: { type: string, default: kitty-count/1.0.0 } }
-        - { name: cohort, in: query, schema: { type: string } }
+        - { name: view, in: query, schema: { type: string, enum: [raw, clean, kitty], default: clean } }
         - { name: day, in: query, schema: { type: string, format: date } }
+        - { name: size, in: query, schema: { type: integer } }
