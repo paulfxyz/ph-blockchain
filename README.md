@@ -298,6 +298,8 @@ Node 20 or newer, no dependencies. To serve the landing page: `cd site && python
 - **Serious mode.** `?serious` (or the menu) removes the Bubbles voice, the paw cursor and the motion effects. The content stays.
 - **Cursor and motion.** A kitty-paw cursor and a short paw-print trail on fine pointers only. Reduced-motion users get fades and no movement.
 
+Cache busting: `npm run build:site` stamps every stylesheet, script, module import and data fetch with `?v=<content hash>`. The page HTML itself has no stamp, so on a host with a page cache (SiteGround for example) flush that cache after each deploy.
+
 Translating the page: `npm run i18n` extracts the English strings to `i18n/en.json`. Then `python3 scripts/translate-site.py fr` sends only missing strings to OpenRouter (the inference is billed to your OpenRouter account), and `--review` asks a second model to proofread. `npm run i18n:check` verifies that tags, placeholders, URLs, numbers and code spans survive translation. An edited English string falls back to English until it is translated again. The repository documents under `docs/` stay in English.
 
 ## References
