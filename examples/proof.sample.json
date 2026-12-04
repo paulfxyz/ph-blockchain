@@ -1,0 +1,26 @@
+{
+ "seq": 5,
+ "size": 8,
+ "root": "8e9b4897640130a49affab0184a83c03f019b9a62e7d5e8c00ff15ceba173616",
+ "entry": {
+  "v": 1,
+  "seq": 5,
+  "ts": 1796342500,
+  "type": "vote.cast",
+  "body": {
+   "account": "u_bubbles",
+   "product": "p_jager",
+   "why": "tried-it",
+   "source": "feed",
+   "weightBp": 10000,
+   "tierAtCast": "FOSS_PURE"
+  },
+  "prev": "d97fc8585e8c9ea80df3fa8293545e758247056305cd78e593dc932bfe495109",
+  "hash": "fff2e5ecad87fadda588f8e10d769c2c37ecdadd40ee31b43f61575c48051ca0"
+ },
+ "proof": [
+  "e6af46a2a49529e3f50d68d300786d22b5ba80fd37307e181034b1e45cb2ff67",
+  "8f8f7d7d33deb5ce81c875213389e219208bdb10fe1f7420522f1d0726b4461c",
+  "ca6fa13a1430ab07324b9bfcc76fd2466c0b9fa8ee709785a592ee2ca470e17f"
+ ]
+}

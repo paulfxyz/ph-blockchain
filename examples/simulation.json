@@ -1,0 +1,202 @@
+[
+  {
+    "name": "Honest FOSS tool",
+    "tier": "FOSS_PURE",
+    "rawVotes": 420,
+    "score": 420,
+    "fraudRejected": 0,
+    "freshShare": 0,
+    "efficiency": 1,
+    "card": {
+      "tier": "FOSS_PURE",
+      "rawVotes": 420,
+      "score": 420,
+      "fraudRejected": 0,
+      "freshShare": 0,
+      "efficiency": 1,
+      "cohorts": {
+        "accountAge": {
+          ">1y": 0.8333,
+          "7-90d": 0.0381,
+          "90-365d": 0.1286
+        },
+        "verification": {
+          "oauth": 0.3881,
+          "phone": 0.2119,
+          "domain": 0.2167,
+          "email": 0.1833
+        },
+        "trust": {
+          "medium": 0.1095,
+          "high": 0.8071,
+          "very-high": 0.0833
+        },
+        "ringRisk": {
+          "none": 1
+        }
+      }
+    }
+  },
+  {
+    "name": "Honest paid app",
+    "tier": "COMMERCIAL",
+    "rawVotes": 420,
+    "score": 175.2899,
+    "fraudRejected": 0,
+    "freshShare": 0,
+    "efficiency": 0.4174,
+    "card": {
+      "tier": "COMMERCIAL",
+      "rawVotes": 420,
+      "score": 175.2899,
+      "fraudRejected": 0,
+      "freshShare": 0,
+      "efficiency": 0.4174,
+      "cohorts": {
+        "accountAge": {
+          ">1y": 0.8095,
+          "90-365d": 0.1643,
+          "7-90d": 0.0262
+        },
+        "verification": {
+          "domain": 0.2071,
+          "email": 0.2405,
+          "phone": 0.1952,
+          "oauth": 0.3571
+        },
+        "trust": {
+          "high": 0.7786,
+          "medium": 0.1381,
+          "very-high": 0.0833
+        },
+        "ringRisk": {
+          "none": 1
+        }
+      }
+    }
+  },
+  {
+    "name": "Paid app + 600 sybil upvotes",
+    "tier": "COMMERCIAL",
+    "rawVotes": 900,
+    "score": 127.161,
+    "fraudRejected": 0,
+    "freshShare": 0.6667,
+    "efficiency": 0.1413,
+    "card": {
+      "tier": "COMMERCIAL",
+      "rawVotes": 900,
+      "score": 127.161,
+      "fraudRejected": 0,
+      "freshShare": 0.6667,
+      "efficiency": 0.1413,
+      "cohorts": {
+        "accountAge": {
+          ">1y": 0.2689,
+          "90-365d": 0.0578,
+          "7-90d": 0.0067,
+          "<7d": 0.6667
+        },
+        "verification": {
+          "oauth": 0.1322,
+          "email": 0.3867,
+          "phone": 0.07,
+          "domain": 0.0756,
+          "none": 0.3356
+        },
+        "trust": {
+          "high": 0.2622,
+          "very-high": 0.0411,
+          "medium": 0.03,
+          "very-low": 0.6667
+        },
+        "ringRisk": {
+          "none": 0.3333,
+          "high": 0.5422,
+          "some": 0.1244
+        }
+      }
+    }
+  },
+  {
+    "name": "Freemium + 600 sybil upvotes",
+    "tier": "FREEMIUM",
+    "rawVotes": 900,
+    "score": 145.9097,
+    "fraudRejected": 0,
+    "freshShare": 0.6667,
+    "efficiency": 0.1621,
+    "card": {
+      "tier": "FREEMIUM",
+      "rawVotes": 900,
+      "score": 145.9097,
+      "fraudRejected": 0,
+      "freshShare": 0.6667,
+      "efficiency": 0.1621,
+      "cohorts": {
+        "accountAge": {
+          ">1y": 0.2722,
+          "7-90d": 0.0111,
+          "90-365d": 0.05,
+          "<7d": 0.6667
+        },
+        "verification": {
+          "phone": 0.0678,
+          "domain": 0.0689,
+          "email": 0.4056,
+          "oauth": 0.1244,
+          "none": 0.3333
+        },
+        "trust": {
+          "high": 0.2722,
+          "medium": 0.0389,
+          "very-high": 0.0222,
+          "very-low": 0.6667
+        },
+        "ringRisk": {
+          "none": 0.3333,
+          "high": 0.5378,
+          "some": 0.1289
+        }
+      }
+    }
+  },
+  {
+    "name": "FOSS tool, small honest crowd",
+    "tier": "FOSS_PURE",
+    "rawVotes": 180,
+    "score": 180,
+    "fraudRejected": 0,
+    "freshShare": 0,
+    "efficiency": 1,
+    "card": {
+      "tier": "FOSS_PURE",
+      "rawVotes": 180,
+      "score": 180,
+      "fraudRejected": 0,
+      "freshShare": 0,
+      "efficiency": 1,
+      "cohorts": {
+        "accountAge": {
+          ">1y": 0.8,
+          "7-90d": 0.05,
+          "90-365d": 0.15
+        },
+        "verification": {
+          "email": 0.1944,
+          "oauth": 0.4056,
+          "domain": 0.2056,
+          "phone": 0.1944
+        },
+        "trust": {
+          "high": 0.8111,
+          "medium": 0.1111,
+          "very-high": 0.0778
+        },
+        "ringRisk": {
+          "none": 1
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,43 @@
+openapi: 3.1.0
+info:
+  title: ph-blockchain public API (proposal)
+  version: 0.1.0
+  license: { name: MIT }
+  description: Read-only, unauthenticated, cacheable. Everything the ledger knows is public.
+servers: [{ url: https://ledger.example.org/v1 }]
+paths:
+  /checkpoint/latest:
+    get: { summary: Latest signed tree head (size, root, signature, witness cosignatures, anchors) }
+  /entries:
+    get:
+      summary: Page through ledger entries
+      parameters:
+        - { name: from, in: query, schema: { type: integer } }
+        - { name: type, in: query, schema: { type: string, enum: [vote.cast, vote.retract, account.attest, product.classify, algo.publish] } }
+  /entries/{seq}/proof:
+    get: { summary: Merkle inclusion proof of entry `seq` against a checkpoint size }
+  /consistency:
+    get:
+      summary: Consistency proof between two checkpoint sizes (proves append-only)
+      parameters:
+        - { name: old, in: query, required: true, schema: { type: integer } }
+        - { name: new, in: query, required: true, schema: { type: integer } }
+  /products/{id}/votes:
+    get:
+      summary: Votes for a product with cohort filters
+      parameters:
+        - { name: cohort, in: query, description: "Comma-separated filters, AND-ed. e.g. age:>1y,verified:phone,trust:>=0.6,why:uses-daily,source:feed", schema: { type: string } }
+        - { name: weighted, in: query, description: Return Kitty Count (weighted) instead of raw count, schema: { type: boolean } }
+  /products/{id}/transparency:
+    get: { summary: Transparency card - cohort breakdown, burst and cluster stats, tier evidence }
+  /accounts/{ref}:
+    get: { summary: Account attestation history and trust factors (public handle or pseudonymous ref) }
+  /algorithms:
+    get: { summary: All published algorithm versions with their parameters and activation checkpoints }
+  /feeds/ranking:
+    get:
+      summary: A ranking you can reproduce yourself
+      parameters:
+        - { name: algo, in: query, schema: { type: string, default: kitty-count/1.0.0 } }
+        - { name: cohort, in: query, schema: { type: string } }
+        - { name: day, in: query, schema: { type: string, format: date } }

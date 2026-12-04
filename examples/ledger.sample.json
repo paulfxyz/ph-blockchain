@@ -1,0 +1,168 @@
+{
+ "entries": [
+  {
+   "v": 1,
+   "seq": 0,
+   "ts": 1796342400,
+   "type": "algo.publish",
+   "body": {
+    "version": "kitty-count/1.0.0",
+    "configSha256": "see src/algorithm.config.js"
+   },
+   "prev": "0000000000000000000000000000000000000000000000000000000000000000",
+   "hash": "3f93a8003a83fb2f18d45bd585ca51e2c7fed1569aeeb11e08294fb85fc2c6f7"
+  },
+  {
+   "v": 1,
+   "seq": 1,
+   "ts": 1796342405,
+   "type": "product.classify",
+   "body": {
+    "product": "p_jager",
+    "tier": "FOSS_PURE",
+    "license": "MIT",
+    "repo": "github.com/example/jager",
+    "evidence": "spdx+pricing-page",
+    "claimedBy": "maker_01"
+   },
+   "prev": "3f93a8003a83fb2f18d45bd585ca51e2c7fed1569aeeb11e08294fb85fc2c6f7",
+   "hash": "042d61d912a9815826c93a9c5b5f1442995c05a796037fd9e04b8ec1a78d0acf"
+  },
+  {
+   "v": 1,
+   "seq": 2,
+   "ts": 1796342406,
+   "type": "product.classify",
+   "body": {
+    "product": "p_shiny",
+    "tier": "FREEMIUM",
+    "evidence": "pricing-page",
+    "claimedBy": "maker_02"
+   },
+   "prev": "042d61d912a9815826c93a9c5b5f1442995c05a796037fd9e04b8ec1a78d0acf",
+   "hash": "4c6f16ab662063481a41bd9105c756a8ce1e4c1ea3949b79fabbd77bca7a52af"
+  },
+  {
+   "v": 1,
+   "seq": 3,
+   "ts": 1796342410,
+   "type": "account.attest",
+   "body": {
+    "account": "u_bubbles",
+    "epoch": "2026-12",
+    "ageDays": 912,
+    "verification": "phone",
+    "trustBp": 8123,
+    "cohorts": [
+     "age:>1y",
+     "verified:phone",
+     "role:hunter"
+    ],
+    "tests": [
+     "liveness:pass",
+     "ring:clean"
+    ]
+   },
+   "prev": "4c6f16ab662063481a41bd9105c756a8ce1e4c1ea3949b79fabbd77bca7a52af",
+   "hash": "0375c11cf71e7a864fd77cf8e1631a54a3660a862fb635e9423472328244b384"
+  },
+  {
+   "v": 1,
+   "seq": 4,
+   "ts": 1796342411,
+   "type": "account.attest",
+   "body": {
+    "account": "u_throwaway9",
+    "epoch": "2026-12",
+    "ageDays": 1,
+    "verification": "none",
+    "trustBp": 112,
+    "cohorts": [
+     "age:<7d",
+     "verified:none"
+    ],
+    "tests": [
+     "ring:suspect"
+    ]
+   },
+   "prev": "0375c11cf71e7a864fd77cf8e1631a54a3660a862fb635e9423472328244b384",
+   "hash": "d97fc8585e8c9ea80df3fa8293545e758247056305cd78e593dc932bfe495109"
+  },
+  {
+   "v": 1,
+   "seq": 5,
+   "ts": 1796342500,
+   "type": "vote.cast",
+   "body": {
+    "account": "u_bubbles",
+    "product": "p_jager",
+    "why": "tried-it",
+    "source": "feed",
+    "weightBp": 10000,
+    "tierAtCast": "FOSS_PURE"
+   },
+   "prev": "d97fc8585e8c9ea80df3fa8293545e758247056305cd78e593dc932bfe495109",
+   "hash": "fff2e5ecad87fadda588f8e10d769c2c37ecdadd40ee31b43f61575c48051ca0"
+  },
+  {
+   "v": 1,
+   "seq": 6,
+   "ts": 1796342501,
+   "type": "vote.cast",
+   "body": {
+    "account": "u_bubbles",
+    "product": "p_shiny",
+    "why": "supporter",
+    "source": "feed",
+    "weightBp": 4900,
+    "tierAtCast": "FREEMIUM"
+   },
+   "prev": "fff2e5ecad87fadda588f8e10d769c2c37ecdadd40ee31b43f61575c48051ca0",
+   "hash": "fab4a96c84295b125b1f8c3317696a6872c5d32c2e220ddafc2e220587f92b8b"
+  },
+  {
+   "v": 1,
+   "seq": 7,
+   "ts": 1796342502,
+   "type": "vote.cast",
+   "body": {
+    "account": "u_throwaway9",
+    "product": "p_shiny",
+    "why": "unspecified",
+    "source": "feed",
+    "weightBp": 40,
+    "tierAtCast": "FREEMIUM"
+   },
+   "prev": "fab4a96c84295b125b1f8c3317696a6872c5d32c2e220ddafc2e220587f92b8b",
+   "hash": "f80ca91f561aaa7b9162386c1bd3d510d54bfc59eed94901db2b4812ceb3b8df"
+  },
+  {
+   "v": 1,
+   "seq": 8,
+   "ts": 1796342700,
+   "type": "vote.retract",
+   "body": {
+    "account": "u_throwaway9",
+    "product": "p_shiny",
+    "reason": "fraud-confirmed"
+   },
+   "prev": "f80ca91f561aaa7b9162386c1bd3d510d54bfc59eed94901db2b4812ceb3b8df",
+   "hash": "3797917389b8963e6daa0dc04ed81a75b5bc2c865c16fa4fdf153c2c5981c4cf"
+  }
+ ],
+ "checkpoints": [
+  {
+   "size": 8,
+   "root": "8e9b4897640130a49affab0184a83c03f019b9a62e7d5e8c00ff15ceba173616",
+   "ts": 1796342600,
+   "signature": "gPbDpa0dzKKF4/440mGlXwz50g+1WXW+SPupeOIZxl+7K3MOGFYtl1MRne67wNK6uc6Q27c71rOB0iks6XjFBA=="
+  },
+  {
+   "size": 9,
+   "root": "5295cb7a6dbe7b6b651b34fc5591dc00420aa324a7227c72f2ed62c775bfe741",
+   "ts": 1796342800,
+   "signature": "FIvdrxqeTcWZxmaZWYIzX4kImANV83SJbMpzwsjMWM6nGPj5fPiNAj+9u0LpnaQkKubbNddrLkpbB2S4T0X4AQ=="
+  }
+ ],
+ "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEApDPYy5jGeQaWScGGqk9sSuY0Q18owmhH83HT1I3PONI=\n-----END PUBLIC KEY-----\n"
+}

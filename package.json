@@ -1,0 +1,13 @@
+{
+  "name": "ph-blockchain",
+  "version": "0.1.0",
+  "description": "The Product Hunt Blockchain: a public, verifiable upvote ledger and an open scoring algorithm. Unofficial proposal.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test/",
+    "simulate": "node scripts/simulate.js",
+    "verify": "node scripts/verify.js examples/ledger.sample.json"
+  },
+  "engines": { "node": ">=20" }
+}

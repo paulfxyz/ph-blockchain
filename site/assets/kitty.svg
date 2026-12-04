@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360" role="img" aria-label="An orange kitten wearing huge thick-rimmed glasses">
+  <ellipse cx="200" cy="335" rx="130" ry="14" fill="#1d1a16" opacity=".15"/>
+  <!-- ears -->
+  <path d="M82 150 L96 40 L168 100 Z" fill="#E8873A" stroke="#1d1a16" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M318 150 L304 40 L232 100 Z" fill="#E8873A" stroke="#1d1a16" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M104 120 L108 70 L145 100 Z" fill="#F4B6A0"/>
+  <path d="M296 120 L292 70 L255 100 Z" fill="#F4B6A0"/>
+  <!-- head -->
+  <ellipse cx="200" cy="195" rx="140" ry="120" fill="#E8873A" stroke="#1d1a16" stroke-width="7"/>
+  <path d="M200 78 v32 M170 84 l8 24 M230 84 l-8 24" stroke="#B85F1E" stroke-width="9" stroke-linecap="round"/>
+  <ellipse cx="200" cy="250" rx="62" ry="46" fill="#FBE7C9"/>
+  <!-- glasses -->
+  <circle cx="140" cy="185" r="52" fill="#fff" fill-opacity=".85" stroke="#1d1a16" stroke-width="16"/>
+  <circle cx="260" cy="185" r="52" fill="#fff" fill-opacity=".85" stroke="#1d1a16" stroke-width="16"/>
+  <path d="M192 182 q8 -10 16 0" stroke="#1d1a16" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <path d="M88 175 L56 160 M312 175 L344 160" stroke="#1d1a16" stroke-width="12" stroke-linecap="round"/>
+  <path d="M112 160 q10 -14 28 -16" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round" opacity=".9"/>
+  <!-- eyes (magnified) -->
+  <circle cx="142" cy="190" r="26" fill="#2c7a4b"/><circle cx="142" cy="190" r="12" fill="#1d1a16"/><circle cx="134" cy="181" r="6" fill="#fff"/>
+  <circle cx="258" cy="190" r="26" fill="#2c7a4b"/><circle cx="258" cy="190" r="12" fill="#1d1a16"/><circle cx="250" cy="181" r="6" fill="#fff"/>
+  <!-- nose mouth -->
+  <path d="M188 238 h24 l-12 14 Z" fill="#C8402B" stroke="#1d1a16" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M200 252 q-4 22 -28 18 M200 252 q4 22 28 18" stroke="#1d1a16" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <!-- whiskers -->
+  <path d="M150 250 L70 238 M150 262 L66 270 M250 250 L330 238 M250 262 L334 270" stroke="#1d1a16" stroke-width="4" stroke-linecap="round"/>
+</svg>
