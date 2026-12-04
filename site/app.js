@@ -19,10 +19,8 @@ function setMode(serious) {
   document.querySelectorAll('[data-serious]').forEach(n => { n.hidden = !serious; });
   modeBtn.setAttribute('aria-pressed', String(serious));
   modeBtn.textContent = serious ? 'Fun mode' : 'Serious mode';
-  try { localStorage.setItem('ph-serious', serious ? '1' : '0'); } catch {}
 }
 let startSerious = /[?&]serious/.test(location.search);
-try { if (localStorage.getItem('ph-serious') === '1') startSerious = true; } catch {}
 setMode(startSerious);
 modeBtn.addEventListener('click', () => setMode(!document.body.classList.contains('serious')));
 const burger = $('#burger'), menu = $('#menu');
