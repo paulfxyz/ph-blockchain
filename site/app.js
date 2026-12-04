@@ -43,9 +43,22 @@ const PS = [
   ['Votes could be dropped or backdated', 'Receipts with a 60 second inclusion deadline, canary votes, monitors, explicit day open and close entries, and a "late" flag. A receipt without inclusion is evidence.', 'A vote dropped before any receipt was issued leaves no trace. Votes during an outage miss the daily cut unless an outage entry covers them.', 'docs/PROTOCOL.md'],
   ['A public fraud label is an accusation', 'Three states: private review flag, weight held (shown as "pending"), then a reason-coded weight change. Appeals restore weight without a badge. No public offender list.', 'Less community shaming power. More reviewer workload.', 'docs/GOVERNANCE.md'],
 ];
+const PD = [
+  'Product Hunt\'s rank decides who gets the day, but there is no tape. Nobody outside can check which votes counted, when they landed, or how they were weighted.',
+  'Whoever runs a log can sign one history for you and a different one for a journalist. A signature alone cannot tell the two apart.',
+  'v0.1 said a Bitcoin timestamp every 10 minutes would stop rewrites. A timestamp only proves a root existed before a time; an operator can stamp two conflicting roots, and OpenTimestamps is accurate to hours.',
+  'v0.1 published one stable pseudonym per voter. One timing join against any visible activity feed re-identifies the entire history, and deleting a salt does not unlink it.',
+  'Two harmless-looking counts, "accounts over a year" and "the same, excluding strong ID", subtract to reveal one person.',
+  'With a flat +1 and no damping, 600 undetected fake accounts add exactly 600 points. A licence says nothing about whether an account is a person, and "public scrutiny bounds it" was false.',
+  'v0.1 counted fraud-confirmed accounts toward a cluster, so nine confirmed fakes halved an honest 0.6 vote to 0.3. Launch-wide "fresh share" damping also let a rival flood a launch to depress honest votes.',
+  'A LICENSE file at the root can hide a closed core, a paid /ee folder, or a pricing page that appears on day 8. One false label upgrades hundreds of honest votes without buying a single voter.',
+  'Math.exp and Math.sqrt are not required to be bit-identical across engines, so two machines can disagree about a score by one unit in the last place.',
+  'An outbox poller reading "id greater than last seen" silently skips a vote that commits late, and an operator can blame "outbox lag" for backdated votes.',
+  'Publishing "fraud-confirmed" beside a named account is the operator asserting a fact, in a log that cannot be edited.',
+];
 const ps = $('#ps');
 PS.forEach(([p, s, t, d], i) => ps.append(el('details', { class: 'ps' }, el('summary', { html: `<span class="n">${i + 1}</span> ${esc(p)}` }),
-  el('div', { class: 'psb', html: `<div><span class="pill r">Problem</span><p>${esc(p)}</p></div><div><span class="pill g">Fix</span><p>${esc(s)}</p></div><div><span class="pill">Trade-off</span><p>${esc(t)}</p></div><p class="fine" style="grid-column:1/-1"><a href="${GH}${d}">${d}</a></p>` }))));
+  el('div', { class: 'psb', html: `<div><span class="pill r">Problem</span><p>${esc(PD[i])}</p></div><div><span class="pill g">Fix</span><p>${esc(s)}</p></div><div><span class="pill">Trade-off</span><p>${esc(t)}</p></div><p class="fine" style="grid-column:1/-1"><a href="${GH}${d}">${d}</a></p>` }))));
 
 /* ---------- ledger demo: real Merkle verification in the browser ---------- */
 const enc = new TextEncoder();
