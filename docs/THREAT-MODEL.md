@@ -1,32 +1,62 @@
-# Threat model, privacy and GDPR
+# Threat model: eighteen attacks, honestly graded
 
-## Adversaries and what stops them
+Definition first. A witnessed ledger can establish that Product Hunt recorded a vote and did not later remove it from the witnessed history. It cannot establish that the voter is a distinct person, controlled the account at the time, tried the product, acted independently, or voted without compensation. Those are five different claims. Actionable violations are: duplicate control, unauthorized use, consideration contingent on voting, organized vote exchange, and material tier misrepresentation. An invitation, a shared network, correlated taste and a sudden influx of genuine users are not violations by themselves.
 
-| attacker | attack | defence |
-|---|---|---|
-| Vote farm / sybil swarm | thousands of fresh accounts upvote a commercial launch | trust factors, `d_burst` on fresh votes, `d_cluster`, public cohort card makes it visible |
-| Voting ring | friends upvote each other | ring-risk graph score, reciprocal-edge detection, public attestation |
-| Paid upvote marketplaces | real-but-bought accounts | history/diversity/behaviour factors; `why`/`source` mismatch; community reporting |
-| Operator tampering (incl. PH) | edit/delete/backdate a vote | hash chain, Merkle inclusion + consistency proofs, witnesses, OpenTimestamps |
-| Split view | show journalists a different log | witness cosignatures; clients require k-of-n |
-| Sabotage | flood a rival with bot votes to get it penalised | damping applies to the offending fresh votes only; honest votes never lose weight (tested) |
-| Tier gaming | fake "free and open source" claim | verified licence + repo control + crawler evidence + challenge window + public strikes |
-| Algorithm capture | quiet parameter changes | `algo.publish` event precedes activation; governance process |
-| Doxxing / harassment | vote history used against people | see below |
+## The log: adversaries and defences
 
-## Privacy and GDPR
+| Adversary | Attack | Defence | Residual risk |
+|---|---|---|---|
+| Operator | Edit or delete a past entry | Merkle root changes; checkpoints and witnesses expose it | None if clients check witnesses |
+| Operator | Split view (different histories to different people) | k-of-n witnesses refuse inconsistent checkpoints (tested) | Needs 2k-n colluding witnesses to fork |
+| Operator | Backdate or withhold a vote | Receipts with 60 s deadline, `late` flag after `day.close`, canary votes, witness timestamps | A vote dropped before any receipt leaves no evidence |
+| Operator | Mint votes or retractions for real accounts | Per-device signed vote intents (optional `account.key`); sampled audits of nullifiers | Without device keys, the record is "PH's assertions" |
+| Stolen log key | Forge entries | Witnesses will not cosign a fork; forged entries can only be appended; key revoked at `lastGoodSize` | Short window until detected |
+| Outsider | Re-identify a voter | Two-plane design, no stable identifiers in leaves, banded inputs, bucketed time | Context attacks remain; see [PRIVACY.md](PRIVACY.md) |
+| Outsider | Differencing on cohort filters | Fixed non-overlapping reports, suppression, optional DP | Residual leakage at small sizes |
 
-Public per-vote records are the core idea and also the main risk. Our position:
+## Voting abuse catalogue (what the scorer does, what it cannot)
 
-1. **Product Hunt upvoter lists are already visible on launches, to our knowledge.** The ledger adds time, structured reason, and a verifiable history; it must not add new personal data.
-2. **No personal data on any immutable chain.** The log stores `voter = HMAC-SHA256(salt_u, user_id)` (or the public handle for users in public mode). The salt lives in a mutable table.
-3. **Erasure by crypto-shredding.** Deleting `salt_u` makes historic entries unlinkable to the person while aggregate counts stay verifiable. Whether this satisfies Art. 17 depends on counsel and the DPA; we flag it as a legal question, not a solved one (EDPB guidance on blockchains is explicitly cautious).
-4. **Public vs pseudonymous mode** is a user choice for the *identity link*. Weighted scoring uses the same inputs either way. Pseudonymous accounts are still tested and still have cohort labels.
-5. **No raw network identifiers** (IPs, device IDs) are ever published. Only salted, rotating cluster IDs.
-6. **"Why" is optional** and never required to vote.
-7. **Public accusation is a harm.** Failed automated tests produce review flags, not public labels. Only reviewed, appealable states are published.
-8. **Minors, sensitive categories, legal holds**: out of scope for v1; the spec requires a legal review before launch.
+Costs are units to estimate, not vendor quotes. "Signal" means a reason to investigate, never grounds to accuse a voter publicly. Mapped from the GPT review; benign alternatives are listed because false positives are the most expensive failure.
 
-## What would make us stop
+| # | Attack | Signal and benign alternative | What v1.1 does | What it cannot do |
+|---|---|---|---|---|
+| 1 | Disposable-account farm | Creation cohorts, repeated co-targeting. A press mention also recruits newcomers. | Discounted by age and history on paid launches; gated on FOSS | Under `flat`, every unflagged account counts +1 |
+| 2 | Aged-account resale or rental | Abrupt change in session continuity. Travel and returning users look similar. | Nothing (age is the thing being bought) | Detect it. Needs continuity-of-control signals and owner verification |
+| 3 | Unauthorized use of established accounts | Owner disputes a vote; unusual session then recovery | Retract the unauthorized event, not the victim's history | Prevent the vote |
+| 4 | Slow-burn farming | Accounts mature together and converge on clients | Track repeated convergence across launches | Inputs are purchasable; "survived review" is not "verified honest" |
+| 5 | Closed voting pod | Dense voter-maker overlap relative to category | Cluster cap; corroboration required | `ringRisk` is an input, not an implemented detector |
+| 6 | Upvote-for-upvote clearing group | Multi-launch cycles plus evidence of exchange | Campaign-graph review | Pairwise reciprocity misses indirect settlement |
+| 7 | Human task marketplace | Repeat campaign membership | Weight is real for real accounts | Tell paid from unpaid humans |
+| 8 | Customer bribery | An email conditioning a benefit on voting | Private reporting channel; publish the rule on unconditional versus contingent incentives | Public voter histories can give the payer receipts, so identity is not public by default |
+| 9 | Maker-invited cohort | High referral concentration. Usually not fraud. | Compare invited and organic cohorts; do not accuse | New legitimate accounts can be double-discounted (the simulation shows it) |
+| 10 | Employer or investor pressure | Private reports of quotas or proof-of-vote requests | Cluster cap catches some colleagues | The coercion. Public handles make compliance checkable by the pressuring party |
+| 11 | Rival flooding or framing | A hostile cohort overlaps a rival's legitimate cohort | Weights depend only on own account and own cluster, so floods cannot reduce honest ballots (tested) | Reputational harm from the flood being visible. Never infer the beneficiary commissioned it |
+| 12 | Coordinated complaints against a rival | Duplicated allegations without independent evidence | Deduplicate by evidence, not petition size; publish latency | Eliminate review cost |
+| 13 | False pure-FOSS claim | Binary or hosted service lacks components present in the marketed product | Evidence bound to a specific artefact, release and feature set; covenant window | Prove source completeness from a licence file alone |
+| 14 | Stealth-commercial "free" tool | Affiliate destination, related-party checkout | Related-service disclosure; 90-day retroactive reclassification | Off-site consideration |
+| 15 | Trust laundering through ordinary activity | Activity improves several factors without independent evidence | Cap engagement; track correlated activity | Additive points count correlated activity as multiple credentials |
+| 16 | Cluster fragmentation or missing linkage | Unusually high missingness | Report unknown-cluster coverage separately | Privacy tools produce legitimate missingness |
+| 17 | Early placement, late retraction | Early rank excursions then concentrated withdrawals | Log keeps casts and withdrawals; separate provisional rank, award-time rank, corrected rank | Claw back discovery traffic |
+| 18 | Insider attestation or selective omission | Divergence between receipts, logged events and adjudications | Inclusion deadlines; separate attestor from appeals reviewer | A consistent witnessed history of false attestations |
 
-If the legal review concludes public per-vote identity cannot be offered lawfully in the EU/UK, fall back to pseudonymous-by-default with public aggregate cohorts. The ledger, algorithm and proofs survive unchanged. That is the reason for the HMAC design.
+## Findings from the reviews, now fixed
+
+| Finding | Fix |
+|---|---|
+| Honest ballots lost weight when confirmed-fraud accounts joined their cluster | Excluded before context; regression test over every tier and policy |
+| Launch-wide burst damping let a rival depress honest votes | Removed from scoring; audit signal only |
+| FOSS flat +1 is a sybil surface | Policy knob plus gate, audit, adjudication; simulation shows the cost |
+| `tierAtCast` preserved stolen weight after reclassification | Scorer uses latest resolved classification |
+| 7-day challenge window is too short | Covenant and monitoring window of about 180 days; fast-track freeze under 2 hours on launch day for objective violations |
+| Domain verification (0.85) above phone (0.70) was gameable with a $10 domain | Domain equals email until a curated allowlist exists |
+| Stored per-vote weight was wrong by construction | Weights derived, published as `score.checkpoint` |
+| Stable HMAC pseudonym linked a voter's whole history | Random vote ref, per-product nullifier, mutable opt-in identity |
+| "OpenTimestamps every 10 minutes" and "anchoring stops split views" | Corrected; witnesses are the split-view defence |
+| Math.exp makes scores non-reproducible across engines | Integer lookup tables with pinned hash |
+
+## Residual risks we do not claim to solve
+
+- Aged-account markets and slow-burn farms defeat any cheap-signal scorer.
+- Humans paid to vote are real accounts.
+- The classification of a product ("is it really free?") is a human judgment with incentive to game.
+- A ledger that is consistent and witnessed still only shows what Product Hunt chose to put in it.

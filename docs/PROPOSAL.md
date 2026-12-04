@@ -1,36 +1,35 @@
 # Proposal to the Product Hunt team
 
-**From:** Paul Fleury (maker, long-time Product Hunt user) and contributors · **Status:** open draft, MIT licensed · **Unofficial**
+An unofficial, open-source proposal. Not affiliated with Product Hunt.
 
 ## 1. The problem
 
-Daily rank is the most valuable public number in the maker ecosystem and the least auditable. Makers cannot tell if a rival's launch was lifted by coordinated or purchased votes; editors cannot filter by who actually voted; free and open-source projects, which give the most to the community, compete on equal terms with funded commercial launches that can buy volume.
+Product Hunt's daily rank allocates press, customers and fundraising attention. Outsiders cannot recompute it, purchased or coordinated votes and honest launches look similar from the outside, and quiet ranking changes are exactly the legitimacy gap a public log would close. Scale is small enough to audit: a #1 launch has historically landed at a few hundred final upvotes (third-party analysis puts the median around 344, and #5 around 152, per [Hunted](https://hunted.space/product-hunt-upvotes-to-rank-1)). Product Hunt already states policies against vote manipulation ([Community Guidelines](https://help.producthunt.com/en/articles/3615694-community-guidelines), [fair voting](https://help.producthunt.com/en/articles/11869098-how-does-product-hunt-ensure-fair-voting-and-prevent-spam-or-vote-manipulation)); a public, witnessed log makes that stance checkable.
 
-## 2. The proposal
+## 2. The proposal in two products
 
-Three independent layers, each valuable alone:
+| Product | What it is | What it needs from Product Hunt |
+|---|---|---|
+| A. The ledger | A public, append-only, witnessed log of vote events, plus receipts for voters, plus fixed cohort reports | An outbox in the vote transaction; the keys; a counsel review |
+| B. The Kitty Count | An open, integer-only scoring function that publishes three numbers per launch: Raw, Clean, Kitty. The Kitty view prefers fully free, open-source, no-upsell products | Nothing, until the community agrees on the policy |
 
-1. **The ledger.** Every upvote, retraction, account snapshot, product classification and algorithm version is published in a verifiable append-only log ([PROTOCOL](PROTOCOL.md)). Proof of integrity does not require trusting Product Hunt, the maker, or us.
-2. **The cohorts.** Public account attestations with versioned cohort definitions, so anyone can ask "how many of this launch's votes came from verified accounts older than a year?" ([ARCHITECTURE](ARCHITECTURE.md)).
-3. **The Kitty Count.** A weighting that rewards account credibility and openness ([ALGORITHM](ALGORITHM.md)): flat +1, uncapped, for fully free open-source products; trust-weighted for the rest, with a transparency card.
+You can adopt A without B. Everything in B is a named knob with a neutral setting.
 
-## 3. Why Product Hunt should want this
+## 3. Why Product Hunt should want it
 
-- **Credibility moat**: "the only launch platform whose ranking you can verify."
-- **Lower moderation cost**: public evidence and community review scale better than a private trust-and-safety queue.
-- **Cultural alignment**: it explicitly rewards makers who give things away, which is how the platform's early community was built.
-- **No lock-in**: MIT; Product Hunt keeps full control of its product, ranking choice and rollout.
+- A free audit: if the shadow ranking agrees with yours, you have independent proof; if it does not, you learn where.
+- Evidence for human review that already exists, with reason-coded decisions and an appeal path.
+- A defence against both sides: makers accused of buying votes can prove they did not; rivals cannot flood a launch to depress it (floods cannot lower honest weights).
+- A relying party for journalists, editors and extensions.
 
 ## 4. What we are asking for
 
-1. A conversation with the right owner (product or trust & safety).
-2. Read-only, anonymised sample data (vote timestamps, account ages, no identifiers) to calibrate the trust coefficients.
-3. A **shadow-mode pilot** (Phase 1) with no change to the live ranking.
+A 90-day shadow experiment: a named owner in trust and safety, a read-only export or permission to mirror public pages within robots and terms, and a counsel review before any identity link is published. See [PITCH.md](PITCH.md).
 
 ## 5. What we are not asking for
 
-No token, no payment, no exclusivity, no change to current rankings until a public comparison has been reviewed.
+A token. Votes on a public chain. A replacement homepage. Public accusation of any account. Public per-voter identity by default.
 
 ## 6. Risks we own
 
-Privacy and GDPR ([THREAT-MODEL](THREAT-MODEL.md)); algorithm gaming by tier claims; the policy debate about favouring free and open products (a tier-neutral mode is one config change); and the real cost of review and appeals. Each has a mitigation in this repo, and none is pretended away.
+Classification disputes, review cost, honest-newcomer false positives, aged-account markets, the legal burden of any identity disclosure, and brand risk of the joke. Each is written down with a mitigation in [FAILURE-MODES.md](FAILURE-MODES.md), [THREAT-MODEL.md](THREAT-MODEL.md), [PRIVACY.md](PRIVACY.md) and [BRAND-SAFETY.md](BRAND-SAFETY.md).

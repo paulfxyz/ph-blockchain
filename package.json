@@ -12,7 +12,8 @@
     "vectors": "node scripts/gen-vectors.js > test/vectors.json",
     "sample": "node scripts/make-sample.js",
     "splitview": "node scripts/gen-splitview.js",
-    "build:site": "node scripts/build-site.js"
+    "build:site": "node scripts/build-site.js",
+    "lab": "node scripts/lab.js"
   },
   "engines": {
     "node": ">=20"
