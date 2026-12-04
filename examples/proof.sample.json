@@ -1,26 +1,28 @@
 {
- "seq": 5,
- "size": 8,
- "root": "8e9b4897640130a49affab0184a83c03f019b9a62e7d5e8c00ff15ceba173616",
+ "index": 5,
+ "size": 70,
+ "root": "60667bd5d2b63113ea07d897a2edeb0b4366f831396bbbfc63a20de63f8b8a98",
  "entry": {
-  "v": 1,
-  "seq": 5,
-  "ts": 1796342500,
+  "v": 2,
+  "id": "evt-vote-1",
+  "ts": 1796342400000,
   "type": "vote.cast",
   "body": {
-   "account": "u_bubbles",
+   "ref": "01d4ddbe635a69a3a13ed48ca12623f7",
    "product": "p_jager",
-   "why": "tried-it",
-   "source": "feed",
-   "weightBp": 10000,
-   "tierAtCast": "FOSS_PURE"
-  },
-  "prev": "d97fc8585e8c9ea80df3fa8293545e758247056305cd78e593dc932bfe495109",
-  "hash": "fff2e5ecad87fadda588f8e10d769c2c37ecdadd40ee31b43f61575c48051ca0"
+   "nul": "0051baa65322acb4e213279909cbd09bc26f9a28131b85c658034b0d247ddf30",
+   "ageBand": "gt1y",
+   "trustBand": "high",
+   "src": "feed"
+  }
  },
  "proof": [
-  "e6af46a2a49529e3f50d68d300786d22b5ba80fd37307e181034b1e45cb2ff67",
-  "8f8f7d7d33deb5ce81c875213389e219208bdb10fe1f7420522f1d0726b4461c",
-  "ca6fa13a1430ab07324b9bfcc76fd2466c0b9fa8ee709785a592ee2ca470e17f"
+  "dad257a051e8dde89ca3d18423e9d90315b94e7a14764bce72aab596af16b01f",
+  "0d60aad0a423def52079ad2ee1c7c82519ff08d22e4c9899293caf513282a491",
+  "cf1be87a30e8d6a19caaa2734c8c54a34cdc97b6ca9fb0c7d1373744885de6c3",
+  "fc468ac7cb4b9529d7ba2c24121e5690783f203118ed38b1b7a0b12b64114af2",
+  "3c972b3c1a7120bfecbd0ee0078503e0e3c6feca59be719c299e5904a7decb18",
+  "f3ad3f3ddf65b9a6cd7d391f48b0393b3dc3ca193948cc0902cdc7e6f1de5277",
+  "f1898d501fea56081b3ab4ff3af75968853786a8ae7159f17895abb7d7f943a9"
  ]
 }

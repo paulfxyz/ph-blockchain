@@ -1,0 +1,43 @@
+{
+ "note": "Recorded from src/witness.js. Same signing key, two histories, same size (11). Only one can be cosigned.",
+ "steps": [
+  {
+   "title": "Honest checkpoint, 8 votes",
+   "size": 8,
+   "root": "8fdc98e7c085e774ddbdaf58a4a152d2ef2d5aada186363e8e8bb41722554c38",
+   "witnesses": [
+    "cosigned",
+    "cosigned",
+    "cosigned"
+   ],
+   "clientAccepts": true
+  },
+  {
+   "title": "Operator forks: rewrites vote #3, appends 3 more, signs with the SAME key",
+   "size": 11,
+   "root": "ebe66bd072a589ac6996e56124133b7da0a14341f8cf4323490c0e05c9f7cc3a",
+   "witnesses": [
+    "INCONSISTENT: the log is trying to show a history that is not an extension of the one I signed",
+    "INCONSISTENT: the log is trying to show a history that is not an extension of the one I signed",
+    "INCONSISTENT: the log is trying to show a history that is not an extension of the one I signed"
+   ],
+   "clientAccepts": false,
+   "status": [
+    422,
+    422,
+    422
+   ]
+  },
+  {
+   "title": "Honest log keeps growing, 11 votes",
+   "size": 11,
+   "root": "8fdc98e7c085e774ddbdaf58a4a152d2ef2d5aada186363e8e8bb41722554c38",
+   "witnesses": [
+    "cosigned",
+    "cosigned",
+    "cosigned"
+   ],
+   "clientAccepts": true
+  }
+ ]
+}

@@ -37,7 +37,7 @@ T = (0.20·age + 0.20·history + 0.15·diversity + 0.15·verification
 
 | factor | definition | anti-abuse role |
 |---|---|---|
-| age | `1 − e^(−days/180)` | throwaway accounts |
+| age | `1 − e^(−days/180)` (180 is a time constant; the factor hits 0.5 at ≈125 days) | throwaway accounts |
 | history | `1 − e^(−eligibleVotes90d/40)`; only votes that survived review | accounts that exist only to vote once |
 | diversity | normalised category entropy × min(1, distinctMakers/10) | accounts that only ever vote for one maker/cluster |
 | verification | none 0 · email .25 · OAuth .4 · phone .7 · domain .85 · strong ID 1 | cost of creating accounts |
@@ -49,7 +49,7 @@ T = (0.20·age + 0.20·history + 0.15·diversity + 0.15·verification
 ### Damping (commercial tiers only)
 
 - `d_burst`: applies only to votes cast by accounts younger than 7 days (so a rival cannot sabotage a product by flooding it with bots: honest votes are never discounted by someone else's fraud). If the share of votes from accounts younger than 7 days exceeds 25%, weight declines linearly to a floor of 0.35 at 100% fresh.
-- `d_cluster = 1 / √(1 + (k−1)/3)` where k = votes from the same cluster on this product. 1 vote → 1.0, 10 → 0.5, 50 → 0.27.
+- `d_cluster = 1 / √(1 + (k−1)/3)` where k = votes from the same cluster on this product. 1 vote → 1.0, 10 → 0.5, 50 → 0.24.
 
 ## How a product becomes FOSS_PURE
 

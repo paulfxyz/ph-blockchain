@@ -1,0 +1,610 @@
+{
+  "note": "Synthetic. Assumed behaviours, not Product Hunt data. See docs/EVALUATION.md.",
+  "table": [
+    {
+      "name": "SynapseAI",
+      "tier": "COMMERCIAL",
+      "honest": 520,
+      "fake": 150,
+      "raw": 670,
+      "clean": 435.56,
+      "kittyFlat": 261.31,
+      "kittyGated": 261.31,
+      "kittyFloor": 261.31,
+      "audit": {
+        "freshShareBp": 0,
+        "topClusterShareBp": 0,
+        "lowTrustShareBp": 0,
+        "flags": [],
+        "reviewTrigger": false
+      },
+      "capped": 0,
+      "rank": {
+        "raw": 1,
+        "clean": 1,
+        "kittyFlat": 4,
+        "kittyGated": 2,
+        "kittyFloor": 1,
+        "honest": 1
+      }
+    },
+    {
+      "name": "Beacon CRM",
+      "tier": "FREEMIUM",
+      "honest": 380,
+      "fake": 200,
+      "raw": 580,
+      "clean": 265.73,
+      "kittyFlat": 185.99,
+      "kittyGated": 185.99,
+      "kittyFloor": 185.99,
+      "audit": {
+        "freshShareBp": 3448,
+        "topClusterShareBp": 362,
+        "lowTrustShareBp": 3448,
+        "flags": [],
+        "reviewTrigger": false
+      },
+      "capped": 0,
+      "rank": {
+        "raw": 2,
+        "clean": 3,
+        "kittyFlat": 5,
+        "kittyGated": 4,
+        "kittyFloor": 5,
+        "honest": 4
+      }
+    },
+    {
+      "name": "OpenLedger",
+      "tier": "FOSS_PURE",
+      "honest": 340,
+      "fake": 0,
+      "raw": 340,
+      "clean": 236.88,
+      "kittyFlat": 340,
+      "kittyGated": 340,
+      "kittyFloor": 236.88,
+      "audit": {
+        "freshShareBp": 0,
+        "topClusterShareBp": 0,
+        "lowTrustShareBp": 0,
+        "flags": [],
+        "reviewTrigger": false
+      },
+      "capped": 0,
+      "rank": {
+        "raw": 6,
+        "clean": 4,
+        "kittyFlat": 3,
+        "kittyGated": 1,
+        "kittyFloor": 3,
+        "honest": 5
+      }
+    },
+    {
+      "name": "PromptPilot",
+      "tier": "COMMERCIAL",
+      "honest": 410,
+      "fake": 120,
+      "raw": 530,
+      "clean": 283.95,
+      "kittyFlat": 170.35,
+      "kittyGated": 170.35,
+      "kittyFloor": 170.35,
+      "audit": {
+        "freshShareBp": 2264,
+        "topClusterShareBp": 320,
+        "lowTrustShareBp": 2264,
+        "flags": [],
+        "reviewTrigger": false
+      },
+      "capped": 0,
+      "rank": {
+        "raw": 4,
+        "clean": 2,
+        "kittyFlat": 6,
+        "kittyGated": 5,
+        "kittyFloor": 6,
+        "honest": 2
+      }
+    },
+    {
+      "name": "Kitty.dev",
+      "tier": "FOSS_PURE",
+      "honest": 400,
+      "fake": 0,
+      "raw": 400,
+      "clean": 146.83,
+      "kittyFlat": 400,
+      "kittyGated": 200.35,
+      "kittyFloor": 204.37,
+      "audit": {
+        "freshShareBp": 4000,
+        "topClusterShareBp": 0,
+        "lowTrustShareBp": 5850,
+        "flags": [
+          "fresh-heavy",
+          "low-trust-heavy"
+        ],
+        "reviewTrigger": true
+      },
+      "capped": 0,
+      "rank": {
+        "raw": 5,
+        "clean": 10,
+        "kittyFlat": 2,
+        "kittyGated": 3,
+        "kittyFloor": 4,
+        "honest": 3
+      }
+    },
+    {
+      "name": "ShipFast Pro",
+      "tier": "FREEMIUM",
+      "honest": 300,
+      "fake": 0,
+      "raw": 300,
+      "clean": 206.18,
+      "kittyFlat": 144.31,
+      "kittyGated": 144.31,
+      "kittyFloor": 144.31,
+      "audit": {
+        "freshShareBp": 0,
+        "topClusterShareBp": 0,
+        "lowTrustShareBp": 0,
+        "flags": [],
+        "reviewTrigger": false
+      },
+      "capped": 0,
+      "rank": {
+        "raw": 8,
+        "clean": 6,
+        "kittyFlat": 10,
+        "kittyGated": 9,
+        "kittyFloor": 9,
+        "honest": 6
+      }
+    },
+    {
+      "name": "Quill",
+      "tier": "OPEN_CORE",
+      "honest": 290,
+      "fake": 0,
+      "raw": 290,
+      "clean": 198.58,
+      "kittyFlat": 158.85,
+      "kittyGated": 158.85,
+      "kittyFloor": 158.85,
+      "audit": {
+        "freshShareBp": 0,
+        "topClusterShareBp": 0,
+        "lowTrustShareBp": 0,
+        "flags": [],
+        "reviewTrigger": false
+      },
+      "capped": 0,
+      "rank": {
+        "raw": 9,
+        "clean": 7,
+        "kittyFlat": 9,
+        "kittyGated": 8,
+        "kittyFloor": 8,
+        "honest": 7
+      }
+    },
+    {
+      "name": "PixelForge",
+      "tier": "FREE_CLOSED",
+      "honest": 260,
+      "fake": 0,
+      "raw": 260,
+      "clean": 177.9,
+      "kittyFlat": 160.1,
+      "kittyGated": 160.1,
+      "kittyFloor": 160.1,
+      "audit": {
+        "freshShareBp": 0,
+        "topClusterShareBp": 0,
+        "lowTrustShareBp": 0,
+        "flags": [],
+        "reviewTrigger": false
+      },
+      "capped": 0,
+      "rank": {
+        "raw": 11,
+        "clean": 8,
+        "kittyFlat": 7,
+        "kittyGated": 6,
+        "kittyFloor": 7,
+        "honest": 8
+      }
+    },
+    {
+      "name": "LedgerLite",
+      "tier": "COMMERCIAL",
+      "honest": 240,
+      "fake": 90,
+      "raw": 330,
+      "clean": 215.13,
+      "kittyFlat": 129.06,
+      "kittyGated": 129.06,
+      "kittyFloor": 129.06,
+      "audit": {
+        "freshShareBp": 0,
+        "topClusterShareBp": 0,
+        "lowTrustShareBp": 0,
+        "flags": [],
+        "reviewTrigger": false
+      },
+      "capped": 0,
+      "rank": {
+        "raw": 7,
+        "clean": 5,
+        "kittyFlat": 11,
+        "kittyGated": 10,
+        "kittyFloor": 10,
+        "honest": 9
+      }
+    },
+    {
+      "name": "MiniMD",
+      "tier": "FOSS_PURE",
+      "honest": 120,
+      "fake": 450,
+      "raw": 570,
+      "clean": 89.89,
+      "kittyFlat": 570,
+      "kittyGated": 127.5,
+      "kittyFloor": 242.78,
+      "audit": {
+        "freshShareBp": 7894,
+        "topClusterShareBp": 333,
+        "lowTrustShareBp": 7894,
+        "flags": [
+          "fresh-heavy",
+          "low-trust-heavy"
+        ],
+        "reviewTrigger": true
+      },
+      "capped": 0,
+      "rank": {
+        "raw": 3,
+        "clean": 18,
+        "kittyFlat": 1,
+        "kittyGated": 11,
+        "kittyFloor": 2,
+        "honest": 19
+      }
+    },
+    {
+      "name": "TrackIt",
+      "tier": "FREEMIUM",
+      "honest": 220,
+      "fake": 0,
+      "raw": 220,
+      "clean": 151.55,
+      "kittyFlat": 106.08,
+      "kittyGated": 106.08,
+      "kittyFloor": 106.08,
+      "audit": {
+        "freshShareBp": 0,
+        "topClusterShareBp": 0,
+        "lowTrustShareBp": 0,
+        "flags": [],
+        "reviewTrigger": false
+      },
+      "capped": 0,
+      "rank": {
+        "raw": 12,
+        "clean": 9,
+        "kittyFlat": 13,
+        "kittyGated": 13,
+        "kittyFloor": 12,
+        "honest": 10
+      }
+    },
+    {
+      "name": "Hushmail2",
+      "tier": "COMMERCIAL",
+      "honest": 200,
+      "fake": 0,
+      "raw": 200,
+      "clean": 139.88,
+      "kittyFlat": 83.92,
+      "kittyGated": 83.92,
+      "kittyFloor": 83.92,
+      "audit": {
+        "freshShareBp": 0,
+        "topClusterShareBp": 0,
+        "lowTrustShareBp": 0,
+        "flags": [],
+        "reviewTrigger": false
+      },
+      "capped": 0,
+      "rank": {
+        "raw": 13,
+        "clean": 11,
+        "kittyFlat": 17,
+        "kittyGated": 17,
+        "kittyFloor": 16,
+        "honest": 11
+      }
+    },
+    {
+      "name": "Orbit",
+      "tier": "OPEN_CORE",
+      "honest": 190,
+      "fake": 0,
+      "raw": 190,
+      "clean": 131.14,
+      "kittyFlat": 104.91,
+      "kittyGated": 104.91,
+      "kittyFloor": 104.91,
+      "audit": {
+        "freshShareBp": 0,
+        "topClusterShareBp": 0,
+        "lowTrustShareBp": 0,
+        "flags": [],
+        "reviewTrigger": false
+      },
+      "capped": 0,
+      "rank": {
+        "raw": 14,
+        "clean": 12,
+        "kittyFlat": 14,
+        "kittyGated": 14,
+        "kittyFloor": 13,
+        "honest": 12
+      }
+    },
+    {
+      "name": "Nimbus",
+      "tier": "FREEMIUM",
+      "honest": 180,
+      "fake": 90,
+      "raw": 270,
+      "clean": 126.62,
+      "kittyFlat": 88.62,
+      "kittyGated": 88.62,
+      "kittyFloor": 88.62,
+      "audit": {
+        "freshShareBp": 3333,
+        "topClusterShareBp": 703,
+        "lowTrustShareBp": 3333,
+        "flags": [],
+        "reviewTrigger": false
+      },
+      "capped": 0,
+      "rank": {
+        "raw": 10,
+        "clean": 13,
+        "kittyFlat": 16,
+        "kittyGated": 16,
+        "kittyFloor": 15,
+        "honest": 13
+      }
+    },
+    {
+      "name": "DocuBot",
+      "tier": "COMMERCIAL",
+      "honest": 170,
+      "fake": 0,
+      "raw": 170,
+      "clean": 115.3,
+      "kittyFlat": 69.17,
+      "kittyGated": 69.17,
+      "kittyFloor": 69.17,
+      "audit": {
+        "freshShareBp": 0,
+        "topClusterShareBp": 0,
+        "lowTrustShareBp": 0,
+        "flags": [],
+        "reviewTrigger": false
+      },
+      "capped": 0,
+      "rank": {
+        "raw": 15,
+        "clean": 14,
+        "kittyFlat": 18,
+        "kittyGated": 18,
+        "kittyFloor": 18,
+        "honest": 14
+      }
+    },
+    {
+      "name": "Fern",
+      "tier": "FOSS_PURE",
+      "honest": 160,
+      "fake": 0,
+      "raw": 160,
+      "clean": 110.15,
+      "kittyFlat": 160,
+      "kittyGated": 160,
+      "kittyFloor": 110.15,
+      "audit": {
+        "freshShareBp": 0,
+        "topClusterShareBp": 0,
+        "lowTrustShareBp": 0,
+        "flags": [],
+        "reviewTrigger": false
+      },
+      "capped": 0,
+      "rank": {
+        "raw": 16,
+        "clean": 15,
+        "kittyFlat": 8,
+        "kittyGated": 7,
+        "kittyFloor": 11,
+        "honest": 15
+      }
+    },
+    {
+      "name": "Lumen",
+      "tier": "FREE_CLOSED",
+      "honest": 150,
+      "fake": 0,
+      "raw": 150,
+      "clean": 103.28,
+      "kittyFlat": 92.94,
+      "kittyGated": 92.94,
+      "kittyFloor": 92.94,
+      "audit": {
+        "freshShareBp": 0,
+        "topClusterShareBp": 0,
+        "lowTrustShareBp": 0,
+        "flags": [],
+        "reviewTrigger": false
+      },
+      "capped": 0,
+      "rank": {
+        "raw": 17,
+        "clean": 16,
+        "kittyFlat": 15,
+        "kittyGated": 15,
+        "kittyFloor": 14,
+        "honest": 16
+      }
+    },
+    {
+      "name": "Pipeline",
+      "tier": "COMMERCIAL",
+      "honest": 140,
+      "fake": 0,
+      "raw": 140,
+      "clean": 97.01,
+      "kittyFlat": 58.2,
+      "kittyGated": 58.2,
+      "kittyFloor": 58.2,
+      "audit": {
+        "freshShareBp": 0,
+        "topClusterShareBp": 0,
+        "lowTrustShareBp": 0,
+        "flags": [],
+        "reviewTrigger": false
+      },
+      "capped": 0,
+      "rank": {
+        "raw": 18,
+        "clean": 17,
+        "kittyFlat": 20,
+        "kittyGated": 20,
+        "kittyFloor": 20,
+        "honest": 17
+      }
+    },
+    {
+      "name": "Tidy",
+      "tier": "FREEMIUM",
+      "honest": 130,
+      "fake": 0,
+      "raw": 130,
+      "clean": 88.95,
+      "kittyFlat": 62.26,
+      "kittyGated": 62.26,
+      "kittyFloor": 62.26,
+      "audit": {
+        "freshShareBp": 0,
+        "topClusterShareBp": 0,
+        "lowTrustShareBp": 0,
+        "flags": [],
+        "reviewTrigger": false
+      },
+      "capped": 0,
+      "rank": {
+        "raw": 19,
+        "clean": 19,
+        "kittyFlat": 19,
+        "kittyGated": 19,
+        "kittyFloor": 19,
+        "honest": 18
+      }
+    },
+    {
+      "name": "Notebook",
+      "tier": "FOSS_PURE",
+      "honest": 120,
+      "fake": 0,
+      "raw": 120,
+      "clean": 83.27,
+      "kittyFlat": 120,
+      "kittyGated": 120,
+      "kittyFloor": 83.27,
+      "audit": {
+        "freshShareBp": 0,
+        "topClusterShareBp": 0,
+        "lowTrustShareBp": 0,
+        "flags": [],
+        "reviewTrigger": false
+      },
+      "capped": 0,
+      "rank": {
+        "raw": 20,
+        "clean": 20,
+        "kittyFlat": 12,
+        "kittyGated": 12,
+        "kittyFloor": 17,
+        "honest": 20
+      }
+    }
+  ],
+  "summary": {
+    "raw": {
+      "top5": [
+        "SynapseAI",
+        "Beacon CRM",
+        "MiniMD",
+        "PromptPilot",
+        "Kitty.dev"
+      ],
+      "fakeShareInTop5": 33
+    },
+    "clean": {
+      "top5": [
+        "SynapseAI",
+        "PromptPilot",
+        "Beacon CRM",
+        "OpenLedger",
+        "LedgerLite"
+      ],
+      "fakeShareInTop5": 23
+    },
+    "kittyFlat": {
+      "top5": [
+        "MiniMD",
+        "Kitty.dev",
+        "OpenLedger",
+        "SynapseAI",
+        "Beacon CRM"
+      ],
+      "fakeShareInTop5": 31
+    },
+    "kittyGated": {
+      "top5": [
+        "OpenLedger",
+        "SynapseAI",
+        "Kitty.dev",
+        "Beacon CRM",
+        "PromptPilot"
+      ],
+      "fakeShareInTop5": 19
+    },
+    "kittyFloor": {
+      "top5": [
+        "SynapseAI",
+        "MiniMD",
+        "OpenLedger",
+        "Kitty.dev",
+        "Beacon CRM"
+      ],
+      "fakeShareInTop5": 31
+    },
+    "honestTop5": [
+      "SynapseAI",
+      "PromptPilot",
+      "Kitty.dev",
+      "Beacon CRM",
+      "OpenLedger"
+    ]
+  }
+}

@@ -1,0 +1,203 @@
+[
+  {
+    "name": "Honest commercial launch",
+    "tier": "COMMERCIAL",
+    "composition": {
+      "honest": 420
+    },
+    "raw": 420,
+    "clean": 287.97,
+    "kittyFlat": 172.76,
+    "kittyGated": 172.76,
+    "kittyFloor": 172.76,
+    "audit": {
+      "freshShareBp": 0,
+      "topClusterShareBp": 0,
+      "lowTrustShareBp": 0,
+      "flags": [],
+      "reviewTrigger": false
+    },
+    "capped": 0
+  },
+  {
+    "name": "Honest FOSS launch",
+    "tier": "FOSS_PURE",
+    "composition": {
+      "honest": 420
+    },
+    "raw": 420,
+    "clean": 287.65,
+    "kittyFlat": 420,
+    "kittyGated": 420,
+    "kittyFloor": 287.65,
+    "audit": {
+      "freshShareBp": 0,
+      "topClusterShareBp": 0,
+      "lowTrustShareBp": 0,
+      "flags": [],
+      "reviewTrigger": false
+    },
+    "capped": 0
+  },
+  {
+    "name": "Commercial + 600 cheap farm accounts",
+    "tier": "COMMERCIAL",
+    "composition": {
+      "honest": 300,
+      "farm": 600
+    },
+    "raw": 900,
+    "clean": 219.33,
+    "kittyFlat": 131.56,
+    "kittyGated": 131.56,
+    "kittyFloor": 131.56,
+    "audit": {
+      "freshShareBp": 6666,
+      "topClusterShareBp": 222,
+      "lowTrustShareBp": 6666,
+      "flags": [
+        "fresh-heavy",
+        "low-trust-heavy"
+      ],
+      "reviewTrigger": true
+    },
+    "capped": 0
+  },
+  {
+    "name": "Freemium + 600 cheap farm accounts",
+    "tier": "FREEMIUM",
+    "composition": {
+      "honest": 300,
+      "farm": 600
+    },
+    "raw": 900,
+    "clean": 218.59,
+    "kittyFlat": 152.97,
+    "kittyGated": 152.97,
+    "kittyFloor": 152.97,
+    "audit": {
+      "freshShareBp": 6666,
+      "topClusterShareBp": 200,
+      "lowTrustShareBp": 6666,
+      "flags": [
+        "fresh-heavy",
+        "low-trust-heavy"
+      ],
+      "reviewTrigger": true
+    },
+    "capped": 0
+  },
+  {
+    "name": "Commercial + 150 aged bought accounts",
+    "tier": "COMMERCIAL",
+    "composition": {
+      "honest": 300,
+      "agedBought": 150
+    },
+    "raw": 450,
+    "clean": 287.79,
+    "kittyFlat": 172.65,
+    "kittyGated": 172.65,
+    "kittyFloor": 172.65,
+    "audit": {
+      "freshShareBp": 0,
+      "topClusterShareBp": 0,
+      "lowTrustShareBp": 0,
+      "flags": [],
+      "reviewTrigger": false
+    },
+    "capped": 0
+  },
+  {
+    "name": "FOSS + 600 cheap farm accounts (worst case)",
+    "tier": "FOSS_PURE",
+    "composition": {
+      "honest": 150,
+      "farm": 600
+    },
+    "raw": 750,
+    "clean": 112.74,
+    "kittyFlat": 750,
+    "kittyGated": 159.5,
+    "kittyFloor": 318.65,
+    "audit": {
+      "freshShareBp": 8000,
+      "topClusterShareBp": 253,
+      "lowTrustShareBp": 8000,
+      "flags": [
+        "fresh-heavy",
+        "low-trust-heavy"
+      ],
+      "reviewTrigger": true
+    },
+    "capped": 0
+  },
+  {
+    "name": "FOSS + 150 aged bought accounts",
+    "tier": "FOSS_PURE",
+    "composition": {
+      "honest": 150,
+      "agedBought": 150
+    },
+    "raw": 300,
+    "clean": 184.45,
+    "kittyFlat": 300,
+    "kittyGated": 300,
+    "kittyFloor": 184.45,
+    "audit": {
+      "freshShareBp": 0,
+      "topClusterShareBp": 0,
+      "lowTrustShareBp": 0,
+      "flags": [],
+      "reviewTrigger": false
+    },
+    "capped": 0
+  },
+  {
+    "name": "FOSS + 250 honest maker-invited newcomers",
+    "tier": "FOSS_PURE",
+    "composition": {
+      "honest": 150,
+      "newHonest": 250
+    },
+    "raw": 400,
+    "clean": 146.05,
+    "kittyFlat": 400,
+    "kittyGated": 199.28,
+    "kittyFloor": 203.85,
+    "audit": {
+      "freshShareBp": 4100,
+      "topClusterShareBp": 0,
+      "lowTrustShareBp": 5700,
+      "flags": [
+        "fresh-heavy",
+        "low-trust-heavy"
+      ],
+      "reviewTrigger": true
+    },
+    "capped": 0
+  },
+  {
+    "name": "Commercial + 250 honest maker-invited newcomers",
+    "tier": "COMMERCIAL",
+    "composition": {
+      "honest": 150,
+      "newHonest": 250
+    },
+    "raw": 400,
+    "clean": 144.91,
+    "kittyFlat": 86.93,
+    "kittyGated": 86.93,
+    "kittyFloor": 86.93,
+    "audit": {
+      "freshShareBp": 3875,
+      "topClusterShareBp": 0,
+      "lowTrustShareBp": 5625,
+      "flags": [
+        "low-trust-heavy"
+      ],
+      "reviewTrigger": true
+    },
+    "capped": 0
+  }
+]
