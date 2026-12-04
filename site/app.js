@@ -25,10 +25,10 @@ async function render() {
     prev = e.hash;
     rows.push(`<div class="entry ${ok ? '' : 'bad'}"><div class="n">#${e.seq}</div><div>${e.body.voter} → <b>${e.body.product}</b> · why: ${e.body.why}<br>prev ${e.prev.slice(0, 12)}… · hash <b>${e.hash.slice(0, 12)}…</b>${ok ? '' : '<br>✗ does not match its recorded hash or its link'}</div></div>`);
   }
-  el('ledger').innerHTML = rows.join('');
+  el('entries').innerHTML = rows.join('');
   const st = el('lstatus'); st.className = 'status' + (ok ? '' : ' bad');
   st.textContent = ok ? `Chain valid · ${entries.length} entries · Merkle root would be re-derivable by anyone.` : `TAMPERING DETECTED at entry #${firstBad}. Every entry after it is invalid too.`;
-  el('ledger').scrollTop = el('ledger').scrollHeight;
+  el('entries').scrollTop = el('entries').scrollHeight;
 }
 async function seed() { entries = []; for (let i = 0; i < 4; i++) await append({ voter: pick(handles), product: pick(prods), why: pick(whys) }); await render(); }
 el('cast').onclick = async () => { await append({ voter: pick(handles), product: pick(prods), why: pick(whys) }); render(); };
@@ -51,7 +51,7 @@ function calc() {
   if ($('fraud').checked) { w = 0; why = 'Fraud-confirmed by public review: counts 0 on every product. Appealable on the record.'; }
   else if (tier === 'FOSS_PURE') { w = 1; why = 'Free and open source, no upsell: flat +1. No cap, no discount, no damping.'; }
   else { w = C.tiers[tier] * t * db * dc; why = `${C.tiers[tier]} (tier) × ${t.toFixed(2)} (trust) × ${db.toFixed(2)} (burst, fresh accounts only) × ${dc.toFixed(2)} (cluster)`; }
-  $('w').textContent = w.toFixed(2); $('why').textContent = why;
+  $('w').textContent = w.toFixed(2); $('wwhy').textContent = why;
   $('wbar').firstElementChild.style.width = Math.round(w * 100) + '%'; $('wbar').className = 'bar' + (tier === 'FOSS_PURE' && !$('fraud').checked ? '' : ' r');
   $('factors').innerHTML = (tier === 'FOSS_PURE' ? '' : Object.entries(f).map(([n, v]) => `<div class="factor"><span>${n}</span><span>${v.toFixed(2)}</span></div><div class="bar"><i style="width:${Math.round(v * 100)}%"></i></div>`).join(''));
 }

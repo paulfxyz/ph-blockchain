@@ -60,7 +60,7 @@
   <p class="lead">This runs in your browser with real SHA-256. Cast a few upvotes, then rewrite history and watch the chain break at exactly the entry you touched.</p>
   <div class="row"><button class="btn" id="cast">Cast an upvote</button><button class="btn alt" id="tamper">Tamper with entry #2</button><button class="btn alt" id="reset">Reset</button></div>
   <div class="status" id="lstatus" style="margin-top:16px" role="status">Chain valid.</div>
-  <div class="ledger" id="ledger" aria-live="polite"></div>
+  <div class="ledger" id="entries" aria-live="polite"></div>
   <div class="two" style="margin-top:30px">
     <div><h3>What a real entry commits to</h3><p>Each entry hashes its own canonical JSON plus the previous entry's hash. On top of that, every entry is a leaf in an RFC 9162 Merkle tree, the same structure that keeps the web's TLS certificates honest, so a few hundred bytes prove an entry exists and that today's log extends yesterday's.</p>
     <p>Signed checkpoints are co-signed by independent witnesses and stamped on Bitcoin with OpenTimestamps. Even the operator, Product Hunt included, cannot rewrite the past without somebody noticing.</p></div>
@@ -98,7 +98,7 @@
     <div>
       <div class="out"><small>WEIGHT OF THIS UPVOTE</small><span id="w">1.00</span></div>
       <div class="bar" id="wbar"><i></i></div>
-      <p id="why" style="font-weight:600"></p>
+      <p id="wwhy" style="font-weight:600"></p>
       <div id="factors"></div>
       <p style="margin-top:18px"><span class="pill g">Invariant</span> A commercial vote can never weigh more than a FOSS vote. It is a unit test.</p>
     </div>
