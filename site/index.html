@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The Product Hunt Blockchain — count the kitties, not the cheaters</title>
-<meta name="description" content="An open-source proposal for Product Hunt: a public, verifiable upvote ledger and a transparent Kitty Count algorithm that rewards free and open-source products. MIT licensed.">
-<meta property="og:title" content="The Product Hunt Blockchain — count the kitties, not the cheaters">
-<meta property="og:description" content="Public upvote ledger, open cohorts, and an algorithm that gives free open-source products a flat +1. MIT.">
+<title>The Product Hunt Blockchain: count the kitties, check the count</title>
+<meta name="description" content="An unofficial, MIT-licensed proposal for a public, witnessed transparency log of Product Hunt upvotes and an open, integer-only scoring function with three numbers per launch: Raw, Clean and Kitty. Reviewed by five frontier models.">
+<meta property="og:title" content="The Product Hunt Blockchain: count the kitties, check the count">
+<meta property="og:description" content="A witnessed upvote log (RFC 9162) plus an open scoring function. Try the real scorer in your browser. MIT.">
 <meta property="og:type" content="website">
 <link rel="icon" href="assets/kitty.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,179 +14,276 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<nav><div class="wrap">
+<a class="skip" href="#problem">Skip to content</a>
+<nav aria-label="Main"><div class="wrap">
   <a class="logo" href="#top"><img src="assets/kitty.svg" alt="">ph-blockchain</a>
-  <ul><li><a href="#why">Why</a></li><li><a href="#ledger">Ledger</a></li><li><a href="#count">Kitty Count</a></li><li><a href="#proof">Proof</a></li><li><a href="#build">Build</a></li><li><a href="#plan">Plan</a></li></ul>
-  <a class="btn" href="https://github.com/paulfxyz/ph-blockchain">GitHub</a>
+  <ul id="menu">
+    <li><a href="#problem">Problem</a></li><li><a href="#log">Ledger</a></li><li><a href="#lab">Lab</a></li><li><a href="#day">20 launches</a></li><li><a href="#privacy">Privacy</a></li><li><a href="#learn">Learn</a></li><li><a href="#review">Review</a></li><li><a href="#plan">Plan</a></li>
+  </ul>
+  <div class="navr">
+    <button class="mode" id="modeBtn" type="button" aria-pressed="false" title="Remove the jokes and the character voice">Serious mode</button>
+    <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu">Menu</button>
+    <a class="btn small" href="https://github.com/paulfxyz/ph-blockchain">GitHub</a>
+  </div>
 </div></nav>
 
 <header class="hero" id="top"><div class="wrap grid">
   <div>
-    <div class="eyebrow">Open proposal to Product Hunt · MIT</div>
-    <h1>Count the <em>kitties.</em><br>Not the cheaters.</h1>
-    <p class="lead">A public blockchain-grade ledger for every Product Hunt upvote: who, when, why, and whether the account is real. Plus an open algorithm that gives free, open-source products a flat <b>+1</b> and makes buzzing commercial launches prove it.</p>
-    <div class="quote">"I'm Bubbles. I'm pure. I love my kitties, and I want to count every single one of them. And f*** the cheaters."</div>
-    <div class="cta"><a class="btn red" href="#count">Try the Kitty Count</a><a class="btn alt" href="https://github.com/paulfxyz/ph-blockchain/blob/main/docs/PROPOSAL.md">Read the proposal</a></div>
+    <div class="eyebrow">Unofficial open proposal to Product Hunt · MIT · v1.1</div>
+    <h1><span data-fun>Count the <em>kitties.</em><br>Check the count.</span><span data-serious hidden>A public tape<br>for launch-day <em>votes.</em></span></h1>
+    <p class="lead">A public, witnessed log of every upvote event, and an open scoring function that publishes three numbers per launch: <b>Raw</b>, <b>Clean</b> and <b>Kitty</b>. A blockchain in the logo, an RFC 9162 transparency log in the spec. No token, no chain per vote.</p>
+    <div class="quote" data-fun>"I'm Bubbles. I'm pure. I want to count my kitties. And f*** the cheaters."</div>
+    <div class="cta"><a class="btn red" href="#lab">Run the real scorer</a><a class="btn alt" href="#log">Tamper with a ledger</a><a class="btn alt" href="https://github.com/paulfxyz/ph-blockchain/blob/main/docs/PROPOSAL.md">Read the proposal</a></div>
+    <p class="fine" data-fun>Parody and homage. Original artwork, no show assets, not affiliated with Product Hunt or the show. <a href="https://github.com/paulfxyz/ph-blockchain/blob/main/docs/BRAND-SAFETY.md">Brand note</a>.</p>
+    <p class="fine" data-serious hidden>Unofficial proposal. Not affiliated with Product Hunt. Voice-free build of the same content.</p>
   </div>
-  <div class="mascot"><img src="assets/kitty.svg" alt="An orange kitten wearing enormous thick glasses, in the spirit of Bubbles"><div class="sticker">KITTIES: COUNTED</div></div>
+  <div class="mascot" data-fun><img src="assets/kitty.svg" alt="An orange kitten wearing enormous thick glasses"><div class="sticker">KITTIES: COUNTED</div></div>
 </div></header>
-<div class="tape" aria-hidden="true"><div>OPEN SOURCE · MERKLE PROOFS · FREE IS +1 · NO TOKEN · NO COIN · NO FAKE KITTIES · WITNESSED · TIMESTAMPED · REPRODUCIBLE RANKINGS · OPEN SOURCE · MERKLE PROOFS · FREE IS +1 · NO TOKEN · NO COIN · NO FAKE KITTIES · WITNESSED · TIMESTAMPED · REPRODUCIBLE RANKINGS · </div></div>
+<div class="tape" aria-hidden="true"><div>RFC 9162 LOG · WITNESSED · REPRODUCIBLE · INTEGER MATH · NO TOKEN · THREE NUMBERS PER LAUNCH · PSEUDONYMOUS BY DEFAULT · ASK ME ABOUT THE HONEST LIMITS · RFC 9162 LOG · WITNESSED · REPRODUCIBLE · INTEGER MATH · NO TOKEN · THREE NUMBERS PER LAUNCH · PSEUDONYMOUS BY DEFAULT · ASK ME ABOUT THE HONEST LIMITS · </div></div>
 
-<section id="why"><div class="wrap">
+<section id="summary"><div class="wrap">
+  <div class="eyebrow">The whole thing in 30 seconds</div>
+  <div class="cards three">
+    <div class="card"><div class="num">1</div><h3>A tape</h3><p>Every vote event goes into an append-only Merkle log. Independent witnesses cosign each checkpoint, so nobody, Product Hunt included, can show two different histories.</p></div>
+    <div class="card"><div class="num">2</div><h3>Three numbers</h3><p>Raw (every ballot), Clean (credible, independent support) and Kitty (Clean plus a public bonus for free, open-source, no-upsell products). Same code, in your browser, below.</p></div>
+    <div class="card"><div class="num">3</div><h3>Honest limits</h3><p>The log proves what was committed, not that voters were human. We say what it cannot prove, simulate the attacks it cannot catch, and publish the cost to honest newcomers.</p></div>
+  </div>
+  <p class="fine">v1.1 is the result of a structured review by five frontier models and a fact-check of the claims that could be checked. <a href="#review">What they found and what changed</a>.</p>
+</div></section>
+
+<section id="problem"><div class="wrap">
+  <div class="eyebrow">The problem, in numbers</div>
+  <h2>A few hundred votes decide the day</h2>
+  <p class="lead">Product Hunt's daily rank allocates press, customers and fundraising attention, and nobody outside can recompute it. The scale is small enough to audit.</p>
+  <div class="stats">
+    <div class="stat"><b>~344</b><span>median final upvotes of a #1 launch; #5 lands near 152</span><a href="https://hunted.space/product-hunt-upvotes-to-rank-1">Hunted, third-party analysis</a></div>
+    <div class="stat"><b>~40%</b><span>of the #1's final votes are already in by 4 AM Pacific</span><a href="https://hunted.space/product-hunt-upvotes-to-rank-1">Hunted</a></div>
+    <div class="stat"><b>4 h</b><span>vote counts are hidden at the start of the day, which resets at midnight Pacific</span><a href="https://hunted.space/product-hunt-launch-day-timeline">Hunted launch timeline</a></div>
+    <div class="stat"><b>2024</b><span>the US FTC rule on fake reviews and fake social indicators has applied since 21 October 2024</span><a href="https://launchrepo.dev/guides/product-hunt-launch-services/">LaunchRepo summary</a></div>
+  </div>
+  <p class="fine">Figures are third-party estimates, not Product Hunt data. Product Hunt states rules against manipulation in its <a href="https://help.producthunt.com/en/articles/3615694-community-guidelines">Community Guidelines</a> and its <a href="https://help.producthunt.com/en/articles/11869098-how-does-product-hunt-ensure-fair-voting-and-prevent-spam-or-vote-manipulation">fair-voting article</a>; a public log makes that stance checkable.</p>
+</div></section>
+
+<section id="solutions" class="alt"><div class="wrap">
+  <div class="eyebrow">Problems versus solutions</div>
+  <h2>Eleven things that were wrong, and what we did</h2>
+  <p>Every item below was found by the review or by testing, and each has a fix in the repository. Open one.</p>
+  <div id="ps"></div>
+</div></section>
+
+<section id="limits"><div class="wrap">
+  <div class="eyebrow">Read this before you get excited</div>
+  <h2>What the ledger proves, and what it cannot</h2>
   <div class="two">
-    <div>
-      <div class="eyebrow">The bit</div>
-      <h2>Why a guy in thick glasses?</h2>
-      <p>Bubbles, from <i>Trailer Park Boys</i>, loves kitties. He keeps a shed full of them and counts every one. He is completely sincere, completely devoted, and completely allergic to anybody who messes with his cats.</p>
-      <p>That is the energy we want for launch day. Product Hunt's ranking is a count of kitties. Makers who build honestly deserve a count nobody can quietly pad.</p>
-      <p><span class="pill">Parody</span> Unofficial, unaffiliated, all artwork original. If you know the reference, you get the joke. If you don't, the engineering below stands without it.</p>
-    </div>
-    <div class="card">
-      <h3>Today's problem, plainly</h3>
-      <p>Nobody outside the platform can verify who voted, when, or why. Funded launches can buy volume. Free and open-source makers, who give the most away, get the same weight as everyone else, and the public cannot audit any of it.</p>
-      <p style="margin:0"><b>Fix:</b> make the vote record public and provable, then rank with a transparent formula that anyone can recompute.</p>
-    </div>
+    <div class="card good"><h3>Proves</h3><ul>
+      <li>Product Hunt committed to these events and cannot silently edit or delete them.</li>
+      <li>Nobody was shown a different history than anyone else (if witnesses are independent and clients check).</li>
+      <li>A published score is the correct integer arithmetic over published inputs, as of tree size N.</li>
+      <li>A voter's receipt was honoured, or was not, by a deadline.</li>
+    </ul></div>
+    <div class="card bad"><h3>Does not prove</h3><ul>
+      <li>That an account is one distinct, human, honest person.</li>
+      <li>That a reason chip was truthful, or a vote was uncompensated.</li>
+      <li>That a product classification is correct ("is it really free?").</li>
+      <li>That a vote dropped before a receipt was issued was ever cast.</li>
+      <li>That aged, bought accounts are fake. No cheap signal can tell.</li>
+    </ul></div>
   </div>
-  <div class="cards">
-    <div class="card"><div class="num">01</div><h3>The Ledger</h3><p>Every upvote, retraction, account snapshot and classification goes into an append-only log with Merkle proofs, independent witnesses and Bitcoin timestamps.</p></div>
-    <div class="card"><div class="num">02</div><h3>The Cohorts</h3><p>Public, versioned account labels (age, verification, trust band, reason, source) so editors and users can filter any launch's votes openly.</p></div>
-    <div class="card"><div class="num">03</div><h3>The Kitty Count</h3><p>History-aware, anti-spam scoring. Fully free and open source? Every upvote is +1, uncapped. Commercial? Show your work on a transparency card.</p></div>
-  </div>
+  <p class="fine">Entries are authored by the operator, not signed by voters. The honest claim today is "a tamper-evident record of Product Hunt's assertions". Per-device signed vote intents are the upgrade. <a href="https://github.com/paulfxyz/ph-blockchain/blob/main/docs/PROTOCOL.md">Protocol</a>.</p>
 </div></section>
 
-<section id="ledger"><div class="wrap">
-  <div class="eyebrow">Layer 1 · live demo</div>
-  <h2>Try to cheat the ledger</h2>
-  <p class="lead">This runs in your browser with real SHA-256. Cast a few upvotes, then rewrite history and watch the chain break at exactly the entry you touched.</p>
-  <div class="row"><button class="btn" id="cast">Cast an upvote</button><button class="btn alt" id="tamper">Tamper with entry #2</button><button class="btn alt" id="reset">Reset</button></div>
-  <div class="status" id="lstatus" style="margin-top:16px" role="status">Chain valid.</div>
-  <div class="ledger" id="entries" aria-live="polite"></div>
-  <div class="two" style="margin-top:30px">
-    <div><h3>What a real entry commits to</h3><p>Each entry hashes its own canonical JSON plus the previous entry's hash. On top of that, every entry is a leaf in an RFC 9162 Merkle tree, the same structure that keeps the web's TLS certificates honest, so a few hundred bytes prove an entry exists and that today's log extends yesterday's.</p>
-    <p>Signed checkpoints are co-signed by independent witnesses and stamped on Bitcoin with OpenTimestamps. Even the operator, Product Hunt included, cannot rewrite the past without somebody noticing.</p></div>
-    <pre><span class="c">// one vote.cast entry (simplified)</span>
-{ <span class="k">"seq"</span>: 5, <span class="k">"type"</span>: <span class="g">"vote.cast"</span>,
-  <span class="k">"body"</span>: {
-    <span class="k">"voter"</span>:  <span class="g">"u_bubbles"</span>,       <span class="c">// who</span>
-    <span class="k">"castAt"</span>: 1796342510,        <span class="c">// when</span>
-    <span class="k">"why"</span>:    <span class="g">"uses-daily"</span>,      <span class="c">// why</span>
-    <span class="k">"source"</span>: <span class="g">"feed"</span>,
-    <span class="k">"weightBp"</span>: 10000,           <span class="c">// 1.0000</span>
-    <span class="k">"tierAtCast"</span>: <span class="g">"FOSS_PURE"</span> },
-  <span class="k">"prev"</span>: <span class="g">"9f2c…"</span>, <span class="k">"hash"</span>: <span class="g">"b71e…"</span> }</pre>
+<section id="log" class="alt"><div class="wrap">
+  <div class="eyebrow">Ledger demo · real hashes, in your browser</div>
+  <h2>Break the ledger, watch it notice</h2>
+  <p>This is a real sample log (70 events, 4 blocks, 2 signed checkpoints, 3 witness cosignatures). Your browser recomputes every leaf hash and Merkle root from the JSON, and checks the Ed25519 signature where supported. Tamper with one entry and verify again.</p>
+  <div class="row"><button class="btn" id="lg-verify">Verify the log</button><button class="btn alt" id="lg-tamper">Tamper with a vote</button><button class="btn alt" id="lg-reset">Reset</button></div>
+  <div class="status" id="lg-status" role="status" aria-live="polite" style="margin-top:16px">Loading and verifying the sample ledger...</div>
+  <div class="two logwrap">
+    <div><h3>Blocks and entries</h3><div class="ledger" id="lg-entries" aria-label="Ledger entries"></div></div>
+    <div><h3>What your browser computed</h3><div class="checks" id="lg-checks"></div>
+      <p class="fine">Leaf hash = SHA-256(0x00 || canonical JSON). Node hash = SHA-256(0x01 || left || right) (RFC 6962 / 9162). "Blocks" are <code>block.seal</code> entries for explorers; security comes from the Merkle tree, not a chain of blocks.</p></div>
   </div>
+  <h3>The split-view attack, recorded</h3>
+  <p>A dishonest operator signs two different histories with the same key. Three witnesses, a real run of <code>src/witness.js</code>:</p>
+  <div class="steps" id="split"></div>
+  <p class="fine">OpenTimestamps and similar anchors prove a root existed before a time; they do not stop an operator from stamping two roots. Only witnesses do. With <i>n</i> witnesses and threshold <i>k</i>, it takes 2k-n colluding witnesses to fork; we recommend 5-of-7.</p>
 </div></section>
 
-<section id="count"><div class="wrap">
-  <div class="eyebrow">Layer 3 · interactive</div>
-  <h2>The Kitty Count</h2>
-  <p class="lead">Free and open source, no upsell: every upvote is a flat <b>+1</b>, no cap, no trust discount. Everything else is weighted by who voted and how the votes arrived. Play with it.</p>
-  <div class="two calc" style="margin-top:26px">
-    <div class="card">
-      <label for="tier">Product</label>
-      <select id="tier"><option value="FOSS_PURE">Free + open source, no upsell</option><option value="FREE_CLOSED">Free, closed source, no upsell</option><option value="OPEN_CORE">Open source with paid tier / hosting</option><option value="FREEMIUM">Freemium / free tier with upsell</option><option value="COMMERCIAL" selected>Paid / commercial</option></select>
-      <label for="age">Account age: <span id="ageV"></span> days</label><input type="range" id="age" min="0" max="2000" value="400">
-      <label for="ver">Verification</label>
-      <select id="ver"><option value="none">None</option><option value="email">Email</option><option value="oauth">OAuth</option><option value="phone" selected>Phone</option><option value="domain">Work domain</option><option value="strongId">Strong ID</option></select>
-      <label for="hist">Past reviewed votes (90 days): <span id="histV"></span></label><input type="range" id="hist" min="0" max="120" value="35">
-      <label for="div">Diversity of what they vote for: <span id="divV"></span>%</label><input type="range" id="div" min="0" max="100" value="70">
-      <label for="ring">Voting-ring risk: <span id="ringV"></span>%</label><input type="range" id="ring" min="0" max="100" value="0">
-      <label for="fresh">Share of this launch's votes from accounts under 7 days: <span id="freshV"></span>%</label><input type="range" id="fresh" min="0" max="100" value="10">
-      <label for="clus">Votes from this account's linked cluster: <span id="clusV"></span></label><input type="range" id="clus" min="1" max="50" value="1">
-      <label style="display:flex;gap:10px;align-items:center;text-transform:none;font-family:var(--body);font-size:1rem"><input type="checkbox" id="fraud"> Account is fraud-confirmed by public review</label>
+<section id="lab"><div class="wrap">
+  <div class="eyebrow">Kitty Count lab · the actual <code>algorithm.js</code></div>
+  <h2>Three numbers for one launch</h2>
+  <p>Build a launch from four kinds of voters. The page runs the same dependency-free module that the repository tests, with integer-only math. Pick a tier and a Kitty policy and watch what each number does.</p>
+  <div class="two lab">
+    <div class="card calc">
+      <label for="lab-tier">Product tier</label>
+      <select id="lab-tier"><option value="FOSS_PURE" selected>Free + open source, no upsell</option><option value="FREE_CLOSED">Free, closed source, no upsell</option><option value="OPEN_CORE">Open source with a paid tier or hosting</option><option value="FREEMIUM">Freemium, free tier with upsell</option><option value="COMMERCIAL">Paid / commercial</option></select>
+      <label for="lab-policy">Kitty policy for free + open-source products</label>
+      <select id="lab-policy"><option value="gated" selected>gated: +1 for credible accounts (recommended)</option><option value="flat">flat: +1 for every eligible ballot (original)</option><option value="floor">floor: max(0.40, trust)</option><option value="neutral">neutral: same as Clean</option></select>
+      <label for="lab-h">Honest regulars: <span id="lab-hV"></span></label><input type="range" id="lab-h" min="0" max="600" value="150">
+      <label for="lab-n">Honest newcomers invited by the maker: <span id="lab-nV"></span></label><input type="range" id="lab-n" min="0" max="600" value="0">
+      <label for="lab-f">Cheap fresh farm (60% linked): <span id="lab-fV"></span></label><input type="range" id="lab-f" min="0" max="800" value="400">
+      <label for="lab-a">Aged accounts bought on a marketplace: <span id="lab-aV"></span></label><input type="range" id="lab-a" min="0" max="400" value="0">
+      <div class="row presets"><button class="btn small alt" data-preset="honest">Honest launch</button><button class="btn small alt" data-preset="farm">Farm attack</button><button class="btn small alt" data-preset="aged">Aged-bought attack</button><button class="btn small alt" data-preset="newcomers">Maker invites newcomers</button></div>
     </div>
     <div>
-      <div class="out"><small>WEIGHT OF THIS UPVOTE</small><span id="w">1.00</span></div>
-      <div class="bar" id="wbar"><i></i></div>
-      <p id="wwhy" style="font-weight:600"></p>
-      <div id="factors"></div>
-      <p style="margin-top:18px"><span class="pill g">Invariant</span> A commercial vote can never weigh more than a FOSS vote. It is a unit test.</p>
+      <div class="three-n">
+        <div><small>RAW</small><span id="lab-raw" class="big">0</span></div>
+        <div><small>CLEAN</small><span id="lab-clean" class="big">0</span></div>
+        <div><small>KITTY</small><span id="lab-kitty" class="big red">0</span></div>
+      </div>
+      <div id="lab-bars"></div>
+      <div class="status" id="lab-audit" role="status" aria-live="polite"></div>
+      <p id="lab-read" class="read"></p>
+      <h3>Who contributed what</h3>
+      <div class="tw"><table id="lab-table"><thead><tr><th>Voters</th><th>Ballots</th><th>Clean</th><th>Kitty</th><th>Truth</th></tr></thead><tbody></tbody></table></div>
     </div>
   </div>
-
-  <pre style="margin-top:34px"><span class="c">score(product) = Σ w(v)</span>
-<span class="k">fraud-confirmed</span>                 → w = 0
-<span class="k">FOSS_PURE</span> (free + OSI + no upsell) → w = 1                          <span class="c">// no cap, no damping</span>
-<span class="k">everything else</span>                  → w = m_tier · Trust · d_burst · d_cluster
-
-Trust = (.20 age + .20 history + .15 diversity + .15 verification
-       + .10 engagement + .10 behavior + .10 novelty) · (1 − ringRisk)</pre>
-</div></section>
-
-<section id="proof"><div class="wrap">
-  <div class="eyebrow">Simulation · deterministic seed</div>
-  <h2>Does it actually resist cheating?</h2>
-  <p class="lead">Honest voters, then 600 sybil accounts thrown at commercial launches. Striped bar: raw upvotes. Solid bar: Kitty Count.</p>
-  <div class="sim" id="sim"></div>
-  <div class="legend"><span><i style="background:repeating-linear-gradient(45deg,#d9ccaa,#d9ccaa 4px,#e6dbbd 4px,#e6dbbd 8px)"></i>raw upvotes</span><span><i style="background:var(--green)"></i>counted (FOSS)</span><span><i style="background:var(--red)"></i>counted (weighted)</span></div>
-  <div class="two" style="margin-top:34px">
-    <div class="card"><h3>What it shows</h3><p>600 fake accounts add about two points to a paid launch, and they cannot reduce the honest voters' score (tested: damping lands only on the offending fresh votes, so nobody can sabotage a rival).</p><p style="margin:0">A small honest crowd on a free open-source tool still counts one for one.</p></div>
-    <div class="card"><h3>What it does not hide</h3><p>Honest commercial products are discounted by design. That is a policy choice, and the multipliers are the public knob. A tier-neutral mode is a one-line config change. The coefficients are hand-set priors until real data calibrates them.</p><p style="margin:0"><a href="https://github.com/paulfxyz/ph-blockchain/blob/main/docs/ALGORITHM.md#known-weaknesses-we-would-rather-say-it-ourselves">Read the known weaknesses</a></p></div>
-  </div>
-</div></section>
-
-<section id="build"><div class="wrap">
-  <div class="eyebrow">The serious part</div>
-  <h2>Real protocol options, honestly compared</h2>
-  <div class="tw"><table>
-    <tr><th>Option</th><th>Trust model</th><th>Cost/write</th><th>Verdict</th></tr>
-    <tr class="win"><td><b>Transparency log</b> + witnesses (RFC 9162, Tessera)</td><td>Operator cannot rewrite history unseen</td><td>≈ 0</td><td><b>Phase 1 core</b></td></tr>
-    <tr class="win"><td><b>Anchoring</b>: OpenTimestamps (Bitcoin), optional daily L2 root</td><td>Independent of Product Hunt</td><td>cents/day</td><td><b>Phase 1–2</b></td></tr>
-    <tr><td>Permissioned BFT chain (CometBFT, Fabric)</td><td>&lt; 1/3 faulty validators</td><td>low</td><td>Phase 3, optional</td></tr>
-    <tr><td>Every upvote as an L1/L2 transaction</td><td>Maximal</td><td>cents to dollars, gas spikes at launch time</td><td>Rejected: cost, latency, PII, no erasure</td></tr>
-    <tr><td>Own chain + token</td><td>Open</td><td>high</td><td>Rejected: speculation, no benefit</td></tr>
-  </table></div>
-  <p style="margin-top:14px">Short version: "blockchain" is the brand, a verifiable log with witnesses and public anchors is the engineering. <a href="https://github.com/paulfxyz/ph-blockchain/blob/main/docs/BLOCKCHAIN-OPTIONS.md">Full comparison</a>.</p>
-
-  <div class="two" style="margin-top:40px">
-    <div>
-      <h3>Adapting the product and database</h3>
-      <p>Four additive changes, each behind a flag. The existing vote count is never modified, so rollback is a config switch.</p>
-      <p><b>Votes:</b> new nullable columns (<code>why_code</code>, <code>source</code>, <code>weight_bp</code>, <code>tier_at_cast</code>) and a trigger writing to a transactional outbox, so a vote and its ledger event commit together and voting never waits on the log.</p>
-      <p><b>Accounts:</b> monthly public attestations with trust factors, cohort labels and test results. Failed tests raise a review flag, not a public accusation.</p>
-      <p><b>Products:</b> openness classification with licence, repo control, crawler evidence and a 7-day public challenge window.</p>
-      <p><b>Public surface:</b> cacheable log tiles plus a read API with cohort filters.</p>
+  <h3>Inspect one account</h3>
+  <div class="two">
+    <div class="card calc">
+      <label for="ac-age">Account age: <span id="ac-ageV"></span> days</label><input type="range" id="ac-age" min="0" max="2000" value="400">
+      <label for="ac-hist">Reviewed votes in 90 days: <span id="ac-histV"></span></label><input type="range" id="ac-hist" min="0" max="120" value="35">
+      <label for="ac-ver">Verification</label>
+      <select id="ac-ver"><option value="none">None</option><option value="email">Email</option><option value="oauth">OAuth</option><option value="phone" selected>Phone</option><option value="domain">Work domain (worth the same as email until a curated allowlist exists)</option><option value="strongId">Strong ID</option></select>
+      <label for="ac-ring">Voting-ring risk: <span id="ac-ringV"></span>%</label><input type="range" id="ac-ring" min="0" max="100" value="0">
+      <label for="ac-tier">On a launch tiered</label>
+      <select id="ac-tier"><option value="COMMERCIAL" selected>Paid / commercial</option><option value="FREEMIUM">Freemium</option><option value="OPEN_CORE">Open core</option><option value="FREE_CLOSED">Free, closed</option><option value="FOSS_PURE">Free + open source</option></select>
     </div>
-<pre><span class="c">-- db/001_ledger.sql (excerpt)</span>
-<span class="k">ALTER TABLE</span> votes
-  <span class="k">ADD COLUMN</span> why_code    SMALLINT,
-  <span class="k">ADD COLUMN</span> source      SMALLINT,
-  <span class="k">ADD COLUMN</span> weight_bp   INTEGER,
-  <span class="k">ADD COLUMN</span> tier_at_cast openness_tier;
-
-<span class="k">CREATE TRIGGER</span> votes_emit
-  <span class="k">AFTER INSERT OR DELETE ON</span> votes
-  <span class="k">FOR EACH ROW EXECUTE FUNCTION</span> emit_vote_event();
-
-<span class="c">-- editorial filter, any time, by anyone</span>
-GET /v1/products/p_jager/votes
-    ?cohort=age:&gt;1y,verified:phone,trust:&gt;=0.6</pre>
+    <div class="card"><div class="out"><small>WEIGHT OF THIS BALLOT</small><span id="ac-w">0.00</span></div><div class="bar" id="ac-bar"><i></i></div><p id="ac-why" style="font-weight:600"></p><div id="ac-factors"></div></div>
   </div>
+  <p class="fine">Every factor above is something a patient attacker can manufacture. The scorer is a filter against cheap abuse, not a proof of humanity. Details and the worked example in <a href="https://github.com/paulfxyz/ph-blockchain/blob/main/docs/ALGORITHM.md">ALGORITHM.md</a>.</p>
+</div></section>
 
-  <h3 style="margin-top:44px">Privacy, stated up front</h3>
-  <details open><summary>Does this put people's votes on a blockchain forever?</summary><p style="margin-top:10px">No personal data goes on the immutable log. Entries carry a salted pseudonymous reference (or a public handle for users who choose public mode). Erasure works by destroying the salt, which unlinks the history. Whether that satisfies GDPR Article 17 is a question for counsel, and legal review is a launch gate in the plan.</p></details>
-  <details><summary>Isn't public voting a doxxing risk?</summary><p style="margin-top:10px">It is a real risk, which is why failed automated tests create a private review flag, not a public label; raw IPs and device IDs are never published; and users can choose pseudonymous mode with the same scoring inputs.</p></details>
-  <details><summary>Who decides what is "free and open source"?</summary><p style="margin-top:10px">A verified OSI licence, proof of repo control, no paid tier or upsell on the product's own pages, a public challenge window, and a mixed review panel that writes its reasons to the ledger. False claims are reclassified retroactively, in public.</p></details>
+<section id="attacks" class="alt"><div class="wrap">
+  <div class="eyebrow">Attack lab · synthetic, seeded, reproducible</div>
+  <h2>What each policy does to each attack</h2>
+  <p>One launch, one attack. Numbers are vote-equivalents. The profiles are assumed behaviours, not Product Hunt data. Look at the rows that embarrass us: aged bought accounts are invisible, and the original flat +1 lets a 600-account farm score 750.</p>
+  <div class="tw"><table id="attackTable"><thead><tr><th>Scenario</th><th>Raw</th><th>Clean</th><th>Kitty gated</th><th>Kitty flat</th><th>Kitty floor</th><th>Audit</th></tr></thead><tbody></tbody></table></div>
+  <div class="cards four policies">
+    <div class="card"><span class="pill g">gated</span><h3>Recommended pilot</h3><p>+1 if the account is 7+ days old and trust is at least 0.20. Otherwise trust weight. Linked clusters capped at 5.0.</p></div>
+    <div class="card"><span class="pill r">flat</span><h3>The original</h3><p>+1 for every eligible ballot, no cap. Generous to newcomers and to sybils alike. Use only with a gate and adjudication.</p></div>
+    <div class="card"><span class="pill">floor</span><h3>Compromise</h3><p>max(0.40, trust) with a 5.0 cluster cap. Bounded upside for a farm, still a subsidy.</p></div>
+    <div class="card"><span class="pill">neutral</span><h3>Control group</h3><p>Same as Clean. If the community decides openness should not affect rank, this is one published parameter.</p></div>
+  </div>
+</div></section>
+
+<section id="day"><div class="wrap">
+  <div class="eyebrow">A synthetic Product Hunt day · 20 launches</div>
+  <h2>Same votes, five leaderboards</h2>
+  <p>Honest launches, cheap farms, aged bought votes, maker-invited newcomers and one FOSS sybil worst case (MiniMD: 120 honest, 450 farm). Pick a view and sort. <b>Truth</b> ranks by honest votes only, which only a simulation can know.</p>
+  <div class="row tabs" id="dayTabs" role="tablist" aria-label="Leaderboard view"></div>
+  <div class="tw"><table id="dayTable"><thead><tr><th>#</th><th>Launch</th><th>Tier</th><th>Honest</th><th>Fake</th><th>Raw</th><th>Clean</th><th>Kitty</th><th>Truth rank</th></tr></thead><tbody></tbody></table></div>
+  <div class="status" id="daySummary" role="status"></div>
+  <p class="fine">Raw rewards whoever buys the most: 33% of the ballots behind its top 5 are fake. Clean cuts that to 23% and gated Kitty to 19%, while flat Kitty and floor Kitty sit at 31% because MiniMD's 450-account farm climbs to #1 and #2. The cost shows too: Kitty.dev, whose 250 honest newcomers look like a farm, falls to #10 in Clean, while gated keeps it at #3 and drops the MiniMD sybil to #11. <a href="https://github.com/paulfxyz/ph-blockchain/blob/main/docs/ECONOMICS.md">Economics</a>, <a href="https://github.com/paulfxyz/ph-blockchain/blob/main/docs/EVALUATION.md">how to evaluate this for real</a>.</p>
+</div></section>
+
+<section id="privacy" class="alt"><div class="wrap">
+  <div class="eyebrow">Public does not have to mean personal</div>
+  <h2>Two planes, three openness modes</h2>
+  <p class="lead">We could not verify that Product Hunt shows upvoter identities publicly, so the design no longer assumes it. The log is public; the identity layer is private by default and opt-in.</p>
+  <div class="planes">
+    <div class="plane priv"><h3>Private plane</h3><p>Accounts, IPs, devices, trust inputs, review evidence, keys, the opt-in identity sidecar. Never leaves the database.</p></div>
+    <div class="arrow" aria-hidden="true">banded values only &rarr;</div>
+    <div class="plane pub"><h3>Public plane</h3><p>Random vote ref, per-product nullifier, per-product cluster tag, age and trust bands, minute-bucketed time, proofs.</p></div>
+  </div>
+  <div class="cards three">
+    <div class="card"><span class="pill g">Mode A · default</span><h3>Pseudonymous open</h3><p>Everything about the vote is public except who cast it. One vote per account per product is publicly checkable through nullifiers, and unlinkable across products.</p></div>
+    <div class="card"><span class="pill">Mode B · opt-in</span><h3>Open Hunters</h3><p>A voter chooses to attach a handle to chosen votes. Mutable, revocable, kept outside the log. Consent is granular and withdrawable.</p></div>
+    <div class="card"><span class="pill r">Mode C · not recommended</span><h3>Full open book</h3><p>Stable handles, exact times, reasons for everyone. Enables maker pressure ("who did not vote for me"), harassment, and an erasure problem. Documented, not advised.</p></div>
+  </div>
+  <h3>Why arbitrary cohort filters are gone</h3>
+  <div class="two">
+    <div class="card"><p>Ask for votes from accounts older than a year: <b id="dq1"></b>. Ask again excluding strong-ID accounts: <b id="dq2"></b>. The difference is <b id="dq3"></b>: one voter's verification status, revealed.</p>
+      <p class="fine">Example from <code>src/reports.js</code> on a synthetic launch.</p></div>
+    <div class="card"><p>The replacement is a fixed, non-overlapping report: none under 100 votes, cells under 20 suppressed (plus a complementary cell), optional seeded Laplace noise at epsilon 1 per launch. Here is a real one:</p><div id="rep"></div></div>
+  </div>
+  <p class="fine">Law and standards we checked: the <a href="https://www.edpb.europa.eu/documents/guideline/guidelines-022025-on-processing-of-personal-data-through-blockchain_en">EDPB's Guidelines 02/2025</a> (keep personal data off-chain; prefer permissioned) and the CJEU's <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:62023CJ0413">C-413/23 P EDPS v SRB</a> (identifiability depends on the recipient). Not legal advice. <a href="https://github.com/paulfxyz/ph-blockchain/blob/main/docs/PRIVACY.md">Full privacy design, retention table, DPIA outline</a>.</p>
+</div></section>
+
+<section id="classify"><div class="wrap">
+  <div class="eyebrow">Who counts as "free and open source"?</div>
+  <h2>Four yes-or-no questions</h2>
+  <div class="cards four">
+    <div class="card"><h3>OSI-complete</h3><p>Every file needed to build and run it is public under an OSI-approved licence. No BSL, SSPL, Elastic, FSL, PolyForm, Commons Clause.</p></div>
+    <div class="card"><h3>Zero-extraction free</h3><p>$0 for every feature for every user, forever. No ads, no data sale, no affiliate injection. Optional zero-gate donations are fine.</p></div>
+    <div class="card"><h3>No funnel</h3><p>No managed hosting, paid SSO, dual licence, packaged support, or parent SaaS that the launch feeds. 90-day covenant against bait and switch.</p></div>
+    <div class="card"><h3>Free entry</h3><p>Usable indefinitely without payment credentials. Trials and one-time credits do not count.</p></div>
+  </div>
+  <div class="tw"><table><thead><tr><th>Tier</th><th>Rule</th><th>Kitty multiplier</th><th>Example ruling</th></tr></thead><tbody>
+    <tr><td><b>FOSS_PURE</b></td><td>All four predicates</td><td>1.00 (policy applies)</td><td>MIT CLI with BYOK to unaffiliated APIs</td></tr>
+    <tr><td><b>FREE_CLOSED</b></td><td>Free, no funnel, not open</td><td>0.90</td><td>Freeware with an optional tip jar</td></tr>
+    <tr><td><b>OPEN_CORE</b></td><td>Open source plus a paid funnel</td><td>0.80</td><td>MIT repo, maker sells managed hosting</td></tr>
+    <tr><td><b>FREEMIUM</b></td><td>Free entry, upsell</td><td>0.70</td><td>BSL or SSPL with free self-hosting</td></tr>
+    <tr><td><b>COMMERCIAL</b></td><td>Paid, trial or credits only</td><td>0.60</td><td>20 free credits, then a subscription</td></tr>
+  </tbody></table></div>
+  <p class="fine">One false label can upgrade hundreds of honest votes without buying a single voter, so classification is verified from source, monitored for about 180 days, bonded, and reversible. 28 edge cases and the decision tree: <a href="https://github.com/paulfxyz/ph-blockchain/blob/main/docs/CLASSIFICATION.md">CLASSIFICATION.md</a>.</p>
+</div></section>
+
+<section id="learn" class="alt"><div class="wrap">
+  <div class="eyebrow">Learning pack</div>
+  <h2>Learn it, then try to break it</h2>
+  <p>Forty glossary terms, twelve myths, thirty questions and eight exercises, extracted from <a href="https://github.com/paulfxyz/ph-blockchain/blob/main/docs/LEARNING.md">LEARNING.md</a>. Run <code>npm run lab</code> to execute the exercises in a terminal.</p>
+  <div class="learn-grid">
+    <div><h3>Glossary</h3><input id="gl-q" type="search" placeholder="Filter 40 terms" aria-label="Filter glossary"><dl id="gl" class="gl"></dl></div>
+    <div><h3>Twelve myths</h3><div id="myths"></div><h3 style="margin-top:28px">Thirty questions</h3><div id="faq"></div></div>
+  </div>
+  <h3>Eight exercises</h3>
+  <div id="ex" class="cards four"></div>
+</div></section>
+
+<section id="review"><div class="wrap">
+  <div class="eyebrow">Five frontier models reviewed v0.1</div>
+  <h2>They found real flaws. Here is what changed.</h2>
+  <p>Five models, each given a different assignment and the same 28 KB brief, via OpenRouter. We fact-checked what could be checked and rewrote the code where a defect could be proven by a test. They are AI reviewers: they agree with each other for training reasons as well as good ones, they never ran the code, and some outputs were truncated. Raw outputs are in <a href="https://github.com/paulfxyz/ph-blockchain/tree/main/research">research/</a>.</p>
+  <div class="tw"><table><thead><tr><th>Model</th><th>Assignment</th><th>Found</th></tr></thead><tbody>
+    <tr><td><b>Claude Fable 5.2</b></td><td>Protocol and operations</td><td>The hash chain is redundant; checkpoints were not C2SP-compatible so no witness could cosign; anchoring claims were wrong; the outbox poller can silently lose votes; sizing and key management</td></tr>
+    <tr><td><b>GPT 6.2 Astra</b></td><td>Threat model and evaluation</td><td>18 attacks; "honest votes never lose weight" is false; stored weights are wrong by construction; evaluation plan</td></tr>
+    <tr><td><b>Gemini 4 Carbon</b></td><td>Classification and mechanisms</td><td>Flat +1 is an arbitrage cliff; domain verification beat phone verification; <code>tierAtCast</code> preserves stolen weight; the licence check is gameable</td></tr>
+    <tr><td><b>Grok 4.7</b></td><td>Adversary</td><td>Twenty objections; the pitch should lead with the log, not the politics; shadow mode needs no permission; tone and trademark risk</td></tr>
+    <tr><td><b>Kimi K3.1 Pro</b></td><td>Privacy, law, education</td><td>A stable pseudonym is a dossier; erasure is not "delete a salt"; arbitrary cohort filters leak; the learning pack</td></tr>
+  </tbody></table></div>
+  <div class="cards three changed">
+    <div class="card"><h3>Dropped</h3><ul><li>Per-entry hash chain</li><li>Public per-account trust and tests</li><li>Stored weight at cast time</li><li>Launch-wide burst damping</li><li>Arbitrary cohort filters</li><li>"Upvoter lists are already visible"</li></ul></div>
+    <div class="card"><h3>Added</h3><ul><li>C2SP checkpoints and a witness simulator</li><li>Receipts and exactly-once ids</li><li>Per-product nullifiers, random vote refs</li><li>Integer-only scorer with pinned tables</li><li>Raw, Clean and Kitty views; four policies</li><li>Fixed cohort reports, DP option</li></ul></div>
+    <div class="card"><h3>Kept, with a guard</h3><ul><li>Flat +1 for FOSS, as a named policy with a gate</li><li>The Bubbles theme, with original art and a serious mode</li><li>The word "blockchain" in the logo</li></ul></div>
+  </div>
+  <p class="fine">37 tests pass (<code>npm test</code>), up from 17. Full record, including where the models disagreed: <a href="https://github.com/paulfxyz/ph-blockchain/blob/main/docs/RESEARCH.md">RESEARCH.md</a>.</p>
+</div></section>
+
+<section id="objections" class="alt"><div class="wrap">
+  <div class="eyebrow">The hard questions</div>
+  <h2>Twenty objections, honest answers</h2>
+  <div id="ob"></div>
 </div></section>
 
 <section id="plan"><div class="wrap">
-  <div class="eyebrow">Plan</div>
-  <h2>Shadow first. Change nothing until it's proven.</h2>
-  <div class="timeline">
-    <div class="card"><h3>0 · Proposal</h3><p>This repo: spec, code, schema, API, simulation.</p></div>
-    <div class="card"><h3>1 · Shadow ledger</h3><p>Outbox, sequencer, public log, Bitcoin timestamps. No ranking change.</p></div>
-    <div class="card"><h3>2 · Attest + classify</h3><p>Account snapshots, openness verification, transparency cards.</p></div>
-    <div class="card"><h3>3 · Dual ranking</h3><p>Kitty Count beside the current rank; cohort filters live.</p></div>
-    <div class="card"><h3>4 · Switch?</h3><p>Only after a public comparison, 60 days of appeals and legal sign-off.</p></div>
+  <div class="eyebrow">What happens next</div>
+  <h2>Shadow first. Permission second.</h2>
+  <p class="lead">The credible ask is not "adopt our ranking". It is a 90-day shadow experiment, with a named owner, a read-only export, and a counsel review before any identity link is published.</p>
+  <div class="timeline" id="tl"></div>
+  <div class="two" style="margin-top:34px">
+    <div class="card"><h3>What we will not do</h3><ul><li>Issue a token or write votes to a public chain</li><li>Accuse an account in public without a reviewed state</li><li>Collect logged-in voter lists to prove a point</li><li>Publish a per-person trust score</li></ul></div>
+    <div class="card"><h3>We will kill or narrow it if</h3><ul><li>Counsel says the identity link cannot be done lawfully</li><li>Cheap sybils still dominate on a FOSS launch</li><li>Nobody funds review and appeals</li><li>The proxy ranking never differs on contested days</li></ul><p class="fine"><a href="https://github.com/paulfxyz/ph-blockchain/blob/main/docs/FAILURE-MODES.md">All kill criteria</a></p></div>
   </div>
-  <div class="cta" style="margin-top:40px"><a class="btn red" href="https://github.com/paulfxyz/ph-blockchain">Star, fork, critique it</a><a class="btn alt" href="https://github.com/paulfxyz/ph-blockchain/blob/main/docs/ROADMAP.md">Full roadmap</a></div>
-  <p style="margin-top:26px">What we ask of Product Hunt: a conversation, anonymised sample data to calibrate coefficients, and a shadow-mode pilot. No token, no payment, no exclusivity.</p>
+</div></section>
+
+<section id="run" class="alt"><div class="wrap">
+  <div class="eyebrow">Run it yourself</div>
+  <h2>Zero dependencies. Node 20.</h2>
+<pre><span class="c"># clone, test, verify, simulate</span>
+git clone https://github.com/paulfxyz/ph-blockchain && cd ph-blockchain
+npm test                <span class="c"># 37 tests: log, witnesses, scorer, privacy, vectors</span>
+npm run verify          <span class="c"># independently verify the sample ledger and witness cosignatures</span>
+npm run simulate        <span class="c"># attack lab + 20-launch day, seeded and reproducible</span>
+npm run lab             <span class="c"># executable learning exercises</span></pre>
+  <p class="fine">Everything here is MIT. If Product Hunt declines, anyone can run the ledger and scorer over public data and publish a reproducible rival ranking. That is the point.</p>
 </div></section>
 
 <footer><div class="wrap">
-  <p><b>ph-blockchain</b> · MIT licensed · by <a href="https://paulfleury.com">Paul Fleury</a> and contributors · <a href="https://github.com/paulfxyz/ph-blockchain">source</a></p>
-  <p>Unofficial proposal. Not affiliated with or endorsed by Product Hunt. The Bubbles and kitties theme is a fan parody of <i>Trailer Park Boys</i>; all artwork is original and no show footage or assets are used. Algorithm coefficients are illustrative priors, not fitted values. Not legal advice.</p>
+  <p><b>The Product Hunt Blockchain</b> · unofficial · MIT · <a href="https://github.com/paulfxyz/ph-blockchain">github.com/paulfxyz/ph-blockchain</a> · <a href="https://github.com/paulfxyz/ph-blockchain/blob/main/TRADEMARKS.md">Trademarks</a></p>
+  <p>Not affiliated with, endorsed by, or sponsored by Product Hunt. Product Hunt is a trademark of its owner. The Bubbles reference is parody and homage; the cat is original artwork and no show assets are used. Simulations are synthetic and reflect assumed behaviours, not Product Hunt data or any real maker. Nothing here is legal advice.</p>
+  <p data-fun>Count your kitties. Check the count.</p>
 </div></footer>
-<script src="app.js"></script>
+<script type="module" src="app.js"></script>
 </body>
 </html>
