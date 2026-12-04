@@ -27,7 +27,6 @@ export function t(s, vars) {
 
 export function detectLang() {
   try { const q = new URLSearchParams(location.search).get('lang'); if (q && LANGS[q]) return q; } catch { /* no URL access */ }
-  try { const s = localStorage.getItem('phb-lang'); if (s && LANGS[s]) return s; } catch { /* storage blocked */ }
   for (const l of navigator.languages ?? [navigator.language ?? 'en']) { const c = String(l).slice(0, 2).toLowerCase(); if (LANGS[c]) return c; }
   return 'en';
 }
@@ -61,6 +60,6 @@ export async function setLang(l, { persist = true } = {}) {
   lang = l;
   document.documentElement.lang = l;
   applyDom();
-  if (persist) { try { localStorage.setItem('phb-lang', l); } catch { /* storage blocked */ } try { const u = new URL(location.href); if (l === 'en') u.searchParams.delete('lang'); else u.searchParams.set('lang', l); history.replaceState(null, '', u); } catch { /* sandboxed frame */ } }
+  if (persist) { try { const u = new URL(location.href); u.searchParams.set('lang', l); history.replaceState(null, '', u); } catch { /* sandboxed frame */ } }
   subs.forEach(f => f(l));
 }

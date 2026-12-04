@@ -23,11 +23,10 @@ function setMode(s) {
   isSerious = !!s; document.body.classList.toggle('serious', isSerious);
   $$('[data-fun]').forEach(n => { n.hidden = isSerious; });
   $$('[data-serious]').forEach(n => { n.hidden = !isSerious; });
-  try { localStorage.setItem('phb-mode', isSerious ? 'serious' : 'fun'); } catch { /* storage blocked */ }
+  try { const u = new URL(location.href); if (isSerious) u.searchParams.set('serious', ''); else u.searchParams.delete('serious'); history.replaceState(null, '', u); } catch { /* sandboxed frame */ }
   dispatchEvent(new CustomEvent('phb:mode', { detail: isSerious }));
 }
 let startSerious = /[?&]serious/.test(location.search);
-try { if (localStorage.getItem('phb-mode') === 'serious') startSerious = true; } catch { /* storage blocked */ }
 
 /* ---------- accessible tabs ---------- */
 function tabs(list, onPick) {
