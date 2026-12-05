@@ -1,6 +1,6 @@
 <p align="center"><img src="site/assets/kitty.svg" alt="A cat in enormous glasses" width="180"></p>
 
-# The Product Hunt Blockchain (`ph-blockchain`)
+# The Product Hunt Blockchain
 
 **Count the kitties. Check the count.**
 
